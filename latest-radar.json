@@ -1,6 +1,6 @@
 {
   "active": true,
-  "updatedAt": "2026-11-29T23:38:32.048Z",
+  "updatedAt": "2026-11-29T23:38:34.340Z",
   "homepageFeatures": [
     {
       "title": "Can AI Really Fix Your Golf Swing?",
@@ -40,6 +40,25 @@
     }
   ],
   "alsoMoving": [
+    {
+      "time": "22 min ago",
+      "timestamp": "2026-11-29T23:16:10.000Z",
+      "approvedAt": "2026-11-29T23:38:34.338Z",
+      "status": "Confirmed",
+      "signal": "RSS",
+      "category": "PGA TOUR",
+      "title": "13 questions as Tiger, Bryson and Scheffler return to play this week",
+      "summary": "Here are 13 questions as Tiger Woods, Bryson DeChambeau and Scottie Scheffler return to play in tournaments this week.",
+      "quickRead": "Here are 13 questions as Tiger Woods, Bryson DeChambeau and Scottie Scheffler return to play in tournaments this week.",
+      "quickContext": "",
+      "modalSummary": "",
+      "keyQuote": "",
+      "quoteAttribution": "",
+      "url": "https://sports.yahoo.com/golf/articles/13-questions-tiger-bryson-scheffler-231610342.html",
+      "sourceUrl": "https://sports.yahoo.com/golf/articles/13-questions-tiger-bryson-scheffler-231610342.html",
+      "source": "Yahoo Golf",
+      "image": "https://morningteeradarfeed.netlify.app/images/bryson-dechambeau.png"
+    },
     {
       "time": "5 hours ago",
       "timestamp": "2026-11-29T18:24:53.000Z",
@@ -172,28 +191,24 @@
       "sourceUrl": "https://sports.yahoo.com/golf/articles/tiger-woods-record-scottie-scheffler-193000109.html",
       "source": "Yahoo Golf",
       "image": "https://morningteeradarfeed.netlify.app/images/scottie-scheffler-5.png"
-    },
+    }
+  ],
+  "weekRadar": [
     {
-      "time": "Yesterday",
-      "timestamp": "2026-11-28T21:30:34.000Z",
-      "approvedAt": "2026-11-28T22:20:50.772Z",
-      "status": "Confirmed",
-      "signal": "RSS",
-      "category": "PGA TOUR",
-      "title": "Rory McIlroy Shares Personal News After Missing PGA Tour Award",
-      "summary": "Rory McIlroy has enjoyed another memorable year on the golf course.",
-      "quickRead": "Rory McIlroy has enjoyed another memorable year on the golf course.",
+      "label": "STAR WATCH",
+      "title": "13 questions as Tiger, Bryson and Scheffler return to play this week",
+      "summary": "Here are 13 questions as Tiger Woods, Bryson DeChambeau and Scottie Scheffler return to play in tournaments this week.",
+      "quickRead": "Here are 13 questions as Tiger Woods, Bryson DeChambeau and Scottie Scheffler return to play in tournaments this week.",
       "quickContext": "",
       "modalSummary": "",
       "keyQuote": "",
       "quoteAttribution": "",
-      "url": "https://sports.yahoo.com/golf/articles/rory-mcilroy-shares-personal-news-213034749.html",
-      "sourceUrl": "https://sports.yahoo.com/golf/articles/rory-mcilroy-shares-personal-news-213034749.html",
+      "url": "https://sports.yahoo.com/golf/articles/13-questions-tiger-bryson-scheffler-231610342.html",
+      "sourceUrl": "https://sports.yahoo.com/golf/articles/13-questions-tiger-bryson-scheffler-231610342.html",
       "source": "Yahoo Golf",
-      "image": "https://morningteeradarfeed.netlify.app/images/rory-mcilory-1.png"
-    }
-  ],
-  "weekRadar": [
+      "image": "https://morningteeradarfeed.netlify.app/images/bryson-dechambeau.png",
+      "timestamp": "2026-11-29T23:16:10.000Z"
+    },
     {
       "label": "STORY TO WATCH",
       "title": "What Tiger Woods once told Jack Nicklaus he plans to do on PGA Tour C...",
@@ -223,21 +238,6 @@
       "source": "Yahoo Golf",
       "image": "https://morningteeradarfeed.netlify.app/images/nelly-korda-versus.png",
       "timestamp": "2026-11-29T13:00:37.000Z"
-    },
-    {
-      "label": "STORY TO WATCH",
-      "title": "Familiar PGA Tour Names Face Unforgiving Challenge at Q-School",
-      "summary": "Familiar names in professional golf face uncertain futures as a crucial event approaches with significant career implications.",
-      "quickRead": "Familiar names in professional golf face uncertain futures as a crucial event approaches with significant career implications.",
-      "quickContext": "",
-      "modalSummary": "",
-      "keyQuote": "",
-      "quoteAttribution": "",
-      "url": "https://sports.yahoo.com/golf/articles/familiar-pga-tour-names-face-004436753.html",
-      "sourceUrl": "https://sports.yahoo.com/golf/articles/familiar-pga-tour-names-face-004436753.html",
-      "source": "Yahoo Golf",
-      "image": "https://morningteeradarfeed.netlify.app/images/golf-placeholder-1.png",
-      "timestamp": "2026-11-29T00:44:36.000Z"
     }
   ],
   "checking": {
