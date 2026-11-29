@@ -1,7 +1,27 @@
 {
   "active": true,
-  "updatedAt": "2026-11-29T22:26:01.559Z",
+  "updatedAt": "2026-11-29T22:26:03.857Z",
   "stories": [
+    {
+      "time": "2 hours ago",
+      "timestamp": "2026-11-29T19:59:51.000Z",
+      "approvedAt": "2026-11-29T22:26:02.757Z",
+      "status": "Confirmed",
+      "signal": "RSS",
+      "category": "GOLF",
+      "title": "Who will caddie for Tiger Woods at the Hero World Challenge?",
+      "summary": "Tiger Woods returns to the Hero World Challenge next week but his caddie for the tournament remains a mystery.",
+      "quickRead": "Tiger Woods returns to the Hero World Challenge next week but his caddie for the tournament remains a mystery.",
+      "quickContext": "",
+      "modalSummary": "",
+      "keyQuote": "",
+      "quoteAttribution": "",
+      "url": "https://sports.yahoo.com/golf/articles/caddie-tiger-woods-hero-world-195951968.html",
+      "sourceUrl": "https://sports.yahoo.com/golf/articles/caddie-tiger-woods-hero-world-195951968.html",
+      "source": "Yahoo Golf",
+      "image": "https://morningteeradarfeed.netlify.app/images/tiger-woods-1.png",
+      "archivedAt": "2026-11-29T22:26:03.857Z"
+    },
     {
       "time": "9 hours ago",
       "timestamp": "2026-11-29T13:00:37.000Z",
@@ -1851,26 +1871,6 @@
       "source": "Yahoo Golf",
       "image": "https://morningteeradarfeed.netlify.app/images/rory-mcilory-1.png",
       "archivedAt": "2026-11-19T01:37:37.372Z"
-    },
-    {
-      "time": "5 hours ago",
-      "timestamp": "2026-11-18T13:00:00.000Z",
-      "approvedAt": "2026-11-18T18:35:38.720Z",
-      "status": "Confirmed",
-      "signal": "RSS",
-      "category": "PGA TOUR",
-      "title": "Ryan Gerard uses Scottie Scheffler and Rory McIlroy as an example to explain ho...",
-      "summary": "Scottie Scheffler and Rory McIlroy are the best two golfers in the world by quite some margin, and they have been for a while now.",
-      "quickRead": "Scottie Scheffler and Rory McIlroy are the best two golfers in the world by quite some margin, and they have been for a while now.",
-      "quickContext": "",
-      "modalSummary": "",
-      "keyQuote": "",
-      "quoteAttribution": "",
-      "url": "https://sports.yahoo.com/articles/ryan-gerard-uses-scottie-scheffler-130000749.html",
-      "sourceUrl": "https://sports.yahoo.com/articles/ryan-gerard-uses-scottie-scheffler-130000749.html",
-      "source": "Yahoo Golf",
-      "image": "https://morningteeradarfeed.netlify.app/images/rory-mcilory-1.png",
-      "archivedAt": "2026-11-18T18:35:40.274Z"
     }
   ]
 }
