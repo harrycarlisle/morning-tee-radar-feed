@@ -1,35 +1,35 @@
 {
   "active": true,
-  "lastUpdated": "2026-12-04T23:13:19.983Z",
+  "lastUpdated": "2026-12-05T22:41:38.263Z",
   "edition": "midday",
   "label": "Updated at 12 p.m. ET",
   "title": "Today In Golf",
   "summary": "A 30-second briefing on today's biggest golf stories.",
   "items": [
     {
-      "headline": "Tiger Woods’ Personal Return",
-      "text": "Tiger Woods returned to competitive golf at the 2026 Hero World Challenge after 867 days, accompanied by girlfriend Vanessa Trump and her daughter, and opened with a five-over 77, finishing last in the field."
+      "headline": "Australian Open Lead",
+      "text": "Joaquin Niemann shot 5-under 66 to reach 13-under 200 and take a four-shot lead, while Rory McIlroy shot 69 and fell nine shots back heading into Sunday at Kingston Heath."
     },
     {
-      "headline": "DeChambeau’s DP World Debut",
-      "text": "Bryson DeChambeau made his first regular DP World Tour start in nearly six years at the Nedbank Golf Challenge, played an even-par 72 after a snake scare, and trails early leaders by eight shots."
+      "headline": "Justin Thomas Withdraws",
+      "text": "Justin Thomas withdrew from the Hero World Challenge after Friday’s second round because of a back injury, ending his week at Albany in the Bahamas."
     },
     {
-      "headline": "McIlroy Climbs Australian Open",
-      "text": "Rory McIlroy shot a second-round 69 at the Australian Open to climb the leaderboard but remains six shots behind leader Joaquin Niemann after Niemann’s 3-under 68."
+      "headline": "Bryson Unamused by Fan",
+      "text": "Bryson DeChambeau stayed stone-faced when a fan faked an injury on the 18th hole during his round."
     }
   ],
-  "itemsLastUpdated": "2026-12-04T23:13:19.983Z",
+  "itemsLastUpdated": "2026-12-05T22:41:38.263Z",
   "itemsEdition": "midday",
   "usedFallback": false,
   "fallbackReason": "",
   "fallbackStage": "",
-  "lastSuccessfulStoryUpdate": "2026-12-04T23:13:19.983Z",
+  "lastSuccessfulStoryUpdate": "2026-12-05T22:41:38.263Z",
   "itemsChanged": true,
   "sourceItemsLoaded": 12,
-  "candidateItemsSelected": 4,
+  "candidateItemsSelected": 5,
   "openaiAttempted": true,
-  "openaiOutputLength": 857,
+  "openaiOutputLength": 688,
   "openaiStatusCode": 200,
   "openaiErrorType": "",
   "openaiErrorCode": "",
@@ -37,14 +37,14 @@
   "openaiResponseBodyPreview": "",
   "openaiModel": "gpt-4.1-mini",
   "openaiEndpoint": "https://api.openai.com/v1/responses",
-  "openaiRequestId": "req_8eb2b594581a47dd838c5fae3d1f0263",
+  "openaiRequestId": "req_ee3607af29a4420eb7479057adcaca0f",
   "openaiRetryable": null,
   "openaiFailureAt": "",
   "generatedItemsCount": 3,
   "cleanedItemsCount": 3,
   "rejectedItemsCount": 0,
   "rejectedReasons": [],
-  "diagnosticUpdatedAt": "2026-12-04T23:13:19.983Z",
+  "diagnosticUpdatedAt": "2026-12-05T22:41:38.262Z",
   "url": "https://www.morningtee.com/search",
   "cta": "See all stories ->"
 }
