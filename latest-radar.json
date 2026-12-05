@@ -1,6 +1,6 @@
 {
   "active": true,
-  "updatedAt": "2026-12-05T19:48:05.598Z",
+  "updatedAt": "2026-12-05T19:48:07.165Z",
   "homepageFeatures": [
     {
       "title": "Can AI Really Fix Your Golf Swing?",
@@ -196,24 +196,9 @@
   "weekRadar": [
     {
       "label": "STORY TO WATCH",
-      "title": "Concerned golf fans urge Tiger Woods to make one change after his sho...",
-      "summary": "Tiger Woods’ return to action at the Hero World Challenge this week hasn’t exactly gone to plan.",
-      "quickRead": "Tiger Woods’ return to action at the Hero World Challenge this week hasn’t exactly gone to plan.",
-      "quickContext": "",
-      "modalSummary": "",
-      "keyQuote": "",
-      "quoteAttribution": "",
-      "url": "https://sports.yahoo.com/golf/articles/concerned-golf-fans-urge-tiger-123000892.html",
-      "sourceUrl": "https://sports.yahoo.com/golf/articles/concerned-golf-fans-urge-tiger-123000892.html",
-      "source": "Yahoo Golf",
-      "image": "",
-      "timestamp": "2026-12-05T12:30:00.000Z"
-    },
-    {
-      "label": "STORY TO WATCH",
       "title": "Bryson DeChambeau Seems Unamused After Fan Fakes Injury",
-      "summary": "Bryson DeChambeau didn’t laugh when a spectator on the 18th hole pretended he’d been hit by Bryson’s ball, with DeChambeau looking over stone-faced...",
-      "quickRead": "Bryson DeChambeau didn’t laugh when a spectator on the 18th hole pretended he’d been hit by Bryson’s ball, with DeChambeau looking over stone-faced and asking, “Did I actually hit you? ” as the fan continued the act.",
+      "summary": "Bryson DeChambeau stayed stone-faced when a fan faked an injury on the 18th hole.",
+      "quickRead": "Bryson DeChambeau stayed stone-faced when a fan faked an injury on the 18th hole.",
       "quickContext": "",
       "modalSummary": "",
       "keyQuote": "",
@@ -221,7 +206,7 @@
       "url": "https://sports.yahoo.com/golf/articles/bryson-dechambeau-seems-unamused-fan-193600972.html",
       "sourceUrl": "https://sports.yahoo.com/golf/articles/bryson-dechambeau-seems-unamused-fan-193600972.html",
       "source": "Yahoo Golf",
-      "image": "",
+      "image": "https://morningteeradarfeed.netlify.app/images/bryson-dechambeau.png",
       "timestamp": "2026-12-05T19:36:00.000Z"
     },
     {
@@ -238,6 +223,21 @@
       "source": "Yahoo Golf",
       "image": "https://morningteeradarfeed.netlify.app/images/scottie-scheffler-5.png",
       "timestamp": "2026-12-04T18:26:21.000Z"
+    },
+    {
+      "label": "STORY TO WATCH",
+      "title": "Concerned golf fans urge Tiger Woods to make one change after his sho...",
+      "summary": "Tiger Woods’ return to action at the Hero World Challenge this week hasn’t exactly gone to plan.",
+      "quickRead": "Tiger Woods’ return to action at the Hero World Challenge this week hasn’t exactly gone to plan.",
+      "quickContext": "",
+      "modalSummary": "",
+      "keyQuote": "",
+      "quoteAttribution": "",
+      "url": "https://sports.yahoo.com/golf/articles/concerned-golf-fans-urge-tiger-123000892.html",
+      "sourceUrl": "https://sports.yahoo.com/golf/articles/concerned-golf-fans-urge-tiger-123000892.html",
+      "source": "Yahoo Golf",
+      "image": "https://morningteeradarfeed.netlify.app/images/tiger-woods-1.png",
+      "timestamp": "2026-12-05T12:30:00.000Z"
     }
   ],
   "checking": {
@@ -258,8 +258,8 @@
   "golfInternet": [
     {
       "id": "manual-golf-internet:https://www.reddit.com/r/golf/comments/1t5c7ty/is_this_the_world_biggest_bunker/",
-      "time": "9 hours ago",
-      "timestamp": "2026-12-05T10:03:53.100Z",
+      "time": "Just now",
+      "timestamp": "2026-12-05T19:47:48.888Z",
       "status": "Trending",
       "signal": "Reddit find",
       "category": "GOLF INTERNET",
@@ -278,8 +278,8 @@
     },
     {
       "id": "manual-golf-internet:https://www.reddit.com/r/golf/comments/1t76o8u/this_is_the_hot_dog_my_course_has_started_selling/",
-      "time": "10 hours ago",
-      "timestamp": "2026-12-05T09:26:53.100Z",
+      "time": "37 min ago",
+      "timestamp": "2026-12-05T19:10:48.888Z",
       "status": "Trending",
       "signal": "Reddit find",
       "category": "GOLF INTERNET",
