@@ -1,6 +1,6 @@
 {
   "active": true,
-  "updatedAt": "2026-12-06T01:25:28.880Z",
+  "updatedAt": "2026-12-06T09:47:46.052Z",
   "homepageFeatures": [
     {
       "title": "Can AI Really Fix Your Golf Swing?",
@@ -20,7 +20,28 @@
   ],
   "today": [
     {
-      "time": "2 hours ago",
+      "time": "6 hours ago",
+      "timestamp": "2026-12-06T03:31:25.000Z",
+      "approvedAt": "2026-12-06T09:47:46.049Z",
+      "status": "Confirmed",
+      "signal": "RSS",
+      "category": "PGA TOUR",
+      "title": "Scottie Scheffler is daring the field to catch him",
+      "summary": "Scottie Scheffler and Sam Burns are tied heading into Sunday's final round in the Hero World Challenge.",
+      "quickRead": "Scottie Scheffler and Sam Burns are tied heading into Sunday's final round in the Hero World Challenge.",
+      "quickContext": "",
+      "modalSummary": "",
+      "keyQuote": "",
+      "quoteAttribution": "",
+      "url": "https://sports.yahoo.com/golf/articles/scottie-scheffler-tied-lead-hero-033125534.html",
+      "sourceUrl": "https://sports.yahoo.com/golf/articles/scottie-scheffler-tied-lead-hero-033125534.html",
+      "source": "Yahoo Golf",
+      "image": "https://morningteeradarfeed.netlify.app/images/scottie-scheffler-5.png"
+    }
+  ],
+  "alsoMoving": [
+    {
+      "time": "10 hours ago",
       "timestamp": "2026-12-05T22:56:38.000Z",
       "approvedAt": "2026-12-06T01:25:20.486Z",
       "status": "Confirmed",
@@ -37,11 +58,9 @@
       "sourceUrl": "https://sports.yahoo.com/golf/articles/bryson-dechambeau-reveals-major-weakness-225638273.html",
       "source": "Yahoo Golf",
       "image": "https://morningteeradarfeed.netlify.app/images/bryson-dechambeau.png"
-    }
-  ],
-  "alsoMoving": [
+    },
     {
-      "time": "15 hours ago",
+      "time": "23 hours ago",
       "timestamp": "2026-12-05T10:05:13.000Z",
       "approvedAt": "2026-12-06T01:25:23.809Z",
       "status": "Confirmed",
@@ -60,7 +79,7 @@
       "image": "https://morningteeradarfeed.netlify.app/images/justin-thomas-1.png"
     },
     {
-      "time": "3 hours ago",
+      "time": "11 hours ago",
       "timestamp": "2026-12-05T21:53:17.000Z",
       "approvedAt": "2026-12-06T01:25:23.810Z",
       "status": "Confirmed",
@@ -79,7 +98,7 @@
       "image": "https://morningteeradarfeed.netlify.app/images/rory-mcilory-1.png"
     },
     {
-      "time": "9 hours ago",
+      "time": "17 hours ago",
       "timestamp": "2026-12-05T16:09:53.000Z",
       "approvedAt": "2026-12-05T19:47:58.793Z",
       "status": "Confirmed",
@@ -98,7 +117,7 @@
       "image": "https://morningteeradarfeed.netlify.app/images/rory-mcilory-1.png"
     },
     {
-      "time": "5 hours ago",
+      "time": "14 hours ago",
       "timestamp": "2026-12-05T19:36:00.000Z",
       "approvedAt": "2026-12-05T19:48:01.971Z",
       "status": "Confirmed",
@@ -117,7 +136,7 @@
       "image": "https://morningteeradarfeed.netlify.app/images/bryson-dechambeau.png"
     },
     {
-      "time": "9 hours ago",
+      "time": "17 hours ago",
       "timestamp": "2026-12-05T15:48:14.000Z",
       "approvedAt": "2026-12-05T19:48:01.971Z",
       "status": "Confirmed",
@@ -136,7 +155,7 @@
       "image": "https://morningteeradarfeed.netlify.app/images/justin-thomas-1.png"
     },
     {
-      "time": "12 hours ago",
+      "time": "21 hours ago",
       "timestamp": "2026-12-05T12:30:00.000Z",
       "approvedAt": "2026-12-05T19:48:01.971Z",
       "status": "Confirmed",
@@ -155,7 +174,7 @@
       "image": "https://morningteeradarfeed.netlify.app/images/tiger-woods-1.png"
     },
     {
-      "time": "11 hours ago",
+      "time": "20 hours ago",
       "timestamp": "2026-12-05T13:40:41.000Z",
       "approvedAt": "2026-12-05T19:48:01.972Z",
       "status": "Confirmed",
@@ -172,25 +191,6 @@
       "sourceUrl": "https://sports.yahoo.com/golf/articles/joaquin-niemann-siezes-control-australian-134041264.html",
       "source": "Yahoo Golf",
       "image": "https://morningteeradarfeed.netlify.app/images/rory-mcilory-1.png"
-    },
-    {
-      "time": "Yesterday",
-      "timestamp": "2026-12-04T18:26:21.000Z",
-      "approvedAt": "2026-12-05T00:32:31.768Z",
-      "status": "Confirmed",
-      "signal": "RSS",
-      "category": "PGA TOUR",
-      "title": "Scottie Scheffler notices telling change in Tiger Woods’ face as rocky golf com...",
-      "summary": "Tiger Woods is back on the golf course this weekend, competing in the Hero World Challenge in what is his time competing in a professional tournament since The Open Championship...",
-      "quickRead": "Tiger Woods is back on the golf course this weekend, competing in the Hero World Challenge in what is his time competing in a professional tournament since The Open Championship...",
-      "quickContext": "",
-      "modalSummary": "",
-      "keyQuote": "",
-      "quoteAttribution": "",
-      "url": "https://sports.yahoo.com/golf/articles/scottie-scheffler-notices-telling-change-182621918.html",
-      "sourceUrl": "https://sports.yahoo.com/golf/articles/scottie-scheffler-notices-telling-change-182621918.html",
-      "source": "Yahoo Golf",
-      "image": "https://morningteeradarfeed.netlify.app/images/scottie-scheffler-5.png"
     }
   ],
   "weekRadar": [
@@ -258,7 +258,7 @@
   "golfInternet": [
     {
       "id": "manual-golf-internet:https://www.reddit.com/r/golf/comments/1t5c7ty/is_this_the_world_biggest_bunker/",
-      "time": "Just now",
+      "time": "8 hours ago",
       "timestamp": "2026-12-06T01:25:11.576Z",
       "status": "Trending",
       "signal": "Reddit find",
@@ -278,7 +278,7 @@
     },
     {
       "id": "manual-golf-internet:https://www.reddit.com/r/golf/comments/1t76o8u/this_is_the_hot_dog_my_course_has_started_selling/",
-      "time": "37 min ago",
+      "time": "8 hours ago",
       "timestamp": "2026-12-06T00:48:11.576Z",
       "status": "Trending",
       "signal": "Reddit find",
