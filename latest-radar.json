@@ -1,6 +1,6 @@
 {
   "active": true,
-  "updatedAt": "2026-12-06T18:28:06.369Z",
+  "updatedAt": "2026-12-06T23:34:28.271Z",
   "homepageFeatures": [
     {
       "title": "Can AI Really Fix Your Golf Swing?",
@@ -20,7 +20,28 @@
   ],
   "today": [
     {
-      "time": "5 hours ago",
+      "time": "3 hours ago",
+      "timestamp": "2026-12-06T20:20:00.000Z",
+      "approvedAt": "2026-12-06T23:34:28.268Z",
+      "status": "Confirmed",
+      "signal": "RSS",
+      "category": "DP TOUR",
+      "title": "Bryson DeChambeau sends message to Gary Player after making DP World Tour retur...",
+      "summary": "Bryson DeChambeau has sent a heartfelt message to Gary Player after returning to the DP World Tour at the 2026 Nedbank Golf Challenge in South Africa.",
+      "quickRead": "Bryson DeChambeau has sent a heartfelt message to Gary Player after returning to the DP World Tour at the 2026 Nedbank Golf Challenge in South Africa.",
+      "quickContext": "",
+      "modalSummary": "",
+      "keyQuote": "",
+      "quoteAttribution": "",
+      "url": "https://sports.yahoo.com/golf/articles/bryson-dechambeau-sends-message-gary-202000910.html",
+      "sourceUrl": "https://sports.yahoo.com/golf/articles/bryson-dechambeau-sends-message-gary-202000910.html",
+      "source": "Yahoo Golf",
+      "image": "https://morningteeradarfeed.netlify.app/images/bryson-dechambeau.png"
+    }
+  ],
+  "alsoMoving": [
+    {
+      "time": "10 hours ago",
       "timestamp": "2026-12-06T13:17:10.000Z",
       "approvedAt": "2026-12-06T18:27:59.195Z",
       "status": "Confirmed",
@@ -37,11 +58,9 @@
       "sourceUrl": "https://sports.yahoo.com/golf/articles/liv-golf-time-wins-leader-131710448.html",
       "source": "Yahoo Golf",
       "image": "https://morningteeradarfeed.netlify.app/images/golf-placeholder-1.png"
-    }
-  ],
-  "alsoMoving": [
+    },
     {
-      "time": "1 hour ago",
+      "time": "6 hours ago",
       "timestamp": "2026-12-06T17:11:27.000Z",
       "approvedAt": "2026-12-06T18:28:02.069Z",
       "status": "Confirmed",
@@ -60,7 +79,7 @@
       "image": "https://morningteeradarfeed.netlify.app/images/tiger-woods-1.png"
     },
     {
-      "time": "1 hour ago",
+      "time": "7 hours ago",
       "timestamp": "2026-12-06T16:30:00.000Z",
       "approvedAt": "2026-12-06T18:28:02.070Z",
       "status": "Confirmed",
@@ -79,7 +98,7 @@
       "image": "https://morningteeradarfeed.netlify.app/images/bryson-dechambeau.png"
     },
     {
-      "time": "3 hours ago",
+      "time": "8 hours ago",
       "timestamp": "2026-12-06T15:12:05.000Z",
       "approvedAt": "2026-12-06T18:28:02.070Z",
       "status": "Confirmed",
@@ -98,7 +117,7 @@
       "image": "https://morningteeradarfeed.netlify.app/images/rory-mcilory-1.png"
     },
     {
-      "time": "10 hours ago",
+      "time": "15 hours ago",
       "timestamp": "2026-12-06T08:04:31.000Z",
       "approvedAt": "2026-12-06T18:28:02.070Z",
       "status": "Confirmed",
@@ -117,7 +136,7 @@
       "image": "https://morningteeradarfeed.netlify.app/images/rory-mcilory-1.png"
     },
     {
-      "time": "14 hours ago",
+      "time": "20 hours ago",
       "timestamp": "2026-12-06T03:31:25.000Z",
       "approvedAt": "2026-12-06T09:47:46.049Z",
       "status": "Confirmed",
@@ -136,7 +155,7 @@
       "image": "https://morningteeradarfeed.netlify.app/images/scottie-scheffler-5.png"
     },
     {
-      "time": "20 hours ago",
+      "time": "Yesterday",
       "timestamp": "2026-12-05T22:05:53.000Z",
       "approvedAt": "2026-12-06T09:47:49.220Z",
       "status": "Confirmed",
@@ -155,7 +174,7 @@
       "image": "https://morningteeradarfeed.netlify.app/images/tiger-woods-1.png"
     },
     {
-      "time": "19 hours ago",
+      "time": "Yesterday",
       "timestamp": "2026-12-05T22:56:38.000Z",
       "approvedAt": "2026-12-06T01:25:20.486Z",
       "status": "Confirmed",
@@ -172,25 +191,6 @@
       "sourceUrl": "https://sports.yahoo.com/golf/articles/bryson-dechambeau-reveals-major-weakness-225638273.html",
       "source": "Yahoo Golf",
       "image": "https://morningteeradarfeed.netlify.app/images/bryson-dechambeau.png"
-    },
-    {
-      "time": "Yesterday",
-      "timestamp": "2026-12-05T10:05:13.000Z",
-      "approvedAt": "2026-12-06T01:25:23.809Z",
-      "status": "Confirmed",
-      "signal": "RSS",
-      "category": "GOLF",
-      "title": "Justin Thomas Abruptly Withdraws From Hero World Challenge After Back Injury Scare",
-      "summary": "Tiger Woods had plenty of attention on him at Albany this week, but his playing partner ended up becoming an unexpected talking point.",
-      "quickRead": "Tiger Woods had plenty of attention on him at Albany this week, but his playing partner ended up becoming an unexpected talking point.",
-      "quickContext": "",
-      "modalSummary": "",
-      "keyQuote": "",
-      "quoteAttribution": "",
-      "url": "https://sports.yahoo.com/golf/articles/justin-thomas-abruptly-withdraws-hero-100513867.html",
-      "sourceUrl": "https://sports.yahoo.com/golf/articles/justin-thomas-abruptly-withdraws-hero-100513867.html",
-      "source": "Yahoo Golf",
-      "image": "https://morningteeradarfeed.netlify.app/images/justin-thomas-1.png"
     }
   ],
   "weekRadar": [
@@ -226,18 +226,18 @@
     },
     {
       "label": "STORY TO WATCH",
-      "title": "Justin Thomas Abruptly Withdraws From Hero World Challenge After Back...",
-      "summary": "Tiger Woods had plenty of attention on him at Albany this week, but his playing partner ended up becoming an unexpected talking point.",
-      "quickRead": "Tiger Woods had plenty of attention on him at Albany this week, but his playing partner ended up becoming an unexpected talking point.",
+      "title": "Bryson DeChambeau sends message to Gary Player after making DP World...",
+      "summary": "Bryson DeChambeau has sent a heartfelt message to Gary Player after returning to the DP World Tour at the 2026 Nedbank Golf Challenge in South Africa.",
+      "quickRead": "Bryson DeChambeau has sent a heartfelt message to Gary Player after returning to the DP World Tour at the 2026 Nedbank Golf Challenge in South Africa.",
       "quickContext": "",
       "modalSummary": "",
       "keyQuote": "",
       "quoteAttribution": "",
-      "url": "https://sports.yahoo.com/golf/articles/justin-thomas-abruptly-withdraws-hero-100513867.html",
-      "sourceUrl": "https://sports.yahoo.com/golf/articles/justin-thomas-abruptly-withdraws-hero-100513867.html",
+      "url": "https://sports.yahoo.com/golf/articles/bryson-dechambeau-sends-message-gary-202000910.html",
+      "sourceUrl": "https://sports.yahoo.com/golf/articles/bryson-dechambeau-sends-message-gary-202000910.html",
       "source": "Yahoo Golf",
-      "image": "https://morningteeradarfeed.netlify.app/images/justin-thomas-1.png",
-      "timestamp": "2026-12-05T10:05:13.000Z"
+      "image": "https://morningteeradarfeed.netlify.app/images/bryson-dechambeau.png",
+      "timestamp": "2026-12-06T20:20:00.000Z"
     }
   ],
   "checking": {
@@ -258,7 +258,7 @@
   "golfInternet": [
     {
       "id": "manual-golf-internet:https://www.reddit.com/r/golf/comments/1t5c7ty/is_this_the_world_biggest_bunker/",
-      "time": "Just now",
+      "time": "5 hours ago",
       "timestamp": "2026-12-06T18:27:49.456Z",
       "status": "Trending",
       "signal": "Reddit find",
@@ -278,7 +278,7 @@
     },
     {
       "id": "manual-golf-internet:https://www.reddit.com/r/golf/comments/1t76o8u/this_is_the_hot_dog_my_course_has_started_selling/",
-      "time": "37 min ago",
+      "time": "5 hours ago",
       "timestamp": "2026-12-06T17:50:49.457Z",
       "status": "Trending",
       "signal": "Reddit find",
