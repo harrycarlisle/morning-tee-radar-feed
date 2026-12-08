@@ -1,6 +1,6 @@
 {
   "matchupId": "scottie-scheffler-vs-hideki-matsuyama",
-  "updatedAt": "2026-12-01T04:23:34.759Z",
+  "updatedAt": "2026-12-08T03:31:04.093Z",
   "source": "DataGolf Historical Event Data plus manual player results where needed",
   "rules": {
     "mainStat": "shared-start wins",
@@ -24,12 +24,40 @@
   },
   "summary": {
     "since": 2020,
-    "sharedStarts": 110,
-    "playerAWins": 78,
+    "sharedStarts": 111,
+    "playerAWins": 79,
     "playerBWins": 27,
     "ties": 5
   },
   "events": [
+    {
+      "year": 2026,
+      "date": "2026-12-06",
+      "eventId": 478,
+      "eventName": "Hero World Challenge",
+      "tour": "pga",
+      "playerA": {
+        "name": "Scottie Scheffler",
+        "dgId": 18417,
+        "finish": "1",
+        "earnings": null,
+        "fedExCupPoints": null,
+        "dgPoints": null,
+        "manual": false
+      },
+      "playerB": {
+        "name": "Hideki Matsuyama",
+        "dgId": 13562,
+        "finish": "T15",
+        "earnings": null,
+        "fedExCupPoints": null,
+        "dgPoints": null,
+        "manual": false
+      },
+      "h2hWinner": "scottie-scheffler",
+      "edge": "Scottie by 14 spots",
+      "counted": true
+    },
     {
       "year": 2026,
       "date": "2026-08-30",
