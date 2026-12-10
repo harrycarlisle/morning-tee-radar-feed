@@ -1,6 +1,6 @@
 {
   "active": true,
-  "updatedAt": "2026-12-09T14:07:55.405Z",
+  "updatedAt": "2026-12-10T06:02:10.934Z",
   "homepageFeatures": [
     {
       "title": "Can AI Really Fix Your Golf Swing?",
@@ -20,7 +20,62 @@
   ],
   "today": [
     {
-      "time": "4 hours ago",
+      "time": "Just now",
+      "timestamp": "2026-12-10T06:02:10.931Z",
+      "approvedAt": "2026-12-10T06:02:10.931Z",
+      "status": "Live",
+      "signal": "Leaderboard",
+      "category": "PGA TOUR",
+      "title": "Quade Cummins wins PGA Tour Q-School presented by Korn Ferry at -",
+      "summary": "Quade Cummins wins PGA Tour Q-School presented by Korn Ferry at -. Nearest finishers: Nathan Petronzio (-), Barend Botha (-), Zack Fischer (-).",
+      "quickRead": "Quade Cummins wins PGA Tour Q-School presented by Korn Ferry at -. Nearest finishers: Nathan Petronzio (-), Barend Botha (-), Zack Fischer (-).",
+      "quickContext": "",
+      "modalSummary": "",
+      "keyQuote": "",
+      "quoteAttribution": "",
+      "url": "https://www.pgatour.com/leaderboard",
+      "sourceUrl": "https://www.pgatour.com/leaderboard",
+      "source": "Live Golf Data",
+      "tournament": "PGA Tour Q-School presented by Korn Ferry",
+      "liveLabel": "Live coverage",
+      "visualSubtitle": "Live coverage",
+      "leaders": [
+        {
+          "pos": "-",
+          "name": "Quade Cummins",
+          "score": "-",
+          "thru": "1"
+        },
+        {
+          "pos": "-",
+          "name": "Nathan Petronzio",
+          "score": "-",
+          "thru": "1"
+        },
+        {
+          "pos": "-",
+          "name": "Barend Botha",
+          "score": "-",
+          "thru": "1"
+        },
+        {
+          "pos": "-",
+          "name": "Zack Fischer",
+          "score": "-",
+          "thru": "10"
+        },
+        {
+          "pos": "-",
+          "name": "Joey Savoie",
+          "score": "-",
+          "thru": "10"
+        }
+      ]
+    }
+  ],
+  "alsoMoving": [
+    {
+      "time": "Yesterday",
       "timestamp": "2026-12-08T19:35:14.000Z",
       "approvedAt": "2026-12-09T00:30:33.561Z",
       "status": "Confirmed",
@@ -37,11 +92,9 @@
       "sourceUrl": "https://sports.yahoo.com/golf/articles/rory-mcilroy-scottie-scheffler-excited-193514876.html",
       "source": "Yahoo Golf",
       "image": "https://morningteeradarfeed.netlify.app/images/rory-mcilory-1.png"
-    }
-  ],
-  "alsoMoving": [
+    },
     {
-      "time": "10 hours ago",
+      "time": "Yesterday",
       "timestamp": "2026-12-09T03:34:37.000Z",
       "approvedAt": "2026-12-09T14:07:50.035Z",
       "status": "Confirmed",
@@ -60,7 +113,7 @@
       "image": "https://morningteeradarfeed.netlify.app/images/scottie-scheffler-5.png"
     },
     {
-      "time": "15 hours ago",
+      "time": "Yesterday",
       "timestamp": "2026-12-08T22:36:41.000Z",
       "approvedAt": "2026-12-09T14:07:50.036Z",
       "status": "Confirmed",
@@ -79,7 +132,7 @@
       "image": "https://morningteeradarfeed.netlify.app/images/scottie-scheffler-5.png"
     },
     {
-      "time": "22 hours ago",
+      "time": "Yesterday",
       "timestamp": "2026-12-08T15:56:43.000Z",
       "approvedAt": "2026-12-09T00:30:37.412Z",
       "status": "Confirmed",
@@ -98,7 +151,7 @@
       "image": "https://morningteeradarfeed.netlify.app/images/rory-mcilory-1.png"
     },
     {
-      "time": "16 hours ago",
+      "time": "Yesterday",
       "timestamp": "2026-12-08T21:24:23.000Z",
       "approvedAt": "2026-12-09T00:30:37.413Z",
       "status": "Confirmed",
@@ -117,7 +170,7 @@
       "image": "https://morningteeradarfeed.netlify.app/images/rory-mcilory-1.png"
     },
     {
-      "time": "18 hours ago",
+      "time": "Yesterday",
       "timestamp": "2026-12-08T19:29:17.000Z",
       "approvedAt": "2026-12-09T00:30:37.414Z",
       "status": "Confirmed",
@@ -136,7 +189,7 @@
       "image": "https://morningteeradarfeed.netlify.app/images/tiger-woods-1.png"
     },
     {
-      "time": "21 hours ago",
+      "time": "Yesterday",
       "timestamp": "2026-12-08T17:00:54.000Z",
       "approvedAt": "2026-12-09T00:30:37.414Z",
       "status": "Confirmed",
@@ -172,43 +225,9 @@
       "sourceUrl": "https://sports.yahoo.com/golf/articles/liv-golf-labelled-circus-irritating-123000744.html",
       "source": "Yahoo Golf",
       "image": "https://morningteeradarfeed.netlify.app/images/golf-placeholder-1.png"
-    },
-    {
-      "time": "Yesterday",
-      "timestamp": "2026-12-08T11:27:55.000Z",
-      "approvedAt": "2026-12-08T12:44:26.516Z",
-      "status": "Confirmed",
-      "signal": "RSS",
-      "category": "PGA TOUR",
-      "title": "These are the golfers we’re backing to win majors in 2027",
-      "summary": "The 2027 major championship season has plenty to live up to.",
-      "quickRead": "The 2027 major championship season has plenty to live up to.",
-      "quickContext": "",
-      "modalSummary": "",
-      "keyQuote": "",
-      "quoteAttribution": "",
-      "url": "https://sports.yahoo.com/golf/articles/golfers-backing-win-majors-2027-112755389.html",
-      "sourceUrl": "https://sports.yahoo.com/golf/articles/golfers-backing-win-majors-2027-112755389.html",
-      "source": "Yahoo Golf",
-      "image": "https://morningteeradarfeed.netlify.app/images/golf-placeholder-1.png"
     }
   ],
   "weekRadar": [
-    {
-      "label": "MAJOR WATCH",
-      "title": "Bryson DeChambeau Reveals Major Weakness in First Event Since LIV Col...",
-      "summary": "Bryson DeChambeau’s return to the DP World Tour has made the Nedbank Golf Challenge an important stop on his schedule.",
-      "quickRead": "Bryson DeChambeau’s return to the DP World Tour has made the Nedbank Golf Challenge an important stop on his schedule.",
-      "quickContext": "",
-      "modalSummary": "",
-      "keyQuote": "",
-      "quoteAttribution": "",
-      "url": "https://sports.yahoo.com/golf/articles/bryson-dechambeau-reveals-major-weakness-225638273.html",
-      "sourceUrl": "https://sports.yahoo.com/golf/articles/bryson-dechambeau-reveals-major-weakness-225638273.html",
-      "source": "Yahoo Golf",
-      "image": "https://morningteeradarfeed.netlify.app/images/bryson-dechambeau.png",
-      "timestamp": "2026-12-05T22:56:38.000Z"
-    },
     {
       "label": "LIV WATCH",
       "title": "Scheffler Dominates Bahamas As Former LIV Stars Capture European Titles",
@@ -238,6 +257,21 @@
       "source": "Yahoo Golf",
       "image": "https://morningteeradarfeed.netlify.app/images/rory-mcilory-1.png",
       "timestamp": "2026-12-08T19:35:14.000Z"
+    },
+    {
+      "label": "MAJOR WATCH",
+      "title": "'We Missed the Window': Tiger Woods Calls for Major Golf Equipment Ch...",
+      "summary": "Tiger Woods believes rolling back the golf ball may no longer be enough to address the sport’s growing distance problem.",
+      "quickRead": "Tiger Woods believes rolling back the golf ball may no longer be enough to address the sport’s growing distance problem.",
+      "quickContext": "",
+      "modalSummary": "",
+      "keyQuote": "",
+      "quoteAttribution": "",
+      "url": "https://sports.yahoo.com/golf/articles/missed-window-tiger-woods-calls-192917987.html",
+      "sourceUrl": "https://sports.yahoo.com/golf/articles/missed-window-tiger-woods-calls-192917987.html",
+      "source": "Yahoo Golf",
+      "image": "https://morningteeradarfeed.netlify.app/images/tiger-woods-1.png",
+      "timestamp": "2026-12-08T19:29:17.000Z"
     }
   ],
   "checking": {
@@ -258,7 +292,7 @@
   "golfInternet": [
     {
       "id": "manual-golf-internet:https://www.reddit.com/r/golf/comments/1t5c7ty/is_this_the_world_biggest_bunker/",
-      "time": "Just now",
+      "time": "15 hours ago",
       "timestamp": "2026-12-09T14:07:40.134Z",
       "status": "Trending",
       "signal": "Reddit find",
@@ -278,7 +312,7 @@
     },
     {
       "id": "manual-golf-internet:https://www.reddit.com/r/golf/comments/1t76o8u/this_is_the_hot_dog_my_course_has_started_selling/",
-      "time": "37 min ago",
+      "time": "16 hours ago",
       "timestamp": "2026-12-09T13:30:40.134Z",
       "status": "Trending",
       "signal": "Reddit find",
@@ -297,5 +331,59 @@
       "quickRead": "A very r/golf food discovery: one course has apparently decided the turn-dog needed a serious upgrade."
     }
   ],
-  "liveLeaderboards": []
+  "liveLeaderboards": [
+    {
+      "time": "Just now",
+      "timestamp": "2026-12-10T06:02:10.934Z",
+      "approvedAt": "2026-12-10T06:02:10.934Z",
+      "status": "Live",
+      "signal": "Leaderboard",
+      "category": "PGA TOUR",
+      "title": "Quade Cummins wins PGA Tour Q-School presented by Korn Ferry at -",
+      "summary": "Quade Cummins wins PGA Tour Q-School presented by Korn Ferry at -. Nearest finishers: Nathan Petronzio (-), Barend Botha (-), Zack Fischer (-).",
+      "quickRead": "Quade Cummins wins PGA Tour Q-School presented by Korn Ferry at -. Nearest finishers: Nathan Petronzio (-), Barend Botha (-), Zack Fischer (-).",
+      "quickContext": "",
+      "modalSummary": "",
+      "keyQuote": "",
+      "quoteAttribution": "",
+      "url": "https://www.pgatour.com/leaderboard",
+      "sourceUrl": "https://www.pgatour.com/leaderboard",
+      "source": "Live Golf Data",
+      "tournament": "PGA Tour Q-School presented by Korn Ferry",
+      "liveLabel": "Live coverage",
+      "visualSubtitle": "Live coverage",
+      "leaders": [
+        {
+          "pos": "-",
+          "name": "Quade Cummins",
+          "score": "-",
+          "thru": "1"
+        },
+        {
+          "pos": "-",
+          "name": "Nathan Petronzio",
+          "score": "-",
+          "thru": "1"
+        },
+        {
+          "pos": "-",
+          "name": "Barend Botha",
+          "score": "-",
+          "thru": "1"
+        },
+        {
+          "pos": "-",
+          "name": "Zack Fischer",
+          "score": "-",
+          "thru": "10"
+        },
+        {
+          "pos": "-",
+          "name": "Joey Savoie",
+          "score": "-",
+          "thru": "10"
+        }
+      ]
+    }
+  ]
 }
