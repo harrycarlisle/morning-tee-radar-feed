@@ -1,6 +1,6 @@
 {
   "active": true,
-  "updatedAt": "2026-12-11T01:00:19.490Z",
+  "updatedAt": "2026-12-11T17:31:54.057Z",
   "homepageFeatures": [
     {
       "title": "Can AI Really Fix Your Golf Swing?",
@@ -21,6 +21,61 @@
   "today": [
     {
       "time": "Just now",
+      "timestamp": "2026-12-11T17:31:54.054Z",
+      "approvedAt": "2026-12-11T17:31:54.054Z",
+      "status": "Live",
+      "signal": "Leaderboard",
+      "category": "PGA TOUR",
+      "title": "leads Grant Thornton Invitational at -9",
+      "summary": "is -9 today and -9 overall through 13. Closest chasers:  (-8),  (-8),  (-7).",
+      "quickRead": "is -9 today and -9 overall through 13. Closest chasers:  (-8),  (-8),  (-7).",
+      "quickContext": "",
+      "modalSummary": "",
+      "keyQuote": "",
+      "quoteAttribution": "",
+      "url": "https://www.pgatour.com/leaderboard",
+      "sourceUrl": "https://www.pgatour.com/leaderboard",
+      "source": "Live Golf Data",
+      "tournament": "Grant Thornton Invitational",
+      "liveLabel": "Live coverage",
+      "visualSubtitle": "Live coverage",
+      "leaders": [
+        {
+          "pos": "1",
+          "name": "",
+          "score": "-9",
+          "thru": "13"
+        },
+        {
+          "pos": "T2",
+          "name": "",
+          "score": "-8",
+          "thru": "10"
+        },
+        {
+          "pos": "T2",
+          "name": "",
+          "score": "-8",
+          "thru": "10"
+        },
+        {
+          "pos": "T4",
+          "name": "",
+          "score": "-7",
+          "thru": "12"
+        },
+        {
+          "pos": "T4",
+          "name": "",
+          "score": "-7",
+          "thru": "12"
+        }
+      ]
+    }
+  ],
+  "alsoMoving": [
+    {
+      "time": "16 hours ago",
       "timestamp": "2026-12-11T01:00:07.841Z",
       "approvedAt": "2026-12-11T01:00:07.841Z",
       "status": "Live",
@@ -71,11 +126,9 @@
           "thru": "F*"
         }
       ]
-    }
-  ],
-  "alsoMoving": [
+    },
     {
-      "time": "7 hours ago",
+      "time": "Yesterday",
       "timestamp": "2026-12-10T17:30:29.000Z",
       "approvedAt": "2026-12-11T01:00:10.558Z",
       "status": "Confirmed",
@@ -94,7 +147,7 @@
       "image": "https://morningteeradarfeed.netlify.app/images/justin-thomas-1.png"
     },
     {
-      "time": "4 hours ago",
+      "time": "20 hours ago",
       "timestamp": "2026-12-10T20:34:54.000Z",
       "approvedAt": "2026-12-11T01:00:10.559Z",
       "status": "Confirmed",
@@ -113,7 +166,7 @@
       "image": "https://morningteeradarfeed.netlify.app/images/golf-placeholder-1.png"
     },
     {
-      "time": "3 hours ago",
+      "time": "19 hours ago",
       "timestamp": "2026-12-10T21:56:11.000Z",
       "approvedAt": "2026-12-11T01:00:10.559Z",
       "status": "Confirmed",
@@ -132,7 +185,7 @@
       "image": "https://morningteeradarfeed.netlify.app/images/jon-rahm.png"
     },
     {
-      "time": "18 hours ago",
+      "time": "Yesterday",
       "timestamp": "2026-12-10T06:02:10.931Z",
       "approvedAt": "2026-12-10T06:02:10.931Z",
       "status": "Live",
@@ -224,25 +277,6 @@
     },
     {
       "time": "Yesterday",
-      "timestamp": "2026-12-09T17:10:41.000Z",
-      "approvedAt": "2026-12-10T06:02:12.666Z",
-      "status": "Confirmed",
-      "signal": "RSS",
-      "category": "PGA TOUR",
-      "title": "Bryson DeChambeau Handed Positive PGA Tour Update",
-      "summary": "The 2026 golf season has brought significant changes to professional golf.",
-      "quickRead": "The 2026 golf season has brought significant changes to professional golf.",
-      "quickContext": "",
-      "modalSummary": "",
-      "keyQuote": "",
-      "quoteAttribution": "",
-      "url": "https://sports.yahoo.com/golf/articles/bryson-dechambeau-handed-positive-pga-171041737.html",
-      "sourceUrl": "https://sports.yahoo.com/golf/articles/bryson-dechambeau-handed-positive-pga-171041737.html",
-      "source": "Yahoo Golf",
-      "image": "https://morningteeradarfeed.netlify.app/images/bryson-dechambeau.png"
-    },
-    {
-      "time": "Yesterday",
       "timestamp": "2026-12-09T20:57:53.000Z",
       "approvedAt": "2026-12-10T06:02:12.666Z",
       "status": "Confirmed",
@@ -278,21 +312,6 @@
       "timestamp": "2026-12-10T20:34:54.000Z"
     },
     {
-      "label": "STORY TO WATCH",
-      "title": "Justin Thomas pulls out of PNC Championship with back injury; replace...",
-      "summary": "Justin Thomas withdrew from the PNC Championship due to a back injury—the same sore back that made him pull out of last week’s Hero World Challenge...",
-      "quickRead": "Justin Thomas withdrew from the PNC Championship due to a back injury—the same sore back that made him pull out of last week’s Hero World Challenge—and Henrik Stenson will replace him in the field.  Thomas was set to play with his dad, Mike, after their 2020 win, while Stenson (now eligible for PGA Tour Champions after his LIV ban ended) will tee it up with his son, Karl.",
-      "quickContext": "",
-      "modalSummary": "",
-      "keyQuote": "",
-      "quoteAttribution": "",
-      "url": "https://sports.yahoo.com/golf/articles/justin-thomas-pulls-pnc-championship-173029915.html",
-      "sourceUrl": "https://sports.yahoo.com/golf/articles/justin-thomas-pulls-pnc-championship-173029915.html",
-      "source": "Yahoo Golf",
-      "image": "https://morningteeradarfeed.netlify.app/images/justin-thomas-1.png",
-      "timestamp": "2026-12-10T17:30:29.000Z"
-    },
-    {
       "label": "STAR WATCH",
       "title": "Rory McIlroy Makes Honest Tiger Woods Admission After Hero World Chal...",
       "summary": "Tiger Woods is finally back on the golf course, and his old friend Rory McIlroy couldn’t be happier about it, but that didn’t stop McIlroy from pok...",
@@ -306,6 +325,21 @@
       "source": "Yahoo Golf",
       "image": "https://morningteeradarfeed.netlify.app/images/rory-mcilory-1.png",
       "timestamp": "2026-12-09T20:57:53.000Z"
+    },
+    {
+      "label": "STORY TO WATCH",
+      "title": "Justin Thomas pulls out of PNC Championship with back injury; replace...",
+      "summary": "Justin Thomas withdrew from the PNC Championship due to a back injury—the same sore back that made him pull out of last week’s Hero World Challenge...",
+      "quickRead": "Justin Thomas withdrew from the PNC Championship due to a back injury—the same sore back that made him pull out of last week’s Hero World Challenge—and Henrik Stenson will replace him in the field.  Thomas was set to play with his dad, Mike, after their 2020 win, while Stenson (now eligible for PGA Tour Champions after his LIV ban ended) will tee it up with his son, Karl.",
+      "quickContext": "",
+      "modalSummary": "",
+      "keyQuote": "",
+      "quoteAttribution": "",
+      "url": "https://sports.yahoo.com/golf/articles/justin-thomas-pulls-pnc-championship-173029915.html",
+      "sourceUrl": "https://sports.yahoo.com/golf/articles/justin-thomas-pulls-pnc-championship-173029915.html",
+      "source": "Yahoo Golf",
+      "image": "https://morningteeradarfeed.netlify.app/images/justin-thomas-1.png",
+      "timestamp": "2026-12-10T17:30:29.000Z"
     }
   ],
   "checking": {
@@ -326,7 +360,7 @@
   "golfInternet": [
     {
       "id": "manual-golf-internet:https://www.reddit.com/r/golf/comments/1t5c7ty/is_this_the_world_biggest_bunker/",
-      "time": "Just now",
+      "time": "16 hours ago",
       "timestamp": "2026-12-11T00:59:59.059Z",
       "status": "Trending",
       "signal": "Reddit find",
@@ -346,7 +380,7 @@
     },
     {
       "id": "manual-golf-internet:https://www.reddit.com/r/golf/comments/1t76o8u/this_is_the_hot_dog_my_course_has_started_selling/",
-      "time": "37 min ago",
+      "time": "17 hours ago",
       "timestamp": "2026-12-11T00:22:59.059Z",
       "status": "Trending",
       "signal": "Reddit find",
@@ -368,14 +402,14 @@
   "liveLeaderboards": [
     {
       "time": "Just now",
-      "timestamp": "2026-12-11T01:00:17.408Z",
-      "approvedAt": "2026-12-11T01:00:17.408Z",
+      "timestamp": "2026-12-11T17:31:54.057Z",
+      "approvedAt": "2026-12-11T17:31:54.057Z",
       "status": "Live",
       "signal": "Leaderboard",
       "category": "PGA TOUR",
-      "title": "Travis Trace leads PGA Tour Q-School presented by Korn Ferry at -6",
-      "summary": "Travis Trace is -6 today and -6 overall through F*. Closest chasers: John Pak (-6), Adrien Dumont de Chassart (-6), Noah Goodwin (-5).",
-      "quickRead": "Travis Trace is -6 today and -6 overall through F*. Closest chasers: John Pak (-6), Adrien Dumont de Chassart (-6), Noah Goodwin (-5).",
+      "title": "leads Grant Thornton Invitational at -9",
+      "summary": "is -9 today and -9 overall through 13. Closest chasers:  (-8),  (-8),  (-7).",
+      "quickRead": "is -9 today and -9 overall through 13. Closest chasers:  (-8),  (-8),  (-7).",
       "quickContext": "",
       "modalSummary": "",
       "keyQuote": "",
@@ -383,39 +417,39 @@
       "url": "https://www.pgatour.com/leaderboard",
       "sourceUrl": "https://www.pgatour.com/leaderboard",
       "source": "Live Golf Data",
-      "tournament": "PGA Tour Q-School presented by Korn Ferry",
+      "tournament": "Grant Thornton Invitational",
       "liveLabel": "Live coverage",
       "visualSubtitle": "Live coverage",
       "leaders": [
         {
-          "pos": "T1",
-          "name": "Travis Trace",
-          "score": "-6",
-          "thru": "F*"
+          "pos": "1",
+          "name": "",
+          "score": "-9",
+          "thru": "13"
         },
         {
-          "pos": "T1",
-          "name": "John Pak",
-          "score": "-6",
-          "thru": "F*"
+          "pos": "T2",
+          "name": "",
+          "score": "-8",
+          "thru": "10"
         },
         {
-          "pos": "T1",
-          "name": "Adrien Dumont de Chassart",
-          "score": "-6",
-          "thru": "F*"
-        },
-        {
-          "pos": "T4",
-          "name": "Noah Goodwin",
-          "score": "-5",
-          "thru": "F*"
+          "pos": "T2",
+          "name": "",
+          "score": "-8",
+          "thru": "10"
         },
         {
           "pos": "T4",
-          "name": "Charlie Crockett",
-          "score": "-5",
-          "thru": "F*"
+          "name": "",
+          "score": "-7",
+          "thru": "12"
+        },
+        {
+          "pos": "T4",
+          "name": "",
+          "score": "-7",
+          "thru": "12"
         }
       ]
     }
