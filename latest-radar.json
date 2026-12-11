@@ -1,6 +1,6 @@
 {
   "active": true,
-  "updatedAt": "2026-12-10T06:02:19.520Z",
+  "updatedAt": "2026-12-11T01:00:07.843Z",
   "homepageFeatures": [
     {
       "title": "Can AI Really Fix Your Golf Swing?",
@@ -21,6 +21,61 @@
   "today": [
     {
       "time": "Just now",
+      "timestamp": "2026-12-11T01:00:07.841Z",
+      "approvedAt": "2026-12-11T01:00:07.841Z",
+      "status": "Live",
+      "signal": "Leaderboard",
+      "category": "PGA TOUR",
+      "title": "Travis Trace leads PGA Tour Q-School presented by Korn Ferry at -6",
+      "summary": "Travis Trace is -6 today and -6 overall through F*. Closest chasers: John Pak (-6), Adrien Dumont de Chassart (-6), Noah Goodwin (-5).",
+      "quickRead": "Travis Trace is -6 today and -6 overall through F*. Closest chasers: John Pak (-6), Adrien Dumont de Chassart (-6), Noah Goodwin (-5).",
+      "quickContext": "",
+      "modalSummary": "",
+      "keyQuote": "",
+      "quoteAttribution": "",
+      "url": "https://www.pgatour.com/leaderboard",
+      "sourceUrl": "https://www.pgatour.com/leaderboard",
+      "source": "Live Golf Data",
+      "tournament": "PGA Tour Q-School presented by Korn Ferry",
+      "liveLabel": "Live coverage",
+      "visualSubtitle": "Live coverage",
+      "leaders": [
+        {
+          "pos": "T1",
+          "name": "Travis Trace",
+          "score": "-6",
+          "thru": "F*"
+        },
+        {
+          "pos": "T1",
+          "name": "John Pak",
+          "score": "-6",
+          "thru": "F*"
+        },
+        {
+          "pos": "T1",
+          "name": "Adrien Dumont de Chassart",
+          "score": "-6",
+          "thru": "F*"
+        },
+        {
+          "pos": "T4",
+          "name": "Noah Goodwin",
+          "score": "-5",
+          "thru": "F*"
+        },
+        {
+          "pos": "T4",
+          "name": "Charlie Crockett",
+          "score": "-5",
+          "thru": "F*"
+        }
+      ]
+    }
+  ],
+  "alsoMoving": [
+    {
+      "time": "18 hours ago",
       "timestamp": "2026-12-10T06:02:10.931Z",
       "approvedAt": "2026-12-10T06:02:10.931Z",
       "status": "Live",
@@ -71,11 +126,9 @@
           "thru": "10"
         }
       ]
-    }
-  ],
-  "alsoMoving": [
+    },
     {
-      "time": "9 hours ago",
+      "time": "Yesterday",
       "timestamp": "2026-12-09T20:06:39.000Z",
       "approvedAt": "2026-12-10T06:02:12.665Z",
       "status": "Confirmed",
@@ -94,7 +147,7 @@
       "image": "https://morningteeradarfeed.netlify.app/images/jon-rahm.png"
     },
     {
-      "time": "11 hours ago",
+      "time": "Yesterday",
       "timestamp": "2026-12-09T18:29:25.000Z",
       "approvedAt": "2026-12-10T06:02:12.666Z",
       "status": "Confirmed",
@@ -113,7 +166,7 @@
       "image": "https://morningteeradarfeed.netlify.app/images/justin-thomas-1.png"
     },
     {
-      "time": "12 hours ago",
+      "time": "Yesterday",
       "timestamp": "2026-12-09T17:10:41.000Z",
       "approvedAt": "2026-12-10T06:02:12.666Z",
       "status": "Confirmed",
@@ -132,7 +185,7 @@
       "image": "https://morningteeradarfeed.netlify.app/images/bryson-dechambeau.png"
     },
     {
-      "time": "9 hours ago",
+      "time": "Yesterday",
       "timestamp": "2026-12-09T20:57:53.000Z",
       "approvedAt": "2026-12-10T06:02:12.666Z",
       "status": "Confirmed",
@@ -147,25 +200,6 @@
       "quoteAttribution": "",
       "url": "https://sports.yahoo.com/golf/articles/rory-mcilroy-makes-honest-tiger-205753142.html",
       "sourceUrl": "https://sports.yahoo.com/golf/articles/rory-mcilroy-makes-honest-tiger-205753142.html",
-      "source": "Yahoo Golf",
-      "image": "https://morningteeradarfeed.netlify.app/images/rory-mcilory-1.png"
-    },
-    {
-      "time": "Yesterday",
-      "timestamp": "2026-12-08T19:35:14.000Z",
-      "approvedAt": "2026-12-09T00:30:33.561Z",
-      "status": "Confirmed",
-      "signal": "RSS",
-      "category": "PGA TOUR",
-      "title": "Rory McIlroy, Scottie Scheffler excited for chaotic Team Relay at Optum Golf Ch...",
-      "summary": "Captains Rory McIlroy and Scottie Scheffler are ready for the Optum Golf Channel Games under the lights and in primetime on Dec.",
-      "quickRead": "Rory McIlroy and Scottie Scheffler said the fast, chaotic Team Relay is the best part of the Optum Golf Channel Games, with Scheffler recalling “hilarious moments,” near-misses, and players “running across the fairway,” while McIlroy joked he nearly hit Shane Lowry and loved “jumping into that bunker. ” They’ll captain new four-man squads under the lights at Trump Jupiter on Dec.",
-      "quickContext": "",
-      "modalSummary": "",
-      "keyQuote": "",
-      "quoteAttribution": "",
-      "url": "https://sports.yahoo.com/golf/articles/rory-mcilroy-scottie-scheffler-excited-193514876.html",
-      "sourceUrl": "https://sports.yahoo.com/golf/articles/rory-mcilroy-scottie-scheffler-excited-193514876.html",
       "source": "Yahoo Golf",
       "image": "https://morningteeradarfeed.netlify.app/images/rory-mcilory-1.png"
     },
@@ -187,44 +221,6 @@
       "sourceUrl": "https://sports.yahoo.com/golf/articles/scottie-scheffler-gets-personal-tiger-033437857.html",
       "source": "Yahoo Golf",
       "image": "https://morningteeradarfeed.netlify.app/images/scottie-scheffler-5.png"
-    },
-    {
-      "time": "Yesterday",
-      "timestamp": "2026-12-08T22:36:41.000Z",
-      "approvedAt": "2026-12-09T14:07:50.036Z",
-      "status": "Confirmed",
-      "signal": "RSS",
-      "category": "PGA TOUR",
-      "title": "Scheffler Dominates Bahamas As Former LIV Stars Capture European Titles",
-      "summary": "Scottie Scheffler claims his third Hero World Challenge title while ex-LIV Golfers Joaquin Niemann and David Puig secure victories on the European Tour.",
-      "quickRead": "Scottie Scheffler won the Hero World Challenge in the Bahamas for his third title, closing with a bogey-free 64 at 22-under to beat Cameron Young by two shots.  The week also featured former LIV players Joaquin Niemann and David Puig winning European-tour events, underscoring how top talent is collecting trophies across multiple circuits.",
-      "quickContext": "",
-      "modalSummary": "",
-      "keyQuote": "",
-      "quoteAttribution": "",
-      "url": "https://sports.yahoo.com/golf/articles/scheffler-dominates-bahamas-former-liv-223641899.html",
-      "sourceUrl": "https://sports.yahoo.com/golf/articles/scheffler-dominates-bahamas-former-liv-223641899.html",
-      "source": "Yahoo Golf",
-      "image": "https://morningteeradarfeed.netlify.app/images/scottie-scheffler-5.png"
-    },
-    {
-      "time": "Yesterday",
-      "timestamp": "2026-12-08T15:56:43.000Z",
-      "approvedAt": "2026-12-09T00:30:37.412Z",
-      "status": "Confirmed",
-      "signal": "RSS",
-      "category": "PGA TOUR",
-      "title": "Rory McIlroy Shares Personal Message Amid Uncertain Future",
-      "summary": "The 2026 Australian Open brought another memorable week of golf to Melbourne, with Kingston Heath Golf Club providing a demanding test for an international field.",
-      "quickRead": "The 2026 Australian Open brought another memorable week of golf to Melbourne, with Kingston Heath Golf Club providing a demanding test for an international field.",
-      "quickContext": "",
-      "modalSummary": "",
-      "keyQuote": "",
-      "quoteAttribution": "",
-      "url": "https://sports.yahoo.com/golf/articles/rory-mcilroy-shares-personal-message-155643111.html",
-      "sourceUrl": "https://sports.yahoo.com/golf/articles/rory-mcilroy-shares-personal-message-155643111.html",
-      "source": "Yahoo Golf",
-      "image": "https://morningteeradarfeed.netlify.app/images/rory-mcilory-1.png"
     }
   ],
   "weekRadar": [
@@ -259,19 +255,19 @@
       "timestamp": "2026-12-09T17:10:41.000Z"
     },
     {
-      "label": "STORY TO WATCH",
-      "title": "Justin Thomas pulls out of PNC with back injury and is replaced by He...",
-      "summary": "Justin Thomas withdrew from the PNC Championship because a back injury that also forced him to pull out early at last week’s event in the Bahamas h...",
-      "quickRead": "Justin Thomas withdrew from the PNC Championship because a back injury that also forced him to pull out early at last week’s event in the Bahamas hasn’t improved, and Henrik Stenson will replace him in the field.  It removes Thomas and his father Mike from the two-player family team event and inserts Stenson, shifting one of the marquee pairings just days before the tournament.",
+      "label": "STAR WATCH",
+      "title": "Scottie Scheffler is daring the field to catch him",
+      "summary": "Scottie Scheffler closed with a bogey-free 64 Sunday to win his third Hero World Challenge by two shots.",
+      "quickRead": "Scottie Scheffler closed with a bogey-free 64 Sunday to win his third Hero World Challenge by two shots.",
       "quickContext": "",
       "modalSummary": "",
       "keyQuote": "",
       "quoteAttribution": "",
-      "url": "https://sports.yahoo.com/golf/articles/justin-thomas-pulls-pnc-back-182925956.html",
-      "sourceUrl": "https://sports.yahoo.com/golf/articles/justin-thomas-pulls-pnc-back-182925956.html",
+      "url": "https://sports.yahoo.com/golf/articles/scottie-scheffler-gets-personal-tiger-033437857.html",
+      "sourceUrl": "https://sports.yahoo.com/golf/articles/scottie-scheffler-gets-personal-tiger-033437857.html",
       "source": "Yahoo Golf",
-      "image": "https://morningteeradarfeed.netlify.app/images/justin-thomas-1.png",
-      "timestamp": "2026-12-09T18:29:25.000Z"
+      "image": "https://morningteeradarfeed.netlify.app/images/scottie-scheffler-5.png",
+      "timestamp": "2026-12-09T03:34:37.000Z"
     }
   ],
   "checking": {
@@ -292,7 +288,7 @@
   "golfInternet": [
     {
       "id": "manual-golf-internet:https://www.reddit.com/r/golf/comments/1t5c7ty/is_this_the_world_biggest_bunker/",
-      "time": "Just now",
+      "time": "18 hours ago",
       "timestamp": "2026-12-10T06:02:04.889Z",
       "status": "Trending",
       "signal": "Reddit find",
@@ -312,7 +308,7 @@
     },
     {
       "id": "manual-golf-internet:https://www.reddit.com/r/golf/comments/1t76o8u/this_is_the_hot_dog_my_course_has_started_selling/",
-      "time": "37 min ago",
+      "time": "19 hours ago",
       "timestamp": "2026-12-10T05:25:04.889Z",
       "status": "Trending",
       "signal": "Reddit find",
@@ -334,14 +330,14 @@
   "liveLeaderboards": [
     {
       "time": "Just now",
-      "timestamp": "2026-12-10T06:02:17.797Z",
-      "approvedAt": "2026-12-10T06:02:17.797Z",
+      "timestamp": "2026-12-11T01:00:07.843Z",
+      "approvedAt": "2026-12-11T01:00:07.843Z",
       "status": "Live",
       "signal": "Leaderboard",
       "category": "PGA TOUR",
-      "title": "Quade Cummins wins PGA Tour Q-School presented by Korn Ferry at -",
-      "summary": "Quade Cummins wins PGA Tour Q-School presented by Korn Ferry at -. Nearest finishers: Nathan Petronzio (-), Barend Botha (-), Zack Fischer (-).",
-      "quickRead": "Quade Cummins wins PGA Tour Q-School presented by Korn Ferry at -. Nearest finishers: Nathan Petronzio (-), Barend Botha (-), Zack Fischer (-).",
+      "title": "Travis Trace leads PGA Tour Q-School presented by Korn Ferry at -6",
+      "summary": "Travis Trace is -6 today and -6 overall through F*. Closest chasers: John Pak (-6), Adrien Dumont de Chassart (-6), Noah Goodwin (-5).",
+      "quickRead": "Travis Trace is -6 today and -6 overall through F*. Closest chasers: John Pak (-6), Adrien Dumont de Chassart (-6), Noah Goodwin (-5).",
       "quickContext": "",
       "modalSummary": "",
       "keyQuote": "",
@@ -354,34 +350,34 @@
       "visualSubtitle": "Live coverage",
       "leaders": [
         {
-          "pos": "-",
-          "name": "Quade Cummins",
-          "score": "-",
-          "thru": "1"
+          "pos": "T1",
+          "name": "Travis Trace",
+          "score": "-6",
+          "thru": "F*"
         },
         {
-          "pos": "-",
-          "name": "Nathan Petronzio",
-          "score": "-",
-          "thru": "1"
+          "pos": "T1",
+          "name": "John Pak",
+          "score": "-6",
+          "thru": "F*"
         },
         {
-          "pos": "-",
-          "name": "Barend Botha",
-          "score": "-",
-          "thru": "1"
+          "pos": "T1",
+          "name": "Adrien Dumont de Chassart",
+          "score": "-6",
+          "thru": "F*"
         },
         {
-          "pos": "-",
-          "name": "Zack Fischer",
-          "score": "-",
-          "thru": "10"
+          "pos": "T4",
+          "name": "Noah Goodwin",
+          "score": "-5",
+          "thru": "F*"
         },
         {
-          "pos": "-",
-          "name": "Joey Savoie",
-          "score": "-",
-          "thru": "10"
+          "pos": "T4",
+          "name": "Charlie Crockett",
+          "score": "-5",
+          "thru": "F*"
         }
       ]
     }
