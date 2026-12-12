@@ -1,6 +1,6 @@
 {
   "active": true,
-  "updatedAt": "2026-12-12T09:05:38.677Z",
+  "updatedAt": "2026-12-12T09:05:40.021Z",
   "homepageFeatures": [
     {
       "title": "Can AI Really Fix Your Golf Swing?",
@@ -368,8 +368,8 @@
   "liveLeaderboards": [
     {
       "time": "Just now",
-      "timestamp": "2026-12-12T09:05:34.421Z",
-      "approvedAt": "2026-12-12T09:05:34.421Z",
+      "timestamp": "2026-12-12T09:05:39.900Z",
+      "approvedAt": "2026-12-12T09:05:39.900Z",
       "status": "Live",
       "signal": "Leaderboard",
       "category": "PGA TOUR",
@@ -416,6 +416,59 @@
           "name": "",
           "score": "-13",
           "thru": "18"
+        }
+      ]
+    },
+    {
+      "time": "Just now",
+      "timestamp": "2026-12-12T09:05:39.901Z",
+      "approvedAt": "2026-12-12T09:05:39.901Z",
+      "status": "Live",
+      "signal": "Leaderboard",
+      "category": "PGA TOUR",
+      "title": "Davis Riley leads PGA Tour Q-School presented by Korn Ferry at -8",
+      "summary": "Davis Riley is -5 today and -8 overall through F*. Closest chasers: Travis Trace (-8), Rico Hoey (-7), Bryan Lee (-6).",
+      "quickRead": "Davis Riley is -5 today and -8 overall through F*. Closest chasers: Travis Trace (-8), Rico Hoey (-7), Bryan Lee (-6).",
+      "quickContext": "",
+      "modalSummary": "",
+      "keyQuote": "",
+      "quoteAttribution": "",
+      "url": "https://www.pgatour.com/leaderboard",
+      "sourceUrl": "https://www.pgatour.com/leaderboard",
+      "source": "Live Golf Data",
+      "tournament": "PGA Tour Q-School presented by Korn Ferry",
+      "liveLabel": "Live coverage",
+      "visualSubtitle": "Live coverage",
+      "leaders": [
+        {
+          "pos": "T1",
+          "name": "Davis Riley",
+          "score": "-8",
+          "thru": "F*"
+        },
+        {
+          "pos": "T1",
+          "name": "Travis Trace",
+          "score": "-8",
+          "thru": "F"
+        },
+        {
+          "pos": "3",
+          "name": "Rico Hoey",
+          "score": "-7",
+          "thru": "F"
+        },
+        {
+          "pos": "T4",
+          "name": "Bryan Lee",
+          "score": "-6",
+          "thru": "F*"
+        },
+        {
+          "pos": "T4",
+          "name": "Luke Potter",
+          "score": "-6",
+          "thru": "F"
         }
       ]
     }
