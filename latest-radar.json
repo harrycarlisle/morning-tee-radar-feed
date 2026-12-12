@@ -1,6 +1,6 @@
 {
   "active": true,
-  "updatedAt": "2026-12-11T17:32:02.603Z",
+  "updatedAt": "2026-12-12T09:05:34.421Z",
   "homepageFeatures": [
     {
       "title": "Can AI Really Fix Your Golf Swing?",
@@ -21,6 +21,61 @@
   "today": [
     {
       "time": "Just now",
+      "timestamp": "2026-12-12T09:05:34.418Z",
+      "approvedAt": "2026-12-12T09:05:34.418Z",
+      "status": "Live",
+      "signal": "Leaderboard",
+      "category": "PGA TOUR",
+      "title": "leads Grant Thornton Invitational at -14",
+      "summary": "is -14 today and -14 overall through 18. Closest chasers:  (-14),  (-13),  (-13).",
+      "quickRead": "is -14 today and -14 overall through 18. Closest chasers:  (-14),  (-13),  (-13).",
+      "quickContext": "",
+      "modalSummary": "",
+      "keyQuote": "",
+      "quoteAttribution": "",
+      "url": "https://www.pgatour.com/leaderboard",
+      "sourceUrl": "https://www.pgatour.com/leaderboard",
+      "source": "Live Golf Data",
+      "tournament": "Grant Thornton Invitational",
+      "liveLabel": "Live coverage",
+      "visualSubtitle": "Live coverage",
+      "leaders": [
+        {
+          "pos": "T1",
+          "name": "",
+          "score": "-14",
+          "thru": "18"
+        },
+        {
+          "pos": "T1",
+          "name": "",
+          "score": "-14",
+          "thru": "18"
+        },
+        {
+          "pos": "T3",
+          "name": "",
+          "score": "-13",
+          "thru": "18"
+        },
+        {
+          "pos": "T3",
+          "name": "",
+          "score": "-13",
+          "thru": "18"
+        },
+        {
+          "pos": "T3",
+          "name": "",
+          "score": "-13",
+          "thru": "18"
+        }
+      ]
+    }
+  ],
+  "alsoMoving": [
+    {
+      "time": "15 hours ago",
       "timestamp": "2026-12-11T17:31:54.054Z",
       "approvedAt": "2026-12-11T17:31:54.054Z",
       "status": "Live",
@@ -71,11 +126,9 @@
           "thru": "12"
         }
       ]
-    }
-  ],
-  "alsoMoving": [
+    },
     {
-      "time": "19 hours ago",
+      "time": "Yesterday",
       "timestamp": "2026-12-10T22:30:02.000Z",
       "approvedAt": "2026-12-11T17:31:56.135Z",
       "status": "Confirmed",
@@ -94,7 +147,7 @@
       "image": "https://morningteeradarfeed.netlify.app/images/jon-rahm.png"
     },
     {
-      "time": "4 hours ago",
+      "time": "20 hours ago",
       "timestamp": "2026-12-11T13:00:00.000Z",
       "approvedAt": "2026-12-11T17:31:56.136Z",
       "status": "Confirmed",
@@ -113,7 +166,7 @@
       "image": "https://morningteeradarfeed.netlify.app/images/tiger-woods-1.png"
     },
     {
-      "time": "3 hours ago",
+      "time": "19 hours ago",
       "timestamp": "2026-12-11T13:59:45.000Z",
       "approvedAt": "2026-12-11T17:31:56.137Z",
       "status": "Confirmed",
@@ -132,7 +185,7 @@
       "image": "https://morningteeradarfeed.netlify.app/images/justin-thomas-1.png"
     },
     {
-      "time": "3 hours ago",
+      "time": "19 hours ago",
       "timestamp": "2026-12-11T13:40:04.000Z",
       "approvedAt": "2026-12-11T17:31:56.137Z",
       "status": "Confirmed",
@@ -151,7 +204,7 @@
       "image": "https://morningteeradarfeed.netlify.app/images/rory-mcilory-1.png"
     },
     {
-      "time": "16 hours ago",
+      "time": "Yesterday",
       "timestamp": "2026-12-11T01:00:07.841Z",
       "approvedAt": "2026-12-11T01:00:07.841Z",
       "status": "Live",
@@ -223,7 +276,7 @@
       "image": "https://morningteeradarfeed.netlify.app/images/justin-thomas-1.png"
     },
     {
-      "time": "20 hours ago",
+      "time": "Yesterday",
       "timestamp": "2026-12-10T20:34:54.000Z",
       "approvedAt": "2026-12-11T01:00:10.559Z",
       "status": "Confirmed",
@@ -240,25 +293,6 @@
       "sourceUrl": "https://sports.yahoo.com/golf/articles/pga-tour-winner-puts-health-203454879.html",
       "source": "Yahoo Golf",
       "image": "https://morningteeradarfeed.netlify.app/images/golf-placeholder-1.png"
-    },
-    {
-      "time": "19 hours ago",
-      "timestamp": "2026-12-10T21:56:11.000Z",
-      "approvedAt": "2026-12-11T01:00:10.559Z",
-      "status": "Confirmed",
-      "signal": "RSS",
-      "category": "PGA TOUR",
-      "title": "Jon Rahm Announces Career News Amid PGA Tour Uncertainty",
-      "summary": "Jon Rahm finished 2026 with renewed momentum on the DP World Tour after a productive run in the United Arab Emirates.",
-      "quickRead": "Jon Rahm confirmed his next start will be the Hero Dubai Desert Classic, played Jan.  21–24 at Emirates Golf Club.",
-      "quickContext": "",
-      "modalSummary": "",
-      "keyQuote": "",
-      "quoteAttribution": "",
-      "url": "https://sports.yahoo.com/golf/articles/jon-rahm-announces-career-news-215611050.html",
-      "sourceUrl": "https://sports.yahoo.com/golf/articles/jon-rahm-announces-career-news-215611050.html",
-      "source": "Yahoo Golf",
-      "image": "https://morningteeradarfeed.netlify.app/images/jon-rahm.png"
     }
   ],
   "weekRadar": [
@@ -294,18 +328,18 @@
     },
     {
       "label": "STORY TO WATCH",
-      "title": "Jon Rahm’s PGA Tour Future Faces Fresh Uncertainty as 2027 Decision A...",
-      "summary": "Jon Rahm confirmed his next start will be the Hero Dubai Desert Classic on Jan.",
-      "quickRead": "Jon Rahm confirmed his next start will be the Hero Dubai Desert Classic on Jan.  21-24, opening his season in Dubai as his PGA Tour return remains undecided ahead of a key 2027 eligibility decision.",
+      "title": "Justin Thomas pulls out of PNC Championship with back injury; replace...",
+      "summary": "Justin Thomas withdrew from the PNC Championship due to a back injury—the same sore back that made him pull out of last week’s Hero World Challenge...",
+      "quickRead": "Justin Thomas withdrew from the PNC Championship due to a back injury—the same sore back that made him pull out of last week’s Hero World Challenge—and Henrik Stenson will replace him in the field.  Thomas was set to play with his dad, Mike, after their 2020 win, while Stenson (now eligible for PGA Tour Champions after his LIV ban ended) will tee it up with his son, Karl.",
       "quickContext": "",
       "modalSummary": "",
       "keyQuote": "",
       "quoteAttribution": "",
-      "url": "https://sports.yahoo.com/golf/articles/jon-rahm-pga-tour-future-223002862.html",
-      "sourceUrl": "https://sports.yahoo.com/golf/articles/jon-rahm-pga-tour-future-223002862.html",
+      "url": "https://sports.yahoo.com/golf/articles/justin-thomas-pulls-pnc-championship-173029915.html",
+      "sourceUrl": "https://sports.yahoo.com/golf/articles/justin-thomas-pulls-pnc-championship-173029915.html",
       "source": "Yahoo Golf",
-      "image": "https://morningteeradarfeed.netlify.app/images/jon-rahm.png",
-      "timestamp": "2026-12-10T22:30:02.000Z"
+      "image": "https://morningteeradarfeed.netlify.app/images/justin-thomas-1.png",
+      "timestamp": "2026-12-10T17:30:29.000Z"
     }
   ],
   "checking": {
@@ -326,7 +360,7 @@
   "golfInternet": [
     {
       "id": "manual-golf-internet:https://www.reddit.com/r/golf/comments/1t5c7ty/is_this_the_world_biggest_bunker/",
-      "time": "Just now",
+      "time": "15 hours ago",
       "timestamp": "2026-12-11T17:31:45.725Z",
       "status": "Trending",
       "signal": "Reddit find",
@@ -346,7 +380,7 @@
     },
     {
       "id": "manual-golf-internet:https://www.reddit.com/r/golf/comments/1t76o8u/this_is_the_hot_dog_my_course_has_started_selling/",
-      "time": "37 min ago",
+      "time": "16 hours ago",
       "timestamp": "2026-12-11T16:54:45.725Z",
       "status": "Trending",
       "signal": "Reddit find",
@@ -368,14 +402,14 @@
   "liveLeaderboards": [
     {
       "time": "Just now",
-      "timestamp": "2026-12-11T17:32:00.798Z",
-      "approvedAt": "2026-12-11T17:32:00.798Z",
+      "timestamp": "2026-12-12T09:05:34.421Z",
+      "approvedAt": "2026-12-12T09:05:34.421Z",
       "status": "Live",
       "signal": "Leaderboard",
       "category": "PGA TOUR",
-      "title": "leads Grant Thornton Invitational at -9",
-      "summary": "is -9 today and -9 overall through 13. Closest chasers:  (-8),  (-8),  (-7).",
-      "quickRead": "is -9 today and -9 overall through 13. Closest chasers:  (-8),  (-8),  (-7).",
+      "title": "leads Grant Thornton Invitational at -14",
+      "summary": "is -14 today and -14 overall through 18. Closest chasers:  (-14),  (-13),  (-13).",
+      "quickRead": "is -14 today and -14 overall through 18. Closest chasers:  (-14),  (-13),  (-13).",
       "quickContext": "",
       "modalSummary": "",
       "keyQuote": "",
@@ -388,87 +422,34 @@
       "visualSubtitle": "Live coverage",
       "leaders": [
         {
-          "pos": "1",
+          "pos": "T1",
           "name": "",
-          "score": "-9",
-          "thru": "13"
+          "score": "-14",
+          "thru": "18"
         },
         {
-          "pos": "T2",
+          "pos": "T1",
           "name": "",
-          "score": "-8",
-          "thru": "10"
+          "score": "-14",
+          "thru": "18"
         },
         {
-          "pos": "T2",
+          "pos": "T3",
           "name": "",
-          "score": "-8",
-          "thru": "10"
+          "score": "-13",
+          "thru": "18"
         },
         {
-          "pos": "T4",
+          "pos": "T3",
           "name": "",
-          "score": "-7",
-          "thru": "12"
+          "score": "-13",
+          "thru": "18"
         },
         {
-          "pos": "T4",
+          "pos": "T3",
           "name": "",
-          "score": "-7",
-          "thru": "12"
-        }
-      ]
-    },
-    {
-      "time": "Just now",
-      "timestamp": "2026-12-11T17:32:00.798Z",
-      "approvedAt": "2026-12-11T17:32:00.798Z",
-      "status": "Live",
-      "signal": "Leaderboard",
-      "category": "PGA TOUR",
-      "title": "Travis Trace leads PGA Tour Q-School presented by Korn Ferry at -8",
-      "summary": "Travis Trace is -2 today and -8 overall through 9. Closest chasers: Adrien Dumont de Chassart (-7), Noah Goodwin (-7), Charlie Crockett (-6).",
-      "quickRead": "Travis Trace is -2 today and -8 overall through 9. Closest chasers: Adrien Dumont de Chassart (-7), Noah Goodwin (-7), Charlie Crockett (-6).",
-      "quickContext": "",
-      "modalSummary": "",
-      "keyQuote": "",
-      "quoteAttribution": "",
-      "url": "https://www.pgatour.com/leaderboard",
-      "sourceUrl": "https://www.pgatour.com/leaderboard",
-      "source": "Live Golf Data",
-      "tournament": "PGA Tour Q-School presented by Korn Ferry",
-      "liveLabel": "Live coverage",
-      "visualSubtitle": "Live coverage",
-      "leaders": [
-        {
-          "pos": "1",
-          "name": "Travis Trace",
-          "score": "-8",
-          "thru": "9"
-        },
-        {
-          "pos": "T2",
-          "name": "Adrien Dumont de Chassart",
-          "score": "-7",
-          "thru": "12"
-        },
-        {
-          "pos": "T2",
-          "name": "Noah Goodwin",
-          "score": "-7",
-          "thru": "9"
-        },
-        {
-          "pos": "T4",
-          "name": "Charlie Crockett",
-          "score": "-6",
-          "thru": "14"
-        },
-        {
-          "pos": "T4",
-          "name": "Luke Potter",
-          "score": "-6",
-          "thru": "13"
+          "score": "-13",
+          "thru": "18"
         }
       ]
     }
