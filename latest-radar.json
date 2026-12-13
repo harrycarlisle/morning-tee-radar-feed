@@ -1,6 +1,6 @@
 {
   "active": true,
-  "updatedAt": "2026-12-13T15:24:32.263Z",
+  "updatedAt": "2026-12-13T15:24:33.780Z",
   "homepageFeatures": [
     {
       "title": "Can AI Really Fix Your Golf Swing?",
@@ -264,18 +264,18 @@
   "weekRadar": [
     {
       "label": "MAJOR WATCH",
-      "title": "Phil Mickelson Dealt Harsh PGA Tour Reality: Analyst",
-      "summary": "Phil Mickelson’s future in professional golf remains uncertain after a limited 2026 season.",
-      "quickRead": "Phil Mickelson’s future in professional golf remains uncertain after a limited 2026 season.",
+      "title": "Tiger Woods Handed Major 2027 PGA Tour Update: Insider",
+      "summary": "Tiger Woods returned to competitive golf at the 2026 Hero World Challenge in the Bahamas.",
+      "quickRead": "Tiger Woods returned to competitive golf at the 2026 Hero World Challenge in the Bahamas.",
       "quickContext": "",
       "modalSummary": "",
       "keyQuote": "",
       "quoteAttribution": "",
-      "url": "https://sports.yahoo.com/golf/articles/phil-mickelson-dealt-harsh-pga-163118250.html",
-      "sourceUrl": "https://sports.yahoo.com/golf/articles/phil-mickelson-dealt-harsh-pga-163118250.html",
+      "url": "https://sports.yahoo.com/golf/articles/tiger-woods-handed-major-2027-204217202.html",
+      "sourceUrl": "https://sports.yahoo.com/golf/articles/tiger-woods-handed-major-2027-204217202.html",
       "source": "Yahoo Golf",
-      "image": "",
-      "timestamp": "2026-12-12T16:31:18.000Z"
+      "image": "https://morningteeradarfeed.netlify.app/images/tiger-woods-1.png",
+      "timestamp": "2026-12-11T20:42:17.000Z"
     },
     {
       "label": "STAR WATCH",
@@ -289,23 +289,23 @@
       "url": "https://sports.yahoo.com/golf/articles/rory-mcilroy-announces-career-news-151840715.html",
       "sourceUrl": "https://sports.yahoo.com/golf/articles/rory-mcilroy-announces-career-news-151840715.html",
       "source": "Yahoo Golf",
-      "image": "",
+      "image": "https://morningteeradarfeed.netlify.app/images/rory-mcilory-1.png",
       "timestamp": "2026-12-12T15:18:40.000Z"
     },
     {
-      "label": "MAJOR WATCH",
-      "title": "Tiger Woods Handed Major 2027 PGA Tour Update: Insider",
-      "summary": "Tiger Woods returned to competitive golf at the 2026 Hero World Challenge in the Bahamas.",
-      "quickRead": "Tiger Woods returned to competitive golf at the 2026 Hero World Challenge in the Bahamas.",
+      "label": "STORY TO WATCH",
+      "title": "Phil Mickelson Dealt Harsh PGA Tour Reality: Analyst",
+      "summary": "Phil Mickelson’s future in professional golf remains uncertain after a limited 2026 season.",
+      "quickRead": "Phil Mickelson’s future in professional golf remains uncertain after a limited 2026 season.",
       "quickContext": "",
       "modalSummary": "",
       "keyQuote": "",
       "quoteAttribution": "",
-      "url": "https://sports.yahoo.com/golf/articles/tiger-woods-handed-major-2027-204217202.html",
-      "sourceUrl": "https://sports.yahoo.com/golf/articles/tiger-woods-handed-major-2027-204217202.html",
+      "url": "https://sports.yahoo.com/golf/articles/phil-mickelson-dealt-harsh-pga-163118250.html",
+      "sourceUrl": "https://sports.yahoo.com/golf/articles/phil-mickelson-dealt-harsh-pga-163118250.html",
       "source": "Yahoo Golf",
-      "image": "https://morningteeradarfeed.netlify.app/images/tiger-woods-1.png",
-      "timestamp": "2026-12-11T20:42:17.000Z"
+      "image": "https://morningteeradarfeed.netlify.app/images/phil-mickelson.png",
+      "timestamp": "2026-12-12T16:31:18.000Z"
     }
   ],
   "checking": {
@@ -368,8 +368,8 @@
   "liveLeaderboards": [
     {
       "time": "Just now",
-      "timestamp": "2026-12-13T15:24:27.153Z",
-      "approvedAt": "2026-12-13T15:24:27.153Z",
+      "timestamp": "2026-12-13T15:24:33.642Z",
+      "approvedAt": "2026-12-13T15:24:33.642Z",
       "status": "Live",
       "signal": "Leaderboard",
       "category": "PGA TOUR",
@@ -416,6 +416,59 @@
           "name": "Henderson / Conners",
           "score": "-16",
           "thru": "1"
+        }
+      ]
+    },
+    {
+      "time": "Just now",
+      "timestamp": "2026-12-13T15:24:33.642Z",
+      "approvedAt": "2026-12-13T15:24:33.642Z",
+      "status": "Live",
+      "signal": "Leaderboard",
+      "category": "PGA TOUR",
+      "title": "Rico Hoey leads PGA Tour Q-School presented by Korn Ferry at -12",
+      "summary": "Rico Hoey is +1 today and -12 overall through 3. Closest chasers: Adrien Dumont de Chassart (-11), Travis Trace (-9), Thomas Ponder (-9).",
+      "quickRead": "Rico Hoey is +1 today and -12 overall through 3. Closest chasers: Adrien Dumont de Chassart (-11), Travis Trace (-9), Thomas Ponder (-9).",
+      "quickContext": "",
+      "modalSummary": "",
+      "keyQuote": "",
+      "quoteAttribution": "",
+      "url": "https://www.pgatour.com/leaderboard",
+      "sourceUrl": "https://www.pgatour.com/leaderboard",
+      "source": "Live Golf Data",
+      "tournament": "PGA Tour Q-School presented by Korn Ferry",
+      "liveLabel": "Live coverage",
+      "visualSubtitle": "Live coverage",
+      "leaders": [
+        {
+          "pos": "1",
+          "name": "Rico Hoey",
+          "score": "-12",
+          "thru": "3"
+        },
+        {
+          "pos": "2",
+          "name": "Adrien Dumont de Chassart",
+          "score": "-11",
+          "thru": "4"
+        },
+        {
+          "pos": "T3",
+          "name": "Travis Trace",
+          "score": "-9",
+          "thru": "4"
+        },
+        {
+          "pos": "T3",
+          "name": "Thomas Ponder",
+          "score": "-9",
+          "thru": "5"
+        },
+        {
+          "pos": "T3",
+          "name": "Adam Svensson",
+          "score": "-9",
+          "thru": "4"
         }
       ]
     }
