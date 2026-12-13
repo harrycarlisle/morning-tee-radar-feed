@@ -1,6 +1,6 @@
 {
   "active": true,
-  "updatedAt": "2026-12-12T09:05:41.483Z",
+  "updatedAt": "2026-12-13T01:44:53.645Z",
   "homepageFeatures": [
     {
       "title": "Can AI Really Fix Your Golf Swing?",
@@ -21,6 +21,61 @@
   "today": [
     {
       "time": "Just now",
+      "timestamp": "2026-12-13T01:44:53.642Z",
+      "approvedAt": "2026-12-13T01:44:53.642Z",
+      "status": "Live",
+      "signal": "Leaderboard",
+      "category": "PGA TOUR",
+      "title": "Woad / Fitzpatrick wins Grant Thornton Invitational at -21",
+      "summary": "Woad / Fitzpatrick wins Grant Thornton Invitational at -21. Nearest finishers: Romero / Koivun (-18), Henseleit / Bridgeman (-17), Henderson / Conners (-16).",
+      "quickRead": "Lottie Woad and Alex Fitzpatrick won the Grant Thornton Invitational at Tiburón Golf Club in Naples, finishing at 21-under par to take the mixed-team title.  They beat Kiara Romero/Jackson Koivun by three shots (-18), with Esther Henseleit/Jacob Bridgeman third (-17) and Brooke Henderson/Corey Conners T4 (-16), capping a 59-64 week.",
+      "quickContext": "",
+      "modalSummary": "",
+      "keyQuote": "",
+      "quoteAttribution": "",
+      "url": "https://www.pgatour.com/leaderboard",
+      "sourceUrl": "https://www.pgatour.com/leaderboard",
+      "source": "Live Golf Data",
+      "tournament": "Grant Thornton Invitational",
+      "liveLabel": "Live coverage",
+      "visualSubtitle": "Live coverage",
+      "leaders": [
+        {
+          "pos": "1",
+          "name": "Woad / Fitzpatrick",
+          "score": "-21",
+          "thru": "F"
+        },
+        {
+          "pos": "2",
+          "name": "Romero / Koivun",
+          "score": "-18",
+          "thru": "F"
+        },
+        {
+          "pos": "3",
+          "name": "Henseleit / Bridgeman",
+          "score": "-17",
+          "thru": "F"
+        },
+        {
+          "pos": "T4",
+          "name": "Henderson / Conners",
+          "score": "-16",
+          "thru": "F"
+        },
+        {
+          "pos": "T4",
+          "name": "Yin / Bhatia",
+          "score": "-16",
+          "thru": "F"
+        }
+      ]
+    }
+  ],
+  "alsoMoving": [
+    {
+      "time": "16 hours ago",
       "timestamp": "2026-12-12T09:05:34.418Z",
       "approvedAt": "2026-12-12T09:05:34.418Z",
       "status": "Live",
@@ -71,11 +126,9 @@
           "thru": "18"
         }
       ]
-    }
-  ],
-  "alsoMoving": [
+    },
     {
-      "time": "11 hours ago",
+      "time": "Yesterday",
       "timestamp": "2026-12-11T22:02:49.000Z",
       "approvedAt": "2026-12-12T09:05:35.954Z",
       "status": "Confirmed",
@@ -94,7 +147,7 @@
       "image": "https://morningteeradarfeed.netlify.app/images/golf-placeholder-1.png"
     },
     {
-      "time": "4 hours ago",
+      "time": "21 hours ago",
       "timestamp": "2026-12-12T04:28:58.000Z",
       "approvedAt": "2026-12-12T09:05:35.954Z",
       "status": "Confirmed",
@@ -113,7 +166,7 @@
       "image": "https://morningteeradarfeed.netlify.app/images/tiger-woods-1.png"
     },
     {
-      "time": "12 hours ago",
+      "time": "Yesterday",
       "timestamp": "2026-12-11T20:42:17.000Z",
       "approvedAt": "2026-12-12T09:05:35.954Z",
       "status": "Confirmed",
@@ -132,7 +185,7 @@
       "image": "https://morningteeradarfeed.netlify.app/images/tiger-woods-1.png"
     },
     {
-      "time": "15 hours ago",
+      "time": "Yesterday",
       "timestamp": "2026-12-11T17:30:00.000Z",
       "approvedAt": "2026-12-12T09:05:35.954Z",
       "status": "Confirmed",
@@ -151,7 +204,7 @@
       "image": "https://morningteeradarfeed.netlify.app/images/phil-mickelson.png"
     },
     {
-      "time": "15 hours ago",
+      "time": "Yesterday",
       "timestamp": "2026-12-11T17:31:54.054Z",
       "approvedAt": "2026-12-11T17:31:54.054Z",
       "status": "Live",
@@ -205,25 +258,6 @@
     },
     {
       "time": "Yesterday",
-      "timestamp": "2026-12-10T22:30:02.000Z",
-      "approvedAt": "2026-12-11T17:31:56.135Z",
-      "status": "Confirmed",
-      "signal": "RSS",
-      "category": "PGA TOUR",
-      "title": "Jon Rahm’s PGA Tour Future Faces Fresh Uncertainty as 2027 Decision Approaches",
-      "summary": "Jon Rahm's future on the PGA Tour remains uncertain as the Spaniard prepares for the 2027 season, with his latest tournament commitment suggesting that a return to the American circuit ma...",
-      "quickRead": "Jon Rahm confirmed his next start will be the Hero Dubai Desert Classic on Jan.  21-24, opening his season in Dubai as his PGA Tour return remains undecided ahead of a key 2027 eligibility decision.",
-      "quickContext": "",
-      "modalSummary": "",
-      "keyQuote": "",
-      "quoteAttribution": "",
-      "url": "https://sports.yahoo.com/golf/articles/jon-rahm-pga-tour-future-223002862.html",
-      "sourceUrl": "https://sports.yahoo.com/golf/articles/jon-rahm-pga-tour-future-223002862.html",
-      "source": "Yahoo Golf",
-      "image": "https://morningteeradarfeed.netlify.app/images/jon-rahm.png"
-    },
-    {
-      "time": "20 hours ago",
       "timestamp": "2026-12-11T13:00:00.000Z",
       "approvedAt": "2026-12-11T17:31:56.136Z",
       "status": "Confirmed",
@@ -242,7 +276,7 @@
       "image": "https://morningteeradarfeed.netlify.app/images/tiger-woods-1.png"
     },
     {
-      "time": "19 hours ago",
+      "time": "Yesterday",
       "timestamp": "2026-12-11T13:59:45.000Z",
       "approvedAt": "2026-12-11T17:31:56.137Z",
       "status": "Confirmed",
@@ -326,7 +360,7 @@
   "golfInternet": [
     {
       "id": "manual-golf-internet:https://www.reddit.com/r/golf/comments/1t5c7ty/is_this_the_world_biggest_bunker/",
-      "time": "Just now",
+      "time": "16 hours ago",
       "timestamp": "2026-12-12T09:05:28.946Z",
       "status": "Trending",
       "signal": "Reddit find",
@@ -346,7 +380,7 @@
     },
     {
       "id": "manual-golf-internet:https://www.reddit.com/r/golf/comments/1t76o8u/this_is_the_hot_dog_my_course_has_started_selling/",
-      "time": "37 min ago",
+      "time": "17 hours ago",
       "timestamp": "2026-12-12T08:28:28.946Z",
       "status": "Trending",
       "signal": "Reddit find",
@@ -368,14 +402,14 @@
   "liveLeaderboards": [
     {
       "time": "Just now",
-      "timestamp": "2026-12-12T09:05:39.900Z",
-      "approvedAt": "2026-12-12T09:05:39.900Z",
+      "timestamp": "2026-12-13T01:44:53.645Z",
+      "approvedAt": "2026-12-13T01:44:53.645Z",
       "status": "Live",
       "signal": "Leaderboard",
       "category": "PGA TOUR",
-      "title": "leads Grant Thornton Invitational at -14",
-      "summary": "is -14 today and -14 overall through 18. Closest chasers:  (-14),  (-13),  (-13).",
-      "quickRead": "is -14 today and -14 overall through 18. Closest chasers:  (-14),  (-13),  (-13).",
+      "title": "Woad / Fitzpatrick wins Grant Thornton Invitational at -21",
+      "summary": "Woad / Fitzpatrick wins Grant Thornton Invitational at -21. Nearest finishers: Romero / Koivun (-18), Henseleit / Bridgeman (-17), Henderson / Conners (-16).",
+      "quickRead": "Lottie Woad and Alex Fitzpatrick won the Grant Thornton Invitational at Tiburón Golf Club in Naples, finishing at 21-under par to take the mixed-team title.  They beat Kiara Romero/Jackson Koivun by three shots (-18), with Esther Henseleit/Jacob Bridgeman third (-17) and Brooke Henderson/Corey Conners T4 (-16), capping a 59-64 week.",
       "quickContext": "",
       "modalSummary": "",
       "keyQuote": "",
@@ -388,86 +422,33 @@
       "visualSubtitle": "Live coverage",
       "leaders": [
         {
-          "pos": "T1",
-          "name": "",
-          "score": "-14",
-          "thru": "18"
+          "pos": "1",
+          "name": "Woad / Fitzpatrick",
+          "score": "-21",
+          "thru": "F"
         },
         {
-          "pos": "T1",
-          "name": "",
-          "score": "-14",
-          "thru": "18"
-        },
-        {
-          "pos": "T3",
-          "name": "",
-          "score": "-13",
-          "thru": "18"
-        },
-        {
-          "pos": "T3",
-          "name": "",
-          "score": "-13",
-          "thru": "18"
-        },
-        {
-          "pos": "T3",
-          "name": "",
-          "score": "-13",
-          "thru": "18"
-        }
-      ]
-    },
-    {
-      "time": "Just now",
-      "timestamp": "2026-12-12T09:05:39.901Z",
-      "approvedAt": "2026-12-12T09:05:39.901Z",
-      "status": "Live",
-      "signal": "Leaderboard",
-      "category": "PGA TOUR",
-      "title": "Davis Riley leads PGA Tour Q-School presented by Korn Ferry at -8",
-      "summary": "Davis Riley is -5 today and -8 overall through F*. Closest chasers: Travis Trace (-8), Rico Hoey (-7), Bryan Lee (-6).",
-      "quickRead": "Davis Riley is -5 today and -8 overall through F*. Closest chasers: Travis Trace (-8), Rico Hoey (-7), Bryan Lee (-6).",
-      "quickContext": "",
-      "modalSummary": "",
-      "keyQuote": "",
-      "quoteAttribution": "",
-      "url": "https://www.pgatour.com/leaderboard",
-      "sourceUrl": "https://www.pgatour.com/leaderboard",
-      "source": "Live Golf Data",
-      "tournament": "PGA Tour Q-School presented by Korn Ferry",
-      "liveLabel": "Live coverage",
-      "visualSubtitle": "Live coverage",
-      "leaders": [
-        {
-          "pos": "T1",
-          "name": "Davis Riley",
-          "score": "-8",
-          "thru": "F*"
-        },
-        {
-          "pos": "T1",
-          "name": "Travis Trace",
-          "score": "-8",
+          "pos": "2",
+          "name": "Romero / Koivun",
+          "score": "-18",
           "thru": "F"
         },
         {
           "pos": "3",
-          "name": "Rico Hoey",
-          "score": "-7",
+          "name": "Henseleit / Bridgeman",
+          "score": "-17",
           "thru": "F"
         },
         {
           "pos": "T4",
-          "name": "Bryan Lee",
-          "score": "-6",
-          "thru": "F*"
+          "name": "Henderson / Conners",
+          "score": "-16",
+          "thru": "F"
         },
         {
           "pos": "T4",
-          "name": "Luke Potter",
-          "score": "-6",
+          "name": "Yin / Bhatia",
+          "score": "-16",
           "thru": "F"
         }
       ]
