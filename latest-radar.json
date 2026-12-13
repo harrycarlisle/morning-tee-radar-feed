@@ -1,6 +1,6 @@
 {
   "active": true,
-  "updatedAt": "2026-12-13T15:24:27.153Z",
+  "updatedAt": "2026-12-13T15:24:29.256Z",
   "homepageFeatures": [
     {
       "title": "Can AI Really Fix Your Golf Swing?",
@@ -74,6 +74,25 @@
     }
   ],
   "alsoMoving": [
+    {
+      "time": "14 hours ago",
+      "timestamp": "2026-12-13T01:00:07.000Z",
+      "approvedAt": "2026-12-13T15:24:29.254Z",
+      "status": "Confirmed",
+      "signal": "RSS",
+      "category": "PGA TOUR",
+      "title": "Dottie Pepper surprised with Hall of Fame induction",
+      "summary": "Dottie Pepper has been a fixture in professional golf for decades.",
+      "quickRead": "Dottie Pepper has been a fixture in professional golf for decades.",
+      "quickContext": "",
+      "modalSummary": "",
+      "keyQuote": "",
+      "quoteAttribution": "",
+      "url": "https://sports.yahoo.com/golf/articles/dottie-pepper-surprised-hall-fame-010007024.html",
+      "sourceUrl": "https://sports.yahoo.com/golf/articles/dottie-pepper-surprised-hall-fame-010007024.html",
+      "source": "Yahoo Golf",
+      "image": "https://morningteeradarfeed.netlify.app/images/golf-placeholder-1.png"
+    },
     {
       "time": "13 hours ago",
       "timestamp": "2026-12-13T01:44:53.642Z",
@@ -202,59 +221,6 @@
       "sourceUrl": "https://sports.yahoo.com/golf/articles/brandel-chamblee-reveals-tiger-woods-143000661.html",
       "source": "Yahoo Golf",
       "image": "https://morningteeradarfeed.netlify.app/images/tiger-woods-1.png"
-    },
-    {
-      "time": "Yesterday",
-      "timestamp": "2026-12-12T09:05:34.418Z",
-      "approvedAt": "2026-12-12T09:05:34.418Z",
-      "status": "Live",
-      "signal": "Leaderboard",
-      "category": "PGA TOUR",
-      "title": "leads Grant Thornton Invitational at -14",
-      "summary": "is -14 today and -14 overall through 18. Closest chasers:  (-14),  (-13),  (-13).",
-      "quickRead": "is -14 today and -14 overall through 18. Closest chasers:  (-14),  (-13),  (-13).",
-      "quickContext": "",
-      "modalSummary": "",
-      "keyQuote": "",
-      "quoteAttribution": "",
-      "url": "https://www.pgatour.com/leaderboard",
-      "sourceUrl": "https://www.pgatour.com/leaderboard",
-      "source": "Live Golf Data",
-      "tournament": "Grant Thornton Invitational",
-      "liveLabel": "Live coverage",
-      "visualSubtitle": "Live coverage",
-      "leaders": [
-        {
-          "pos": "T1",
-          "name": "",
-          "score": "-14",
-          "thru": "18"
-        },
-        {
-          "pos": "T1",
-          "name": "",
-          "score": "-14",
-          "thru": "18"
-        },
-        {
-          "pos": "T3",
-          "name": "",
-          "score": "-13",
-          "thru": "18"
-        },
-        {
-          "pos": "T3",
-          "name": "",
-          "score": "-13",
-          "thru": "18"
-        },
-        {
-          "pos": "T3",
-          "name": "",
-          "score": "-13",
-          "thru": "18"
-        }
-      ]
     },
     {
       "time": "Yesterday",
