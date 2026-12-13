@@ -1,6 +1,6 @@
 {
   "active": true,
-  "updatedAt": "2026-12-13T01:44:57.805Z",
+  "updatedAt": "2026-12-13T01:44:59.296Z",
   "homepageFeatures": [
     {
       "title": "Can AI Really Fix Your Golf Swing?",
@@ -263,21 +263,6 @@
   ],
   "weekRadar": [
     {
-      "label": "MAJOR WATCH",
-      "title": "Phil Mickelson Dealt Harsh PGA Tour Reality: Analyst",
-      "summary": "Phil Mickelson’s future in professional golf remains uncertain after a limited 2026 season.",
-      "quickRead": "Phil Mickelson’s future in professional golf remains uncertain after a limited 2026 season.",
-      "quickContext": "",
-      "modalSummary": "",
-      "keyQuote": "",
-      "quoteAttribution": "",
-      "url": "https://sports.yahoo.com/golf/articles/phil-mickelson-dealt-harsh-pga-163118250.html",
-      "sourceUrl": "https://sports.yahoo.com/golf/articles/phil-mickelson-dealt-harsh-pga-163118250.html",
-      "source": "Yahoo Golf",
-      "image": "",
-      "timestamp": "2026-12-12T16:31:18.000Z"
-    },
-    {
       "label": "STAR WATCH",
       "title": "Rory McIlroy Announces Career News Ahead of Golf Channel Games",
       "summary": "The 2026 Optum Golf Channel Games will bring Rory McIlroy and Scottie Scheffler together for another primetime skills competition.",
@@ -289,23 +274,38 @@
       "url": "https://sports.yahoo.com/golf/articles/rory-mcilroy-announces-career-news-151840715.html",
       "sourceUrl": "https://sports.yahoo.com/golf/articles/rory-mcilroy-announces-career-news-151840715.html",
       "source": "Yahoo Golf",
-      "image": "",
+      "image": "https://morningteeradarfeed.netlify.app/images/rory-mcilory-1.png",
       "timestamp": "2026-12-12T15:18:40.000Z"
     },
     {
       "label": "MAJOR WATCH",
-      "title": "Brandel Chamblee reveals what Tiger Woods was really like as a playin...",
-      "summary": "Tiger Woods has achieved all there is to achieve in the game of golf and the PGA Tour is the behemoth it is now purely because of his impact.",
-      "quickRead": "Tiger Woods has achieved all there is to achieve in the game of golf and the PGA Tour is the behemoth it is now purely because of his impact.",
+      "title": "Tiger Woods Handed Major 2027 PGA Tour Update: Insider",
+      "summary": "Tiger Woods returned to competitive golf at the 2026 Hero World Challenge in the Bahamas.",
+      "quickRead": "Tiger Woods returned to competitive golf at the 2026 Hero World Challenge in the Bahamas.",
       "quickContext": "",
       "modalSummary": "",
       "keyQuote": "",
       "quoteAttribution": "",
-      "url": "https://sports.yahoo.com/golf/articles/brandel-chamblee-reveals-tiger-woods-143000661.html",
-      "sourceUrl": "https://sports.yahoo.com/golf/articles/brandel-chamblee-reveals-tiger-woods-143000661.html",
+      "url": "https://sports.yahoo.com/golf/articles/tiger-woods-handed-major-2027-204217202.html",
+      "sourceUrl": "https://sports.yahoo.com/golf/articles/tiger-woods-handed-major-2027-204217202.html",
       "source": "Yahoo Golf",
-      "image": "",
-      "timestamp": "2026-12-12T14:30:00.000Z"
+      "image": "https://morningteeradarfeed.netlify.app/images/tiger-woods-1.png",
+      "timestamp": "2026-12-11T20:42:17.000Z"
+    },
+    {
+      "label": "STORY TO WATCH",
+      "title": "Phil Mickelson Dealt Harsh PGA Tour Reality: Analyst",
+      "summary": "Phil Mickelson’s future in professional golf remains uncertain after a limited 2026 season.",
+      "quickRead": "Phil Mickelson’s future in professional golf remains uncertain after a limited 2026 season.",
+      "quickContext": "",
+      "modalSummary": "",
+      "keyQuote": "",
+      "quoteAttribution": "",
+      "url": "https://sports.yahoo.com/golf/articles/phil-mickelson-dealt-harsh-pga-163118250.html",
+      "sourceUrl": "https://sports.yahoo.com/golf/articles/phil-mickelson-dealt-harsh-pga-163118250.html",
+      "source": "Yahoo Golf",
+      "image": "https://morningteeradarfeed.netlify.app/images/phil-mickelson.png",
+      "timestamp": "2026-12-12T16:31:18.000Z"
     }
   ],
   "checking": {
@@ -368,8 +368,8 @@
   "liveLeaderboards": [
     {
       "time": "Just now",
-      "timestamp": "2026-12-13T01:44:53.645Z",
-      "approvedAt": "2026-12-13T01:44:53.645Z",
+      "timestamp": "2026-12-13T01:44:59.170Z",
+      "approvedAt": "2026-12-13T01:44:59.170Z",
       "status": "Live",
       "signal": "Leaderboard",
       "category": "PGA TOUR",
@@ -415,6 +415,59 @@
           "pos": "T4",
           "name": "Yin / Bhatia",
           "score": "-16",
+          "thru": "F"
+        }
+      ]
+    },
+    {
+      "time": "Just now",
+      "timestamp": "2026-12-13T01:44:59.170Z",
+      "approvedAt": "2026-12-13T01:44:59.170Z",
+      "status": "Live",
+      "signal": "Leaderboard",
+      "category": "PGA TOUR",
+      "title": "Rico Hoey wins PGA Tour Q-School presented by Korn Ferry at -13",
+      "summary": "Rico Hoey wins PGA Tour Q-School presented by Korn Ferry at -13. Nearest finishers: Cole Hammer (-10), Greyson Sigg (-9), Adam Svensson (-9).",
+      "quickRead": "Rico Hoey wins PGA Tour Q-School presented by Korn Ferry at -13. Nearest finishers: Cole Hammer (-10), Greyson Sigg (-9), Adam Svensson (-9).",
+      "quickContext": "",
+      "modalSummary": "",
+      "keyQuote": "",
+      "quoteAttribution": "",
+      "url": "https://www.pgatour.com/leaderboard",
+      "sourceUrl": "https://www.pgatour.com/leaderboard",
+      "source": "Live Golf Data",
+      "tournament": "PGA Tour Q-School presented by Korn Ferry",
+      "liveLabel": "Live coverage",
+      "visualSubtitle": "Live coverage",
+      "leaders": [
+        {
+          "pos": "1",
+          "name": "Rico Hoey",
+          "score": "-13",
+          "thru": "F"
+        },
+        {
+          "pos": "2",
+          "name": "Cole Hammer",
+          "score": "-10",
+          "thru": "F*"
+        },
+        {
+          "pos": "T3",
+          "name": "Greyson Sigg",
+          "score": "-9",
+          "thru": "F"
+        },
+        {
+          "pos": "T3",
+          "name": "Adam Svensson",
+          "score": "-9",
+          "thru": "F"
+        },
+        {
+          "pos": "T3",
+          "name": "John Pak",
+          "score": "-9",
           "thru": "F"
         }
       ]
