@@ -1,6 +1,6 @@
 {
   "active": true,
-  "updatedAt": "2026-12-13T01:45:00.775Z",
+  "updatedAt": "2026-12-13T15:24:27.153Z",
   "homepageFeatures": [
     {
       "title": "Can AI Really Fix Your Golf Swing?",
@@ -21,6 +21,61 @@
   "today": [
     {
       "time": "Just now",
+      "timestamp": "2026-12-13T15:24:27.150Z",
+      "approvedAt": "2026-12-13T15:24:27.150Z",
+      "status": "Live",
+      "signal": "Leaderboard",
+      "category": "PGA TOUR",
+      "title": "Woad / Fitzpatrick leads Grant Thornton Invitational at -21",
+      "summary": "Woad / Fitzpatrick is -21 overall through 1. Closest chasers: Romero / Koivun (-18), Korda / Brennan (-17), Henseleit / Bridgeman (-17).",
+      "quickRead": "Lottie Woad and Alex Fitzpatrick lead the Grant Thornton Invitational at 21-under after two rounds (59-64) in the event’s four-ball (best ball) format at Tiburón Golf Club.  They’re three clear of Kiara Romero/Jackson Koivun at -18, with Nelly Korda/Michael Brennan and Esther Henseleit/Jacob Bridgeman tied for third at -17 as Round 3 gets underway.",
+      "quickContext": "",
+      "modalSummary": "",
+      "keyQuote": "",
+      "quoteAttribution": "",
+      "url": "https://www.pgatour.com/leaderboard",
+      "sourceUrl": "https://www.pgatour.com/leaderboard",
+      "source": "Live Golf Data",
+      "tournament": "Grant Thornton Invitational",
+      "liveLabel": "Live coverage",
+      "visualSubtitle": "Live coverage",
+      "leaders": [
+        {
+          "pos": "1",
+          "name": "Woad / Fitzpatrick",
+          "score": "-21",
+          "thru": "1"
+        },
+        {
+          "pos": "2",
+          "name": "Romero / Koivun",
+          "score": "-18",
+          "thru": "1"
+        },
+        {
+          "pos": "T3",
+          "name": "Korda / Brennan",
+          "score": "-17",
+          "thru": "1"
+        },
+        {
+          "pos": "T3",
+          "name": "Henseleit / Bridgeman",
+          "score": "-17",
+          "thru": "1"
+        },
+        {
+          "pos": "T5",
+          "name": "Henderson / Conners",
+          "score": "-16",
+          "thru": "1"
+        }
+      ]
+    }
+  ],
+  "alsoMoving": [
+    {
+      "time": "13 hours ago",
       "timestamp": "2026-12-13T01:44:53.642Z",
       "approvedAt": "2026-12-13T01:44:53.642Z",
       "status": "Live",
@@ -71,11 +126,9 @@
           "thru": "F"
         }
       ]
-    }
-  ],
-  "alsoMoving": [
+    },
     {
-      "time": "8 hours ago",
+      "time": "22 hours ago",
       "timestamp": "2026-12-12T16:51:40.000Z",
       "approvedAt": "2026-12-13T01:44:55.159Z",
       "status": "Confirmed",
@@ -94,7 +147,7 @@
       "image": "https://beehiiv-images-production.s3.amazonaws.com/uploads/asset/file/30843151-c38b-4dab-98ca-9c14fc78c2b0/ncaa-golf-placeholder.png?t=1780195865"
     },
     {
-      "time": "9 hours ago",
+      "time": "22 hours ago",
       "timestamp": "2026-12-12T16:31:18.000Z",
       "approvedAt": "2026-12-13T01:44:55.159Z",
       "status": "Confirmed",
@@ -113,7 +166,7 @@
       "image": "https://morningteeradarfeed.netlify.app/images/phil-mickelson.png"
     },
     {
-      "time": "10 hours ago",
+      "time": "Yesterday",
       "timestamp": "2026-12-12T15:18:40.000Z",
       "approvedAt": "2026-12-13T01:44:55.159Z",
       "status": "Confirmed",
@@ -132,7 +185,7 @@
       "image": "https://morningteeradarfeed.netlify.app/images/rory-mcilory-1.png"
     },
     {
-      "time": "11 hours ago",
+      "time": "Yesterday",
       "timestamp": "2026-12-12T14:30:00.000Z",
       "approvedAt": "2026-12-13T01:44:55.160Z",
       "status": "Confirmed",
@@ -151,7 +204,7 @@
       "image": "https://morningteeradarfeed.netlify.app/images/tiger-woods-1.png"
     },
     {
-      "time": "16 hours ago",
+      "time": "Yesterday",
       "timestamp": "2026-12-12T09:05:34.418Z",
       "approvedAt": "2026-12-12T09:05:34.418Z",
       "status": "Live",
@@ -223,7 +276,7 @@
       "image": "https://morningteeradarfeed.netlify.app/images/golf-placeholder-1.png"
     },
     {
-      "time": "21 hours ago",
+      "time": "Yesterday",
       "timestamp": "2026-12-12T04:28:58.000Z",
       "approvedAt": "2026-12-12T09:05:35.954Z",
       "status": "Confirmed",
@@ -240,43 +293,9 @@
       "sourceUrl": "https://sports.yahoo.com/golf/articles/tiger-woods-hit-rare-show-042858252.html",
       "source": "Yahoo Golf",
       "image": "https://morningteeradarfeed.netlify.app/images/tiger-woods-1.png"
-    },
-    {
-      "time": "Yesterday",
-      "timestamp": "2026-12-11T20:42:17.000Z",
-      "approvedAt": "2026-12-12T09:05:35.954Z",
-      "status": "Confirmed",
-      "signal": "RSS",
-      "category": "PGA TOUR",
-      "title": "Tiger Woods Handed Major 2027 PGA Tour Update: Insider",
-      "summary": "Tiger Woods returned to competitive golf at the 2026 Hero World Challenge in the Bahamas.",
-      "quickRead": "Tiger Woods returned to competitive golf at the 2026 Hero World Challenge in the Bahamas.",
-      "quickContext": "",
-      "modalSummary": "",
-      "keyQuote": "",
-      "quoteAttribution": "",
-      "url": "https://sports.yahoo.com/golf/articles/tiger-woods-handed-major-2027-204217202.html",
-      "sourceUrl": "https://sports.yahoo.com/golf/articles/tiger-woods-handed-major-2027-204217202.html",
-      "source": "Yahoo Golf",
-      "image": "https://morningteeradarfeed.netlify.app/images/tiger-woods-1.png"
     }
   ],
   "weekRadar": [
-    {
-      "label": "STAR WATCH",
-      "title": "Rory McIlroy Announces Career News Ahead of Golf Channel Games",
-      "summary": "The 2026 Optum Golf Channel Games will bring Rory McIlroy and Scottie Scheffler together for another primetime skills competition.",
-      "quickRead": "The 2026 Optum Golf Channel Games will bring Rory McIlroy and Scottie Scheffler together for another primetime skills competition.",
-      "quickContext": "",
-      "modalSummary": "",
-      "keyQuote": "",
-      "quoteAttribution": "",
-      "url": "https://sports.yahoo.com/golf/articles/rory-mcilroy-announces-career-news-151840715.html",
-      "sourceUrl": "https://sports.yahoo.com/golf/articles/rory-mcilroy-announces-career-news-151840715.html",
-      "source": "Yahoo Golf",
-      "image": "https://morningteeradarfeed.netlify.app/images/rory-mcilory-1.png",
-      "timestamp": "2026-12-12T15:18:40.000Z"
-    },
     {
       "label": "MAJOR WATCH",
       "title": "Tiger Woods Handed Major 2027 PGA Tour Update: Insider",
@@ -291,6 +310,21 @@
       "source": "Yahoo Golf",
       "image": "https://morningteeradarfeed.netlify.app/images/tiger-woods-1.png",
       "timestamp": "2026-12-11T20:42:17.000Z"
+    },
+    {
+      "label": "STAR WATCH",
+      "title": "Rory McIlroy Announces Career News Ahead of Golf Channel Games",
+      "summary": "The 2026 Optum Golf Channel Games will bring Rory McIlroy and Scottie Scheffler together for another primetime skills competition.",
+      "quickRead": "The 2026 Optum Golf Channel Games will bring Rory McIlroy and Scottie Scheffler together for another primetime skills competition.",
+      "quickContext": "",
+      "modalSummary": "",
+      "keyQuote": "",
+      "quoteAttribution": "",
+      "url": "https://sports.yahoo.com/golf/articles/rory-mcilroy-announces-career-news-151840715.html",
+      "sourceUrl": "https://sports.yahoo.com/golf/articles/rory-mcilroy-announces-career-news-151840715.html",
+      "source": "Yahoo Golf",
+      "image": "https://morningteeradarfeed.netlify.app/images/rory-mcilory-1.png",
+      "timestamp": "2026-12-12T15:18:40.000Z"
     },
     {
       "label": "STORY TO WATCH",
@@ -326,7 +360,7 @@
   "golfInternet": [
     {
       "id": "manual-golf-internet:https://www.reddit.com/r/golf/comments/1t5c7ty/is_this_the_world_biggest_bunker/",
-      "time": "Just now",
+      "time": "13 hours ago",
       "timestamp": "2026-12-13T01:44:48.773Z",
       "status": "Trending",
       "signal": "Reddit find",
@@ -346,7 +380,7 @@
     },
     {
       "id": "manual-golf-internet:https://www.reddit.com/r/golf/comments/1t76o8u/this_is_the_hot_dog_my_course_has_started_selling/",
-      "time": "37 min ago",
+      "time": "14 hours ago",
       "timestamp": "2026-12-13T01:07:48.773Z",
       "status": "Trending",
       "signal": "Reddit find",
@@ -368,14 +402,14 @@
   "liveLeaderboards": [
     {
       "time": "Just now",
-      "timestamp": "2026-12-13T01:44:59.170Z",
-      "approvedAt": "2026-12-13T01:44:59.170Z",
+      "timestamp": "2026-12-13T15:24:27.153Z",
+      "approvedAt": "2026-12-13T15:24:27.153Z",
       "status": "Live",
       "signal": "Leaderboard",
       "category": "PGA TOUR",
-      "title": "Woad / Fitzpatrick wins Grant Thornton Invitational at -21",
-      "summary": "Woad / Fitzpatrick wins Grant Thornton Invitational at -21. Nearest finishers: Romero / Koivun (-18), Henseleit / Bridgeman (-17), Henderson / Conners (-16).",
-      "quickRead": "Lottie Woad and Alex Fitzpatrick won the Grant Thornton Invitational at Tiburón Golf Club in Naples, finishing at 21-under par to take the mixed-team title.  They beat Kiara Romero/Jackson Koivun by three shots (-18), with Esther Henseleit/Jacob Bridgeman third (-17) and Brooke Henderson/Corey Conners T4 (-16), capping a 59-64 week.",
+      "title": "Woad / Fitzpatrick leads Grant Thornton Invitational at -21",
+      "summary": "Woad / Fitzpatrick is -21 overall through 1. Closest chasers: Romero / Koivun (-18), Korda / Brennan (-17), Henseleit / Bridgeman (-17).",
+      "quickRead": "Lottie Woad and Alex Fitzpatrick lead the Grant Thornton Invitational at 21-under after two rounds (59-64) in the event’s four-ball (best ball) format at Tiburón Golf Club.  They’re three clear of Kiara Romero/Jackson Koivun at -18, with Nelly Korda/Michael Brennan and Esther Henseleit/Jacob Bridgeman tied for third at -17 as Round 3 gets underway.",
       "quickContext": "",
       "modalSummary": "",
       "keyQuote": "",
@@ -391,84 +425,31 @@
           "pos": "1",
           "name": "Woad / Fitzpatrick",
           "score": "-21",
-          "thru": "F"
+          "thru": "1"
         },
         {
           "pos": "2",
           "name": "Romero / Koivun",
           "score": "-18",
-          "thru": "F"
+          "thru": "1"
         },
         {
-          "pos": "3",
+          "pos": "T3",
+          "name": "Korda / Brennan",
+          "score": "-17",
+          "thru": "1"
+        },
+        {
+          "pos": "T3",
           "name": "Henseleit / Bridgeman",
           "score": "-17",
-          "thru": "F"
+          "thru": "1"
         },
         {
-          "pos": "T4",
+          "pos": "T5",
           "name": "Henderson / Conners",
           "score": "-16",
-          "thru": "F"
-        },
-        {
-          "pos": "T4",
-          "name": "Yin / Bhatia",
-          "score": "-16",
-          "thru": "F"
-        }
-      ]
-    },
-    {
-      "time": "Just now",
-      "timestamp": "2026-12-13T01:44:59.170Z",
-      "approvedAt": "2026-12-13T01:44:59.170Z",
-      "status": "Live",
-      "signal": "Leaderboard",
-      "category": "PGA TOUR",
-      "title": "Rico Hoey wins PGA Tour Q-School presented by Korn Ferry at -13",
-      "summary": "Rico Hoey wins PGA Tour Q-School presented by Korn Ferry at -13. Nearest finishers: Cole Hammer (-10), Greyson Sigg (-9), Adam Svensson (-9).",
-      "quickRead": "Rico Hoey wins PGA Tour Q-School presented by Korn Ferry at -13. Nearest finishers: Cole Hammer (-10), Greyson Sigg (-9), Adam Svensson (-9).",
-      "quickContext": "",
-      "modalSummary": "",
-      "keyQuote": "",
-      "quoteAttribution": "",
-      "url": "https://www.pgatour.com/leaderboard",
-      "sourceUrl": "https://www.pgatour.com/leaderboard",
-      "source": "Live Golf Data",
-      "tournament": "PGA Tour Q-School presented by Korn Ferry",
-      "liveLabel": "Live coverage",
-      "visualSubtitle": "Live coverage",
-      "leaders": [
-        {
-          "pos": "1",
-          "name": "Rico Hoey",
-          "score": "-13",
-          "thru": "F"
-        },
-        {
-          "pos": "2",
-          "name": "Cole Hammer",
-          "score": "-10",
-          "thru": "F*"
-        },
-        {
-          "pos": "T3",
-          "name": "Greyson Sigg",
-          "score": "-9",
-          "thru": "F"
-        },
-        {
-          "pos": "T3",
-          "name": "Adam Svensson",
-          "score": "-9",
-          "thru": "F"
-        },
-        {
-          "pos": "T3",
-          "name": "John Pak",
-          "score": "-9",
-          "thru": "F"
+          "thru": "1"
         }
       ]
     }
