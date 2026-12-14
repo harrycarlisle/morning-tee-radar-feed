@@ -1,6 +1,6 @@
 {
   "active": true,
-  "updatedAt": "2026-12-14T06:00:54.308Z",
+  "updatedAt": "2026-12-14T06:00:57.344Z",
   "homepageFeatures": [
     {
       "title": "Can AI Really Fix Your Golf Swing?",
@@ -297,112 +297,5 @@
       "quickRead": "A very r/golf food discovery: one course has apparently decided the turn-dog needed a serious upgrade."
     }
   ],
-  "liveLeaderboards": [
-    {
-      "time": "Just now",
-      "timestamp": "2026-12-13T15:24:33.642Z",
-      "approvedAt": "2026-12-13T15:24:33.642Z",
-      "status": "Live",
-      "signal": "Leaderboard",
-      "category": "PGA TOUR",
-      "title": "Woad / Fitzpatrick leads Grant Thornton Invitational at -21",
-      "summary": "Woad / Fitzpatrick is -21 overall through 1. Closest chasers: Romero / Koivun (-18), Korda / Brennan (-17), Henseleit / Bridgeman (-17).",
-      "quickRead": "Lottie Woad and Alex Fitzpatrick lead the Grant Thornton Invitational at 21-under after two rounds (59-64) in the event’s four-ball (best ball) format at Tiburón Golf Club.  They’re three clear of Kiara Romero/Jackson Koivun at -18, with Nelly Korda/Michael Brennan and Esther Henseleit/Jacob Bridgeman tied for third at -17 as Round 3 gets underway.",
-      "quickContext": "",
-      "modalSummary": "",
-      "keyQuote": "",
-      "quoteAttribution": "",
-      "url": "https://www.pgatour.com/leaderboard",
-      "sourceUrl": "https://www.pgatour.com/leaderboard",
-      "source": "Live Golf Data",
-      "tournament": "Grant Thornton Invitational",
-      "liveLabel": "Live coverage",
-      "visualSubtitle": "Live coverage",
-      "leaders": [
-        {
-          "pos": "1",
-          "name": "Woad / Fitzpatrick",
-          "score": "-21",
-          "thru": "1"
-        },
-        {
-          "pos": "2",
-          "name": "Romero / Koivun",
-          "score": "-18",
-          "thru": "1"
-        },
-        {
-          "pos": "T3",
-          "name": "Korda / Brennan",
-          "score": "-17",
-          "thru": "1"
-        },
-        {
-          "pos": "T3",
-          "name": "Henseleit / Bridgeman",
-          "score": "-17",
-          "thru": "1"
-        },
-        {
-          "pos": "T5",
-          "name": "Henderson / Conners",
-          "score": "-16",
-          "thru": "1"
-        }
-      ]
-    },
-    {
-      "time": "Just now",
-      "timestamp": "2026-12-13T15:24:33.642Z",
-      "approvedAt": "2026-12-13T15:24:33.642Z",
-      "status": "Live",
-      "signal": "Leaderboard",
-      "category": "PGA TOUR",
-      "title": "Rico Hoey leads PGA Tour Q-School presented by Korn Ferry at -12",
-      "summary": "Rico Hoey is +1 today and -12 overall through 3. Closest chasers: Adrien Dumont de Chassart (-11), Travis Trace (-9), Thomas Ponder (-9).",
-      "quickRead": "Rico Hoey is +1 today and -12 overall through 3. Closest chasers: Adrien Dumont de Chassart (-11), Travis Trace (-9), Thomas Ponder (-9).",
-      "quickContext": "",
-      "modalSummary": "",
-      "keyQuote": "",
-      "quoteAttribution": "",
-      "url": "https://www.pgatour.com/leaderboard",
-      "sourceUrl": "https://www.pgatour.com/leaderboard",
-      "source": "Live Golf Data",
-      "tournament": "PGA Tour Q-School presented by Korn Ferry",
-      "liveLabel": "Live coverage",
-      "visualSubtitle": "Live coverage",
-      "leaders": [
-        {
-          "pos": "1",
-          "name": "Rico Hoey",
-          "score": "-12",
-          "thru": "3"
-        },
-        {
-          "pos": "2",
-          "name": "Adrien Dumont de Chassart",
-          "score": "-11",
-          "thru": "4"
-        },
-        {
-          "pos": "T3",
-          "name": "Travis Trace",
-          "score": "-9",
-          "thru": "4"
-        },
-        {
-          "pos": "T3",
-          "name": "Thomas Ponder",
-          "score": "-9",
-          "thru": "5"
-        },
-        {
-          "pos": "T3",
-          "name": "Adam Svensson",
-          "score": "-9",
-          "thru": "4"
-        }
-      ]
-    }
-  ]
+  "liveLeaderboards": []
 }
