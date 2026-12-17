@@ -1,6 +1,6 @@
 {
   "active": true,
-  "updatedAt": "2026-12-16T22:00:25.250Z",
+  "updatedAt": "2026-12-17T02:11:08.124Z",
   "homepageFeatures": [
     {
       "title": "Can AI Really Fix Your Golf Swing?",
@@ -20,7 +20,28 @@
   ],
   "today": [
     {
-      "time": "5 hours ago",
+      "time": "3 hours ago",
+      "timestamp": "2026-12-16T22:25:38.000Z",
+      "approvedAt": "2026-12-17T02:11:08.121Z",
+      "status": "Confirmed",
+      "signal": "RSS",
+      "category": "PGA TOUR",
+      "title": "Scottie Scheffler Ties Tiger Woods’ Streak. Five Losses Help Explain Why",
+      "summary": "In his five runner-up finishes, the 2026 PGA Tour Player of the Year took 334 shots in the final rounds.",
+      "quickRead": "Scottie Scheffler tied Tiger Woods’ PGA Tour record by winning Player of the Year for a fifth straight season, and his five runner-up finishes help explain why he didn’t win more: across those Sundays he shot 334 total final-round strokes while the five winners combined to shoot 344.  The gap suggests Scheffler wasn’t getting outplayed on closing day so much as he left himself too much to do before Sunday, even in a three-win season that came up empty in the majors.",
+      "quickContext": "",
+      "modalSummary": "",
+      "keyQuote": "",
+      "quoteAttribution": "",
+      "url": "https://sports.yahoo.com/golf/articles/scottie-scheffler-ties-tiger-woods-222538242.html",
+      "sourceUrl": "https://sports.yahoo.com/golf/articles/scottie-scheffler-ties-tiger-woods-222538242.html",
+      "source": "Yahoo Golf",
+      "image": "https://morningteeradarfeed.netlify.app/images/scottie-scheffler-5.png"
+    }
+  ],
+  "alsoMoving": [
+    {
+      "time": "9 hours ago",
       "timestamp": "2026-12-16T16:36:49.000Z",
       "approvedAt": "2026-12-16T22:00:14.435Z",
       "status": "Confirmed",
@@ -37,11 +58,9 @@
       "sourceUrl": "https://sports.yahoo.com/golf/articles/bryson-dechambeau-announces-personal-news-163649368.html",
       "source": "Yahoo Golf",
       "image": "https://morningteeradarfeed.netlify.app/images/bryson-dechambeau.png"
-    }
-  ],
-  "alsoMoving": [
+    },
     {
-      "time": "1 hour ago",
+      "time": "5 hours ago",
       "timestamp": "2026-12-16T20:23:54.000Z",
       "approvedAt": "2026-12-16T22:00:17.882Z",
       "status": "Confirmed",
@@ -60,7 +79,7 @@
       "image": "https://morningteeradarfeed.netlify.app/images/scottie-scheffler-5.png"
     },
     {
-      "time": "42 min ago",
+      "time": "4 hours ago",
       "timestamp": "2026-12-16T21:18:15.000Z",
       "approvedAt": "2026-12-16T22:00:17.882Z",
       "status": "Confirmed",
@@ -98,7 +117,7 @@
       "image": "https://morningteeradarfeed.netlify.app/images/bryson-dechambeau.png"
     },
     {
-      "time": "10 hours ago",
+      "time": "14 hours ago",
       "timestamp": "2026-12-16T11:30:00.000Z",
       "approvedAt": "2026-12-16T13:06:01.169Z",
       "status": "Confirmed",
@@ -117,7 +136,7 @@
       "image": "https://morningteeradarfeed.netlify.app/images/scottie-scheffler-5.png"
     },
     {
-      "time": "9 hours ago",
+      "time": "13 hours ago",
       "timestamp": "2026-12-16T12:29:52.000Z",
       "approvedAt": "2026-12-16T13:06:01.170Z",
       "status": "Confirmed",
@@ -172,25 +191,6 @@
       "sourceUrl": "https://sports.yahoo.com/golf/articles/2027-lpga-tournament-champions-celebrity-203049751.html",
       "source": "Yahoo Golf",
       "image": "https://morningteeradarfeed.netlify.app/images/golf-placeholder-1.png"
-    },
-    {
-      "time": "Yesterday",
-      "timestamp": "2026-12-15T15:52:38.000Z",
-      "approvedAt": "2026-12-16T01:50:13.158Z",
-      "status": "Confirmed",
-      "signal": "RSS",
-      "category": "PGA TOUR",
-      "title": "Scottie Scheffler Called Out Over Travel Habits Before Rory McIlroy Clash",
-      "summary": "Scottie Scheffler continues to dominate professional golf as World No.",
-      "quickRead": "Scottie Scheffler continues to dominate professional golf as World No.",
-      "quickContext": "",
-      "modalSummary": "",
-      "keyQuote": "",
-      "quoteAttribution": "",
-      "url": "https://sports.yahoo.com/golf/articles/scottie-scheffler-called-over-travel-155238426.html",
-      "sourceUrl": "https://sports.yahoo.com/golf/articles/scottie-scheffler-called-over-travel-155238426.html",
-      "source": "Yahoo Golf",
-      "image": "https://morningteeradarfeed.netlify.app/images/rory-mcilory-1.png"
     }
   ],
   "weekRadar": [
@@ -258,7 +258,7 @@
   "golfInternet": [
     {
       "id": "manual-golf-internet:https://www.reddit.com/r/golf/comments/1t5c7ty/is_this_the_world_biggest_bunker/",
-      "time": "Just now",
+      "time": "4 hours ago",
       "timestamp": "2026-12-16T22:00:05.240Z",
       "status": "Trending",
       "signal": "Reddit find",
@@ -278,7 +278,7 @@
     },
     {
       "id": "manual-golf-internet:https://www.reddit.com/r/golf/comments/1t76o8u/this_is_the_hot_dog_my_course_has_started_selling/",
-      "time": "37 min ago",
+      "time": "4 hours ago",
       "timestamp": "2026-12-16T21:23:05.241Z",
       "status": "Trending",
       "signal": "Reddit find",
