@@ -1,6 +1,6 @@
 {
   "active": true,
-  "updatedAt": "2026-12-19T18:01:22.152Z",
+  "updatedAt": "2026-12-19T22:43:37.552Z",
   "homepageFeatures": [
     {
       "title": "Can AI Really Fix Your Golf Swing?",
@@ -21,6 +21,27 @@
   "today": [
     {
       "time": "2 hours ago",
+      "timestamp": "2026-12-19T19:53:36.000Z",
+      "approvedAt": "2026-12-19T22:43:37.550Z",
+      "status": "Confirmed",
+      "signal": "RSS",
+      "category": "PGA TOUR",
+      "title": "‘He’ll Never Be World Number One Again’: Rory McIlroy Faces Scottie Scheffler R...",
+      "summary": "Rory McIlroy has repeatedly proved he can still deliver peak performances well into his late 30s.",
+      "quickRead": "Rory McIlroy has repeatedly proved he can still deliver peak performances well into his late 30s.",
+      "quickContext": "",
+      "modalSummary": "",
+      "keyQuote": "",
+      "quoteAttribution": "",
+      "url": "https://sports.yahoo.com/golf/articles/ll-never-world-number-one-195336646.html",
+      "sourceUrl": "https://sports.yahoo.com/golf/articles/ll-never-world-number-one-195336646.html",
+      "source": "Yahoo Golf",
+      "image": "https://morningteeradarfeed.netlify.app/images/rory-mcilory-1.png"
+    }
+  ],
+  "alsoMoving": [
+    {
+      "time": "7 hours ago",
       "timestamp": "2026-12-19T15:25:52.000Z",
       "approvedAt": "2026-12-19T18:01:15.757Z",
       "status": "Confirmed",
@@ -37,11 +58,9 @@
       "sourceUrl": "https://sports.yahoo.com/golf/articles/rory-mcilroy-hints-major-career-152552455.html",
       "source": "Yahoo Golf",
       "image": "https://morningteeradarfeed.netlify.app/images/rory-mcilory-1.png"
-    }
-  ],
-  "alsoMoving": [
+    },
     {
-      "time": "1 hour ago",
+      "time": "6 hours ago",
       "timestamp": "2026-12-19T16:21:10.000Z",
       "approvedAt": "2026-12-19T18:01:18.444Z",
       "status": "Confirmed",
@@ -60,7 +79,7 @@
       "image": "https://morningteeradarfeed.netlify.app/images/scottie-scheffler-5.png"
     },
     {
-      "time": "1 hour ago",
+      "time": "6 hours ago",
       "timestamp": "2026-12-19T16:30:00.000Z",
       "approvedAt": "2026-12-19T18:01:18.444Z",
       "status": "Confirmed",
@@ -79,7 +98,7 @@
       "image": "https://morningteeradarfeed.netlify.app/images/rory-mcilory-1.png"
     },
     {
-      "time": "2 hours ago",
+      "time": "6 hours ago",
       "timestamp": "2026-12-19T16:00:53.000Z",
       "approvedAt": "2026-12-19T18:01:18.445Z",
       "status": "Confirmed",
@@ -98,7 +117,7 @@
       "image": "https://morningteeradarfeed.netlify.app/images/golf-placeholder-1.png"
     },
     {
-      "time": "5 hours ago",
+      "time": "10 hours ago",
       "timestamp": "2026-12-19T12:02:11.000Z",
       "approvedAt": "2026-12-19T13:47:02.240Z",
       "status": "Confirmed",
@@ -117,7 +136,7 @@
       "image": "https://morningteeradarfeed.netlify.app/images/golf-placeholder-1.png"
     },
     {
-      "time": "6 hours ago",
+      "time": "11 hours ago",
       "timestamp": "2026-12-19T11:30:00.000Z",
       "approvedAt": "2026-12-19T13:47:05.617Z",
       "status": "Confirmed",
@@ -172,25 +191,6 @@
       "sourceUrl": "https://sports.yahoo.com/golf/articles/kevin-kisner-warns-mcilroy-course-161606256.html",
       "source": "Yahoo Golf",
       "image": "https://morningteeradarfeed.netlify.app/images/rory-mcilory-1.png"
-    },
-    {
-      "time": "13 hours ago",
-      "timestamp": "2026-12-19T04:01:47.000Z",
-      "approvedAt": "2026-12-19T07:21:23.394Z",
-      "status": "Confirmed",
-      "signal": "RSS",
-      "category": "GOLF",
-      "title": "\"Allows Me to Be Free\": Ex-Browns QB Johnny Manziel Opens Up on Mental Health A...",
-      "summary": "Former Cleveland Browns quarterback Johnny Manziel had to exit football as perhaps one of the most polarizing figures the sport has seen.",
-      "quickRead": "Former Cleveland Browns quarterback Johnny Manziel had to exit football as perhaps one of the most polarizing figures the sport has seen.",
-      "quickContext": "",
-      "modalSummary": "",
-      "keyQuote": "",
-      "quoteAttribution": "",
-      "url": "https://sports.yahoo.com/golf/articles/allows-free-ex-browns-qb-040147019.html",
-      "sourceUrl": "https://sports.yahoo.com/golf/articles/allows-free-ex-browns-qb-040147019.html",
-      "source": "Yahoo Golf",
-      "image": "https://morningteeradarfeed.netlify.app/images/golf-placeholder-1.png"
     }
   ],
   "weekRadar": [
@@ -258,7 +258,7 @@
   "golfInternet": [
     {
       "id": "manual-golf-internet:https://www.reddit.com/r/golf/comments/1t5c7ty/is_this_the_world_biggest_bunker/",
-      "time": "Just now",
+      "time": "4 hours ago",
       "timestamp": "2026-12-19T18:01:08.165Z",
       "status": "Trending",
       "signal": "Reddit find",
@@ -278,7 +278,7 @@
     },
     {
       "id": "manual-golf-internet:https://www.reddit.com/r/golf/comments/1t76o8u/this_is_the_hot_dog_my_course_has_started_selling/",
-      "time": "37 min ago",
+      "time": "5 hours ago",
       "timestamp": "2026-12-19T17:24:08.165Z",
       "status": "Trending",
       "signal": "Reddit find",
