@@ -1,35 +1,35 @@
 {
   "active": true,
-  "lastUpdated": "2026-12-19T19:48:47.721Z",
+  "lastUpdated": "2026-12-20T20:00:25.959Z",
   "edition": "midday",
   "label": "Updated at 12 p.m. ET",
   "title": "Today In Golf",
   "summary": "A 30-second briefing on today's biggest golf stories.",
   "items": [
     {
-      "headline": "Bjorn Reflects on Career",
-      "text": "Thomas Bjorn discusses his 30-year career, including his British Open collapse, Ryder Cup success, health issues, and legacy."
+      "headline": "Wyndham Clark dominates CJ CUP",
+      "text": "Wyndham Clark leads THE CJ CUP Byron Nelson at -30, ahead of Si Woo Kim (-27) and Scottie Scheffler (-25)."
     },
     {
-      "headline": "McIlroy Eyes DP World Role",
-      "text": "Rory McIlroy hints at a future major role with the DP World Tour after the LIV Golf collapse, having held talks with European circuit executives."
+      "headline": "Jacob Bridgeman leads Biltmore",
+      "text": "Jacob Bridgeman tops the Biltmore Championship Asheville at -26, holding off Ben James (-24) and Ricky Castillo (-23)."
     },
     {
-      "headline": "Tiger Woods' Potential Courses",
-      "text": "Tiger Woods returned to competition at the Hero World Challenge after a 2.5-year break, with analyst Rich Lerner predicting the courses where he could still win."
+      "headline": "Woad/Fitzpatrick lead Invitational",
+      "text": "The duo Woad and Matt Fitzpatrick lead the Grant Thornton Invitational at -28, with Henseleit/Bridgeman trailing at -26."
     }
   ],
-  "itemsLastUpdated": "2026-12-19T19:48:47.721Z",
+  "itemsLastUpdated": "2026-12-20T20:00:25.959Z",
   "itemsEdition": "midday",
   "usedFallback": false,
   "fallbackReason": "",
   "fallbackStage": "",
-  "lastSuccessfulStoryUpdate": "2026-12-19T19:48:47.721Z",
+  "lastSuccessfulStoryUpdate": "2026-12-20T20:00:25.959Z",
   "itemsChanged": true,
-  "sourceItemsLoaded": 12,
-  "candidateItemsSelected": 6,
+  "sourceItemsLoaded": 59,
+  "candidateItemsSelected": 16,
   "openaiAttempted": true,
-  "openaiOutputLength": 717,
+  "openaiOutputLength": 644,
   "openaiStatusCode": 200,
   "openaiErrorType": "",
   "openaiErrorCode": "",
@@ -37,14 +37,14 @@
   "openaiResponseBodyPreview": "",
   "openaiModel": "gpt-4.1-mini",
   "openaiEndpoint": "https://api.openai.com/v1/responses",
-  "openaiRequestId": "req_a7cf48866ff04c0084cbfd2194710ded",
+  "openaiRequestId": "req_0ef58345704c4e1a83197fa0224e5288",
   "openaiRetryable": null,
   "openaiFailureAt": "",
   "generatedItemsCount": 3,
   "cleanedItemsCount": 3,
   "rejectedItemsCount": 0,
   "rejectedReasons": [],
-  "diagnosticUpdatedAt": "2026-12-19T19:48:47.720Z",
+  "diagnosticUpdatedAt": "2026-12-20T20:00:25.959Z",
   "url": "https://www.morningtee.com/search",
   "cta": "See all stories ->"
 }
