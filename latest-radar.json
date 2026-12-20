@@ -1,6 +1,6 @@
 {
   "active": true,
-  "updatedAt": "2026-12-20T03:22:11.466Z",
+  "updatedAt": "2026-12-20T09:52:59.627Z",
   "homepageFeatures": [
     {
       "title": "Can AI Really Fix Your Golf Swing?",
@@ -20,7 +20,62 @@
   ],
   "today": [
     {
-      "time": "7 hours ago",
+      "time": "Just now",
+      "timestamp": "2026-12-20T09:52:59.624Z",
+      "approvedAt": "2026-12-20T09:52:59.624Z",
+      "status": "Live",
+      "signal": "Leaderboard",
+      "category": "PGA TOUR",
+      "title": "Jackson Koivun wins 3M Open at -25",
+      "summary": "Jackson Koivun wins 3M Open at -25. Nearest finishers: Scottie Scheffler (-22), Hideki Matsuyama (-20), Brian Harman (-20).",
+      "quickRead": "Jackson Koivun wins 3M Open at -25. Nearest finishers: Scottie Scheffler (-22), Hideki Matsuyama (-20), Brian Harman (-20).",
+      "quickContext": "",
+      "modalSummary": "",
+      "keyQuote": "",
+      "quoteAttribution": "",
+      "url": "https://www.pgatour.com/leaderboard",
+      "sourceUrl": "https://www.pgatour.com/leaderboard",
+      "source": "Live Golf Data",
+      "tournament": "3M Open",
+      "liveLabel": "Live coverage",
+      "visualSubtitle": "Live coverage",
+      "leaders": [
+        {
+          "pos": "1",
+          "name": "Jackson Koivun",
+          "score": "-25",
+          "thru": "F"
+        },
+        {
+          "pos": "2",
+          "name": "Scottie Scheffler",
+          "score": "-22",
+          "thru": "F"
+        },
+        {
+          "pos": "T3",
+          "name": "Hideki Matsuyama",
+          "score": "-20",
+          "thru": "F"
+        },
+        {
+          "pos": "T3",
+          "name": "Brian Harman",
+          "score": "-20",
+          "thru": "F"
+        },
+        {
+          "pos": "T3",
+          "name": "Chandler Phillips",
+          "score": "-20",
+          "thru": "F"
+        }
+      ]
+    }
+  ],
+  "alsoMoving": [
+    {
+      "time": "13 hours ago",
       "timestamp": "2026-12-19T19:53:36.000Z",
       "approvedAt": "2026-12-19T22:43:37.550Z",
       "status": "Confirmed",
@@ -37,11 +92,9 @@
       "sourceUrl": "https://sports.yahoo.com/golf/articles/ll-never-world-number-one-195336646.html",
       "source": "Yahoo Golf",
       "image": "https://morningteeradarfeed.netlify.app/images/rory-mcilory-1.png"
-    }
-  ],
-  "alsoMoving": [
+    },
     {
-      "time": "7 hours ago",
+      "time": "14 hours ago",
       "timestamp": "2026-12-19T19:33:01.000Z",
       "approvedAt": "2026-12-19T22:43:40.606Z",
       "status": "Confirmed",
@@ -60,7 +113,7 @@
       "image": "https://morningteeradarfeed.netlify.app/images/rory-mcilory-1.png"
     },
     {
-      "time": "11 hours ago",
+      "time": "18 hours ago",
       "timestamp": "2026-12-19T15:25:52.000Z",
       "approvedAt": "2026-12-19T18:01:15.757Z",
       "status": "Confirmed",
@@ -79,7 +132,7 @@
       "image": "https://morningteeradarfeed.netlify.app/images/rory-mcilory-1.png"
     },
     {
-      "time": "11 hours ago",
+      "time": "17 hours ago",
       "timestamp": "2026-12-19T16:21:10.000Z",
       "approvedAt": "2026-12-19T18:01:18.444Z",
       "status": "Confirmed",
@@ -98,7 +151,7 @@
       "image": "https://morningteeradarfeed.netlify.app/images/scottie-scheffler-5.png"
     },
     {
-      "time": "10 hours ago",
+      "time": "17 hours ago",
       "timestamp": "2026-12-19T16:30:00.000Z",
       "approvedAt": "2026-12-19T18:01:18.444Z",
       "status": "Confirmed",
@@ -117,7 +170,7 @@
       "image": "https://morningteeradarfeed.netlify.app/images/rory-mcilory-1.png"
     },
     {
-      "time": "11 hours ago",
+      "time": "17 hours ago",
       "timestamp": "2026-12-19T16:00:53.000Z",
       "approvedAt": "2026-12-19T18:01:18.445Z",
       "status": "Confirmed",
@@ -136,7 +189,7 @@
       "image": "https://morningteeradarfeed.netlify.app/images/golf-placeholder-1.png"
     },
     {
-      "time": "15 hours ago",
+      "time": "21 hours ago",
       "timestamp": "2026-12-19T12:02:11.000Z",
       "approvedAt": "2026-12-19T13:47:02.240Z",
       "status": "Confirmed",
@@ -155,7 +208,7 @@
       "image": "https://morningteeradarfeed.netlify.app/images/golf-placeholder-1.png"
     },
     {
-      "time": "15 hours ago",
+      "time": "22 hours ago",
       "timestamp": "2026-12-19T11:30:00.000Z",
       "approvedAt": "2026-12-19T13:47:05.617Z",
       "status": "Confirmed",
@@ -172,25 +225,6 @@
       "sourceUrl": "https://sports.yahoo.com/golf/articles/rich-lerner-predicts-golf-courses-113000777.html",
       "source": "Yahoo Golf",
       "image": "https://morningteeradarfeed.netlify.app/images/tiger-woods-1.png"
-    },
-    {
-      "time": "Yesterday",
-      "timestamp": "2026-12-18T17:36:44.000Z",
-      "approvedAt": "2026-12-18T20:17:34.081Z",
-      "status": "Confirmed",
-      "signal": "RSS",
-      "category": "PGA TOUR",
-      "title": "‘I See No Reason I’m Not There’: Rory McIlroy Refuses to Rule Out 2031 Ryder Cu...",
-      "summary": "Rory McIlroy has represented Europe in eight Ryder Cups, contributing to six victories with a record of 19 wins, 14 losses, and five ties.",
-      "quickRead": "Rory McIlroy said he won’t rule out playing the 2031 Ryder Cup, insisting, “I see no reason I’m not there,” as he tries to chase down Sergio Garcia’s all-time Ryder Cup points record.  If he stays competitive into his early 40s, McIlroy could add to his eight Ryder Cup appearances and six wins—and 2031 would give him another shot at matching or passing Garcia’s mark.",
-      "quickContext": "",
-      "modalSummary": "",
-      "keyQuote": "",
-      "quoteAttribution": "",
-      "url": "https://sports.yahoo.com/golf/articles/see-no-reason-m-not-173644971.html",
-      "sourceUrl": "https://sports.yahoo.com/golf/articles/see-no-reason-m-not-173644971.html",
-      "source": "Yahoo Golf",
-      "image": "https://morningteeradarfeed.netlify.app/images/rory-mcilory-1.png"
     }
   ],
   "weekRadar": [
@@ -258,7 +292,7 @@
   "golfInternet": [
     {
       "id": "manual-golf-internet:https://www.reddit.com/r/golf/comments/1t5c7ty/is_this_the_world_biggest_bunker/",
-      "time": "Just now",
+      "time": "6 hours ago",
       "timestamp": "2026-12-20T03:21:58.580Z",
       "status": "Trending",
       "signal": "Reddit find",
@@ -278,7 +312,7 @@
     },
     {
       "id": "manual-golf-internet:https://www.reddit.com/r/golf/comments/1t76o8u/this_is_the_hot_dog_my_course_has_started_selling/",
-      "time": "37 min ago",
+      "time": "7 hours ago",
       "timestamp": "2026-12-20T02:44:58.580Z",
       "status": "Trending",
       "signal": "Reddit find",
@@ -297,5 +331,59 @@
       "quickRead": "A very r/golf food discovery: one course has apparently decided the turn-dog needed a serious upgrade."
     }
   ],
-  "liveLeaderboards": []
+  "liveLeaderboards": [
+    {
+      "time": "Just now",
+      "timestamp": "2026-12-20T09:52:59.628Z",
+      "approvedAt": "2026-12-20T09:52:59.628Z",
+      "status": "Live",
+      "signal": "Leaderboard",
+      "category": "PGA TOUR",
+      "title": "Jackson Koivun wins 3M Open at -25",
+      "summary": "Jackson Koivun wins 3M Open at -25. Nearest finishers: Scottie Scheffler (-22), Hideki Matsuyama (-20), Brian Harman (-20).",
+      "quickRead": "Jackson Koivun wins 3M Open at -25. Nearest finishers: Scottie Scheffler (-22), Hideki Matsuyama (-20), Brian Harman (-20).",
+      "quickContext": "",
+      "modalSummary": "",
+      "keyQuote": "",
+      "quoteAttribution": "",
+      "url": "https://www.pgatour.com/leaderboard",
+      "sourceUrl": "https://www.pgatour.com/leaderboard",
+      "source": "Live Golf Data",
+      "tournament": "3M Open",
+      "liveLabel": "Live coverage",
+      "visualSubtitle": "Live coverage",
+      "leaders": [
+        {
+          "pos": "1",
+          "name": "Jackson Koivun",
+          "score": "-25",
+          "thru": "F"
+        },
+        {
+          "pos": "2",
+          "name": "Scottie Scheffler",
+          "score": "-22",
+          "thru": "F"
+        },
+        {
+          "pos": "T3",
+          "name": "Hideki Matsuyama",
+          "score": "-20",
+          "thru": "F"
+        },
+        {
+          "pos": "T3",
+          "name": "Brian Harman",
+          "score": "-20",
+          "thru": "F"
+        },
+        {
+          "pos": "T3",
+          "name": "Chandler Phillips",
+          "score": "-20",
+          "thru": "F"
+        }
+      ]
+    }
+  ]
 }
