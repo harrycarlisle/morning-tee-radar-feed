@@ -1,6 +1,6 @@
 {
   "active": true,
-  "updatedAt": "2026-12-22T10:57:51.139Z",
+  "updatedAt": "2026-12-22T18:39:52.277Z",
   "homepageFeatures": [
     {
       "title": "Can AI Really Fix Your Golf Swing?",
@@ -20,7 +20,28 @@
   ],
   "today": [
     {
-      "time": "3 hours ago",
+      "time": "1 hour ago",
+      "timestamp": "2026-12-22T17:26:52.000Z",
+      "approvedAt": "2026-12-22T18:39:52.273Z",
+      "status": "Confirmed",
+      "signal": "RSS",
+      "category": "PGA TOUR",
+      "title": "Rory McIlroy Announces Career News on 2027 Schedule Ahead of PGA Tour Season",
+      "summary": "The 2027 PGA Tour season is nearly here, and Rory McIlroy is starting to figure out his schedule.McIlroy’s schedule last year was unique, as he didn’t play much as he focused on the Maste...",
+      "quickRead": "The 2027 PGA Tour season is nearly here, and Rory McIlroy is starting to figure out his schedule.McIlroy’s schedule last year was unique, as he didn’t play much as he focused on the Maste...",
+      "quickContext": "",
+      "modalSummary": "",
+      "keyQuote": "",
+      "quoteAttribution": "",
+      "url": "https://sports.yahoo.com/golf/articles/rory-mcilroy-announces-career-news-172652383.html",
+      "sourceUrl": "https://sports.yahoo.com/golf/articles/rory-mcilroy-announces-career-news-172652383.html",
+      "source": "Yahoo Golf",
+      "image": "https://morningteeradarfeed.netlify.app/images/rory-mcilory-1.png"
+    }
+  ],
+  "alsoMoving": [
+    {
+      "time": "19 hours ago",
       "timestamp": "2026-12-21T23:07:40.000Z",
       "approvedAt": "2026-12-22T02:58:52.711Z",
       "status": "Confirmed",
@@ -37,11 +58,9 @@
       "sourceUrl": "https://finance.yahoo.com/media-advertising/articles/tiger-woods-rory-mcilroy-major-230740423.html",
       "source": "Yahoo Golf",
       "image": "https://morningteeradarfeed.netlify.app/images/rory-mcilory-1.png"
-    }
-  ],
-  "alsoMoving": [
+    },
     {
-      "time": "4 hours ago",
+      "time": "19 hours ago",
       "timestamp": "2026-12-21T22:45:00.000Z",
       "approvedAt": "2026-12-22T02:58:55.575Z",
       "status": "Confirmed",
@@ -60,7 +79,7 @@
       "image": "https://morningteeradarfeed.netlify.app/images/bryson-dechambeau.png"
     },
     {
-      "time": "10 hours ago",
+      "time": "Yesterday",
       "timestamp": "2026-12-21T16:04:06.000Z",
       "approvedAt": "2026-12-21T20:43:07.384Z",
       "status": "Confirmed",
@@ -79,7 +98,7 @@
       "image": "https://morningteeradarfeed.netlify.app/images/bryson-dechambeau.png"
     },
     {
-      "time": "10 hours ago",
+      "time": "Yesterday",
       "timestamp": "2026-12-21T16:30:00.000Z",
       "approvedAt": "2026-12-21T20:43:10.561Z",
       "status": "Confirmed",
@@ -98,7 +117,7 @@
       "image": "https://morningteeradarfeed.netlify.app/images/tiger-woods-1.png"
     },
     {
-      "time": "10 hours ago",
+      "time": "Yesterday",
       "timestamp": "2026-12-21T16:32:05.000Z",
       "approvedAt": "2026-12-21T20:43:10.562Z",
       "status": "Confirmed",
@@ -117,7 +136,7 @@
       "image": "https://morningteeradarfeed.netlify.app/images/seve-ballesteros.png"
     },
     {
-      "time": "10 hours ago",
+      "time": "Yesterday",
       "timestamp": "2026-12-21T16:32:50.000Z",
       "approvedAt": "2026-12-21T20:43:10.562Z",
       "status": "Confirmed",
@@ -155,7 +174,7 @@
       "image": "https://morningteeradarfeed.netlify.app/images/brooks-koepka.png"
     },
     {
-      "time": "16 hours ago",
+      "time": "Yesterday",
       "timestamp": "2026-12-21T10:30:00.000Z",
       "approvedAt": "2026-12-21T11:27:58.044Z",
       "status": "Confirmed",
@@ -172,25 +191,6 @@
       "sourceUrl": "https://sports.yahoo.com/golf/articles/justin-thomas-admits-one-part-103000405.html",
       "source": "Yahoo Golf",
       "image": "https://morningteeradarfeed.netlify.app/images/justin-thomas-1.png"
-    },
-    {
-      "time": "Yesterday",
-      "timestamp": "2026-12-20T18:41:02.000Z",
-      "approvedAt": "2026-12-21T00:23:05.075Z",
-      "status": "Confirmed",
-      "signal": "RSS",
-      "category": "PGA TOUR",
-      "title": "Tiger Woods, Rory McIlroy, Brooks Koepka headline TGL Season 3 opening doublehe...",
-      "summary": "TGL is bringing out the big names to kick off its third season, with Tiger Woods, Rory McIlroy and Brooks Koepka all set to compete.",
-      "quickRead": "Tiger Woods will play for Jupiter Links in the TGL Season 3 opener Dec.  27 at SoFi Center in Los Angeles, with Rory McIlroy and Brooks Koepka also slated to appear in the opening-night doubleheader.",
-      "quickContext": "",
-      "modalSummary": "",
-      "keyQuote": "",
-      "quoteAttribution": "",
-      "url": "https://sports.yahoo.com/golf/articles/tiger-woods-rory-mcilroy-brooks-184102120.html",
-      "sourceUrl": "https://sports.yahoo.com/golf/articles/tiger-woods-rory-mcilroy-brooks-184102120.html",
-      "source": "Yahoo Golf",
-      "image": "https://morningteeradarfeed.netlify.app/images/brooks-koepka.png"
     }
   ],
   "weekRadar": [
@@ -258,7 +258,7 @@
   "golfInternet": [
     {
       "id": "manual-golf-internet:https://www.reddit.com/r/golf/comments/1t5c7ty/is_this_the_world_biggest_bunker/",
-      "time": "Just now",
+      "time": "7 hours ago",
       "timestamp": "2026-12-22T10:57:40.825Z",
       "status": "Trending",
       "signal": "Reddit find",
@@ -278,7 +278,7 @@
     },
     {
       "id": "manual-golf-internet:https://www.reddit.com/r/golf/comments/1t76o8u/this_is_the_hot_dog_my_course_has_started_selling/",
-      "time": "37 min ago",
+      "time": "8 hours ago",
       "timestamp": "2026-12-22T10:20:40.825Z",
       "status": "Trending",
       "signal": "Reddit find",
