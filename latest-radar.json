@@ -1,6 +1,6 @@
 {
   "active": true,
-  "updatedAt": "2026-12-21T20:43:15.279Z",
+  "updatedAt": "2026-12-22T02:58:52.715Z",
   "homepageFeatures": [
     {
       "title": "Can AI Really Fix Your Golf Swing?",
@@ -20,7 +20,28 @@
   ],
   "today": [
     {
-      "time": "4 hours ago",
+      "time": "3 hours ago",
+      "timestamp": "2026-12-21T23:07:40.000Z",
+      "approvedAt": "2026-12-22T02:58:52.711Z",
+      "status": "Confirmed",
+      "signal": "RSS",
+      "category": "PGA TOUR",
+      "title": "Tiger Woods, Rory McIlroy Get Major $1.2 Billion News Ahead of TGL Return",
+      "summary": "Tiger Woods and Rory McIlroy's sports venture reached a major financial milestone as the golf superstars prepare to return for TGL's third season.",
+      "quickRead": "Tiger Woods and Rory McIlroy’s TMRW Sports just closed a funding round valuing the company at $1. 2 billion (up more than 2x since June 2024), with the Financial Times reporting it raised $110 million and expects about $100 million in revenue this year.",
+      "quickContext": "",
+      "modalSummary": "",
+      "keyQuote": "",
+      "quoteAttribution": "",
+      "url": "https://finance.yahoo.com/media-advertising/articles/tiger-woods-rory-mcilroy-major-230740423.html",
+      "sourceUrl": "https://finance.yahoo.com/media-advertising/articles/tiger-woods-rory-mcilroy-major-230740423.html",
+      "source": "Yahoo Golf",
+      "image": "https://morningteeradarfeed.netlify.app/images/rory-mcilory-1.png"
+    }
+  ],
+  "alsoMoving": [
+    {
+      "time": "10 hours ago",
       "timestamp": "2026-12-21T16:04:06.000Z",
       "approvedAt": "2026-12-21T20:43:07.384Z",
       "status": "Confirmed",
@@ -37,11 +58,9 @@
       "sourceUrl": "https://sports.yahoo.com/golf/articles/bryson-dechambeau-makes-100-million-160406415.html",
       "source": "Yahoo Golf",
       "image": "https://morningteeradarfeed.netlify.app/images/bryson-dechambeau.png"
-    }
-  ],
-  "alsoMoving": [
+    },
     {
-      "time": "4 hours ago",
+      "time": "10 hours ago",
       "timestamp": "2026-12-21T16:30:00.000Z",
       "approvedAt": "2026-12-21T20:43:10.561Z",
       "status": "Confirmed",
@@ -60,7 +79,7 @@
       "image": "https://morningteeradarfeed.netlify.app/images/tiger-woods-1.png"
     },
     {
-      "time": "4 hours ago",
+      "time": "10 hours ago",
       "timestamp": "2026-12-21T16:32:05.000Z",
       "approvedAt": "2026-12-21T20:43:10.562Z",
       "status": "Confirmed",
@@ -79,7 +98,7 @@
       "image": "https://morningteeradarfeed.netlify.app/images/seve-ballesteros.png"
     },
     {
-      "time": "4 hours ago",
+      "time": "10 hours ago",
       "timestamp": "2026-12-21T16:32:50.000Z",
       "approvedAt": "2026-12-21T20:43:10.562Z",
       "status": "Confirmed",
@@ -98,7 +117,7 @@
       "image": "https://morningteeradarfeed.netlify.app/images/golf-placeholder-1.png"
     },
     {
-      "time": "18 hours ago",
+      "time": "Yesterday",
       "timestamp": "2026-12-21T02:15:00.000Z",
       "approvedAt": "2026-12-21T11:27:54.684Z",
       "status": "Confirmed",
@@ -117,7 +136,7 @@
       "image": "https://morningteeradarfeed.netlify.app/images/brooks-koepka.png"
     },
     {
-      "time": "10 hours ago",
+      "time": "16 hours ago",
       "timestamp": "2026-12-21T10:30:00.000Z",
       "approvedAt": "2026-12-21T11:27:58.044Z",
       "status": "Confirmed",
@@ -172,28 +191,24 @@
       "sourceUrl": "https://sports.yahoo.com/golf/articles/matt-kuchar-thanks-tiger-woods-123000204.html",
       "source": "Yahoo Golf",
       "image": "https://morningteeradarfeed.netlify.app/images/tiger-woods-1.png"
-    },
+    }
+  ],
+  "weekRadar": [
     {
-      "time": "Yesterday",
-      "timestamp": "2026-12-20T20:30:00.000Z",
-      "approvedAt": "2026-12-20T21:00:55.269Z",
-      "status": "Confirmed",
-      "signal": "RSS",
-      "category": "DP TOUR",
-      "title": "Patrick Reed’s decision is a worry for the DP World Tour and a potential sign o...",
-      "summary": "There was real excitement heading into the 2027 DP World Tour season, with superstar names such as Bryson DeChambeau and Jon Rahm set to spend the year on the European circuit.",
-      "quickRead": "There was real excitement heading into the 2027 DP World Tour season, with superstar names such as Bryson DeChambeau and Jon Rahm set to spend the year on the European circuit.",
+      "label": "MAJOR WATCH",
+      "title": "Tiger Woods, Rory McIlroy Get Major $1.2 Billion News Ahead of TGL Re...",
+      "summary": "Tiger Woods and Rory McIlroy’s TMRW Sports just closed a funding round valuing the company at $1.",
+      "quickRead": "Tiger Woods and Rory McIlroy’s TMRW Sports just closed a funding round valuing the company at $1. 2 billion (up more than 2x since June 2024), with the Financial Times reporting it raised $110 million and expects about $100 million in revenue this year.",
       "quickContext": "",
       "modalSummary": "",
       "keyQuote": "",
       "quoteAttribution": "",
-      "url": "https://sports.yahoo.com/golf/articles/patrick-reed-decision-worry-dp-203000319.html",
-      "sourceUrl": "https://sports.yahoo.com/golf/articles/patrick-reed-decision-worry-dp-203000319.html",
+      "url": "https://finance.yahoo.com/media-advertising/articles/tiger-woods-rory-mcilroy-major-230740423.html",
+      "sourceUrl": "https://finance.yahoo.com/media-advertising/articles/tiger-woods-rory-mcilroy-major-230740423.html",
       "source": "Yahoo Golf",
-      "image": "https://morningteeradarfeed.netlify.app/images/bryson-dechambeau.png"
-    }
-  ],
-  "weekRadar": [
+      "image": "https://morningteeradarfeed.netlify.app/images/rory-mcilory-1.png",
+      "timestamp": "2026-12-21T23:07:40.000Z"
+    },
     {
       "label": "MAJOR WATCH",
       "title": "Stewart Cink shares his big hope for Tiger Woods after his return to...",
@@ -223,21 +238,6 @@
       "source": "Yahoo Golf",
       "image": "https://morningteeradarfeed.netlify.app/images/bryson-dechambeau.png",
       "timestamp": "2026-12-21T16:04:06.000Z"
-    },
-    {
-      "label": "STORY TO WATCH",
-      "title": "PGA Tour Confirms $14.7 Million Prize Money Drop as 2027 Schedule Shr...",
-      "summary": "The PGA Tour is preparing for a significant change to its schedule in 2027, with players set to compete for less overall prize money as the number...",
-      "quickRead": "The PGA Tour is preparing for a significant change to its schedule in 2027, with players set to compete for less overall prize money as the number of tournaments on the calendar decreases.",
-      "quickContext": "",
-      "modalSummary": "",
-      "keyQuote": "",
-      "quoteAttribution": "",
-      "url": "https://sports.yahoo.com/golf/articles/pga-tour-confirms-14-7-163250433.html",
-      "sourceUrl": "https://sports.yahoo.com/golf/articles/pga-tour-confirms-14-7-163250433.html",
-      "source": "Yahoo Golf",
-      "image": "https://morningteeradarfeed.netlify.app/images/golf-placeholder-1.png",
-      "timestamp": "2026-12-21T16:32:50.000Z"
     }
   ],
   "checking": {
@@ -258,7 +258,7 @@
   "golfInternet": [
     {
       "id": "manual-golf-internet:https://www.reddit.com/r/golf/comments/1t5c7ty/is_this_the_world_biggest_bunker/",
-      "time": "Just now",
+      "time": "6 hours ago",
       "timestamp": "2026-12-21T20:42:57.365Z",
       "status": "Trending",
       "signal": "Reddit find",
@@ -278,7 +278,7 @@
     },
     {
       "id": "manual-golf-internet:https://www.reddit.com/r/golf/comments/1t76o8u/this_is_the_hot_dog_my_course_has_started_selling/",
-      "time": "37 min ago",
+      "time": "6 hours ago",
       "timestamp": "2026-12-21T20:05:57.365Z",
       "status": "Trending",
       "signal": "Reddit find",
