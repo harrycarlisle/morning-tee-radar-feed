@@ -1,31 +1,35 @@
 {
   "active": true,
-  "lastUpdated": "2026-12-21T22:59:38.997Z",
+  "lastUpdated": "2026-12-22T21:26:00.560Z",
   "edition": "midday",
   "label": "Updated at 12 p.m. ET",
   "title": "Today In Golf",
   "summary": "A 30-second briefing on today's biggest golf stories.",
   "items": [
     {
-      "headline": "Tiger Woods TGL Return",
-      "text": "Tiger Woods will play TGL Season 3 opener Dec. 27 at SoFi Center in a rematch against Los Angeles."
+      "headline": "Scheffler Dominates Rankings",
+      "text": "Scottie Scheffler lost nearly twice as many OWGR points as anyone earned in 2026 yet still widened his ranking lead."
     },
     {
-      "headline": "PGA Tour Prize Money Cuts",
-      "text": "The PGA Tour confirms a $14.7 million prize money drop as its 2027 schedule shrinks with fewer tournaments."
+      "headline": "McIlroy’s $350M Fortune",
+      "text": "Rory McIlroy has built a fortune worth up to $350 million, highlighted by six major championship leads."
+    },
+    {
+      "headline": "McIlroy's 2027 Schedule Plans",
+      "text": "Ahead of the 2027 PGA Tour season, Rory McIlroy began determining his schedule after a unique 2026 focused on the Masters."
     }
   ],
-  "itemsLastUpdated": "2026-12-21T22:59:38.997Z",
+  "itemsLastUpdated": "2026-12-22T21:26:00.560Z",
   "itemsEdition": "midday",
   "usedFallback": false,
   "fallbackReason": "",
   "fallbackStage": "",
-  "lastSuccessfulStoryUpdate": "2026-12-21T22:59:38.997Z",
+  "lastSuccessfulStoryUpdate": "2026-12-22T21:26:00.560Z",
   "itemsChanged": true,
   "sourceItemsLoaded": 12,
   "candidateItemsSelected": 4,
   "openaiAttempted": true,
-  "openaiOutputLength": 590,
+  "openaiOutputLength": 626,
   "openaiStatusCode": 200,
   "openaiErrorType": "",
   "openaiErrorCode": "",
@@ -33,19 +37,14 @@
   "openaiResponseBodyPreview": "",
   "openaiModel": "gpt-4.1-mini",
   "openaiEndpoint": "https://api.openai.com/v1/responses",
-  "openaiRequestId": "req_087ab90db636453583212ec60e6ce33d",
+  "openaiRequestId": "req_29f66f0d841a4b3eafb288bd8677d945",
   "openaiRetryable": null,
   "openaiFailureAt": "",
   "generatedItemsCount": 3,
-  "cleanedItemsCount": 2,
-  "rejectedItemsCount": 1,
-  "rejectedReasons": [
-    {
-      "reason": "duplicate topic: pga-tour",
-      "count": 1
-    }
-  ],
-  "diagnosticUpdatedAt": "2026-12-21T22:59:38.996Z",
+  "cleanedItemsCount": 3,
+  "rejectedItemsCount": 0,
+  "rejectedReasons": [],
+  "diagnosticUpdatedAt": "2026-12-22T21:26:00.560Z",
   "url": "https://www.morningtee.com/search",
   "cta": "See all stories ->"
 }
