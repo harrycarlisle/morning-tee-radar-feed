@@ -1,35 +1,31 @@
 {
   "active": true,
-  "lastUpdated": "2026-12-22T21:26:00.560Z",
+  "lastUpdated": "2026-12-23T21:18:10.317Z",
   "edition": "midday",
   "label": "Updated at 12 p.m. ET",
   "title": "Today In Golf",
   "summary": "A 30-second briefing on today's biggest golf stories.",
   "items": [
     {
-      "headline": "Scheffler Dominates Rankings",
-      "text": "Scottie Scheffler lost nearly twice as many OWGR points as anyone earned in 2026 yet still widened his ranking lead."
+      "headline": "Lahiri Praises DeChambeau",
+      "text": "Anirban Lahiri says Bryson DeChambeau could shape golf's future beyond Tiger Woods."
     },
     {
-      "headline": "McIlroy’s $350M Fortune",
-      "text": "Rory McIlroy has built a fortune worth up to $350 million, highlighted by six major championship leads."
-    },
-    {
-      "headline": "McIlroy's 2027 Schedule Plans",
-      "text": "Ahead of the 2027 PGA Tour season, Rory McIlroy began determining his schedule after a unique 2026 focused on the Masters."
+      "headline": "Thomas Seeks Consequences",
+      "text": "Justin Thomas calls for consequences against former LIV Golf players."
     }
   ],
-  "itemsLastUpdated": "2026-12-22T21:26:00.560Z",
+  "itemsLastUpdated": "2026-12-23T21:18:10.317Z",
   "itemsEdition": "midday",
   "usedFallback": false,
   "fallbackReason": "",
   "fallbackStage": "",
-  "lastSuccessfulStoryUpdate": "2026-12-22T21:26:00.560Z",
+  "lastSuccessfulStoryUpdate": "2026-12-23T21:18:10.317Z",
   "itemsChanged": true,
   "sourceItemsLoaded": 12,
-  "candidateItemsSelected": 4,
+  "candidateItemsSelected": 2,
   "openaiAttempted": true,
-  "openaiOutputLength": 626,
+  "openaiOutputLength": 382,
   "openaiStatusCode": 200,
   "openaiErrorType": "",
   "openaiErrorCode": "",
@@ -37,14 +33,14 @@
   "openaiResponseBodyPreview": "",
   "openaiModel": "gpt-4.1-mini",
   "openaiEndpoint": "https://api.openai.com/v1/responses",
-  "openaiRequestId": "req_29f66f0d841a4b3eafb288bd8677d945",
+  "openaiRequestId": "req_a405acba4d3c4818aaf92432bab0fe60",
   "openaiRetryable": null,
   "openaiFailureAt": "",
-  "generatedItemsCount": 3,
-  "cleanedItemsCount": 3,
+  "generatedItemsCount": 2,
+  "cleanedItemsCount": 2,
   "rejectedItemsCount": 0,
   "rejectedReasons": [],
-  "diagnosticUpdatedAt": "2026-12-22T21:26:00.560Z",
+  "diagnosticUpdatedAt": "2026-12-23T21:18:10.317Z",
   "url": "https://www.morningtee.com/search",
   "cta": "See all stories ->"
 }
