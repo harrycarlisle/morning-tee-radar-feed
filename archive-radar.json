@@ -1,7 +1,27 @@
 {
   "active": true,
-  "updatedAt": "2026-12-24T04:39:23.345Z",
+  "updatedAt": "2026-12-24T13:07:36.748Z",
   "stories": [
+    {
+      "time": "1 hour ago",
+      "timestamp": "2026-12-24T11:30:00.000Z",
+      "approvedAt": "2026-12-24T13:07:35.159Z",
+      "status": "Confirmed",
+      "signal": "RSS",
+      "category": "PGA TOUR",
+      "title": "Scottie Scheffler’s win-to-missed-cut ratio compares with Tiger Woods and Jack...",
+      "summary": "The PGA Tour has made an exciting decision ahead of the 2028 season with the news that Championship Series events will include a cut.",
+      "quickRead": "The PGA Tour has made an exciting decision ahead of the 2028 season with the news that Championship Series events will include a cut.",
+      "quickContext": "",
+      "modalSummary": "",
+      "keyQuote": "",
+      "quoteAttribution": "",
+      "url": "https://sports.yahoo.com/golf/articles/scottie-scheffler-win-missed-cut-113000747.html",
+      "sourceUrl": "https://sports.yahoo.com/golf/articles/scottie-scheffler-win-missed-cut-113000747.html",
+      "source": "Yahoo Golf",
+      "image": "https://morningteeradarfeed.netlify.app/images/scottie-scheffler-5.png",
+      "archivedAt": "2026-12-24T13:07:36.748Z"
+    },
     {
       "label": "MAJOR WATCH",
       "title": "Tiger Woods Could Face 15-Event Challenge After Major PGA Tour Decision",
@@ -1853,27 +1873,6 @@
       "searchPriority": -25,
       "displayPriority": 20,
       "quickRead": "A very r/golf food discovery: one course has apparently decided the turn-dog needed a serious upgrade.",
-      "archivedAt": "2026-12-11T01:00:15.979Z"
-    },
-    {
-      "id": "manual-golf-internet:https://www.reddit.com/r/golf/comments/1t5c7ty/is_this_the_world_biggest_bunker/",
-      "time": "18 hours ago",
-      "timestamp": "2026-12-10T06:02:04.889Z",
-      "status": "Trending",
-      "signal": "Reddit find",
-      "category": "GOLF INTERNET",
-      "title": "Is this the world’s biggest bunker?",
-      "summary": "A giant bunker on r/golf has people debating whether this is a hazard, a canyon, or just golf course architecture getting dramatic.",
-      "url": "https://www.reddit.com/r/golf/comments/1t5c7ty/is_this_the_world_biggest_bunker/",
-      "source": "r/golf",
-      "image": "https://morningteeradarfeed.netlify.app/images/golf-placeholder-3.png",
-      "contentTier": "light",
-      "homepageEligible": false,
-      "topSlotEligible": false,
-      "searchTopSlotEligible": false,
-      "searchPriority": -25,
-      "displayPriority": 20,
-      "quickRead": "A giant bunker on r/golf has people debating whether this is a hazard, a canyon, or just golf course architecture getting dramatic.",
       "archivedAt": "2026-12-11T01:00:15.979Z"
     }
   ]
