@@ -1,6 +1,6 @@
 {
   "active": true,
-  "updatedAt": "2026-12-23T22:30:26.016Z",
+  "updatedAt": "2026-12-24T04:39:19.082Z",
   "homepageFeatures": [
     {
       "title": "Can AI Really Fix Your Golf Swing?",
@@ -20,7 +20,28 @@
   ],
   "today": [
     {
-      "time": "4 hours ago",
+      "time": "9 hours ago",
+      "timestamp": "2026-12-23T19:03:08.000Z",
+      "approvedAt": "2026-12-24T04:39:19.079Z",
+      "status": "Confirmed",
+      "signal": "RSS",
+      "category": "LIV",
+      "title": "'Younger Brother for Life’: Ex-LIV Golfer Opens Up on Bryson DeChambeau Bond Af...",
+      "summary": "LIV Golf may have ended, but Anirban Lahiri’s bond with Bryson DeChambeau didn’t.",
+      "quickRead": "LIV Golf may have ended, but Anirban Lahiri’s bond with Bryson DeChambeau didn’t.",
+      "quickContext": "",
+      "modalSummary": "",
+      "keyQuote": "",
+      "quoteAttribution": "",
+      "url": "https://sports.yahoo.com/golf/articles/younger-brother-life-ex-liv-190308443.html",
+      "sourceUrl": "https://sports.yahoo.com/golf/articles/younger-brother-life-ex-liv-190308443.html",
+      "source": "Yahoo Golf",
+      "image": "https://morningteeradarfeed.netlify.app/images/bryson-dechambeau.png"
+    }
+  ],
+  "alsoMoving": [
+    {
+      "time": "10 hours ago",
       "timestamp": "2026-12-23T18:30:00.000Z",
       "approvedAt": "2026-12-23T22:30:16.967Z",
       "status": "Confirmed",
@@ -37,11 +58,9 @@
       "sourceUrl": "https://sports.yahoo.com/golf/articles/brian-rolapp-even-more-reason-183000916.html",
       "source": "Yahoo Golf",
       "image": "https://morningteeradarfeed.netlify.app/images/bryson-dechambeau.png"
-    }
-  ],
-  "alsoMoving": [
+    },
     {
-      "time": "3 hours ago",
+      "time": "9 hours ago",
       "timestamp": "2026-12-23T19:21:30.000Z",
       "approvedAt": "2026-12-23T22:30:21.007Z",
       "status": "Confirmed",
@@ -60,7 +79,7 @@
       "image": "https://morningteeradarfeed.netlify.app/images/charley-hull.png"
     },
     {
-      "time": "5 hours ago",
+      "time": "11 hours ago",
       "timestamp": "2026-12-23T17:03:02.000Z",
       "approvedAt": "2026-12-23T22:30:21.008Z",
       "status": "Confirmed",
@@ -98,7 +117,7 @@
       "image": "https://morningteeradarfeed.netlify.app/images/rory-mcilory-1.png"
     },
     {
-      "time": "6 hours ago",
+      "time": "12 hours ago",
       "timestamp": "2026-12-23T15:44:46.000Z",
       "approvedAt": "2026-12-23T16:59:00.099Z",
       "status": "Confirmed",
@@ -117,7 +136,7 @@
       "image": "https://morningteeradarfeed.netlify.app/images/justin-thomas-1.png"
     },
     {
-      "time": "6 hours ago",
+      "time": "12 hours ago",
       "timestamp": "2026-12-23T16:02:40.000Z",
       "approvedAt": "2026-12-23T16:59:00.101Z",
       "status": "Confirmed",
@@ -136,7 +155,7 @@
       "image": "https://morningteeradarfeed.netlify.app/images/bryson-dechambeau.png"
     },
     {
-      "time": "23 hours ago",
+      "time": "Yesterday",
       "timestamp": "2026-12-22T22:41:33.000Z",
       "approvedAt": "2026-12-23T00:06:59.757Z",
       "status": "Confirmed",
@@ -172,25 +191,6 @@
       "sourceUrl": "https://sports.yahoo.com/golf/articles/tiger-woods-faces-important-decision-221025253.html",
       "source": "Yahoo Golf",
       "image": "https://morningteeradarfeed.netlify.app/images/tiger-woods-1.png"
-    },
-    {
-      "time": "Yesterday",
-      "timestamp": "2026-12-22T17:00:00.000Z",
-      "approvedAt": "2026-12-22T18:39:55.773Z",
-      "status": "Confirmed",
-      "signal": "RSS",
-      "category": "PGA TOUR",
-      "title": "much money Scottie Scheffler made per tournament and for every shot on the PGA...",
-      "summary": "Scottie Scheffler has completely dominated professional golf since his first PGA Tour win back in February 2022.",
-      "quickRead": "Scottie Scheffler has completely dominated professional golf since his first PGA Tour win back in February 2022.",
-      "quickContext": "",
-      "modalSummary": "",
-      "keyQuote": "",
-      "quoteAttribution": "",
-      "url": "https://sports.yahoo.com/golf/articles/much-money-scottie-scheffler-made-170000380.html",
-      "sourceUrl": "https://sports.yahoo.com/golf/articles/much-money-scottie-scheffler-made-170000380.html",
-      "source": "Yahoo Golf",
-      "image": "https://morningteeradarfeed.netlify.app/images/scottie-scheffler-5.png"
     }
   ],
   "weekRadar": [
@@ -258,7 +258,7 @@
   "golfInternet": [
     {
       "id": "manual-golf-internet:https://www.reddit.com/r/golf/comments/1t5c7ty/is_this_the_world_biggest_bunker/",
-      "time": "Just now",
+      "time": "6 hours ago",
       "timestamp": "2026-12-23T22:30:04.031Z",
       "status": "Trending",
       "signal": "Reddit find",
@@ -278,7 +278,7 @@
     },
     {
       "id": "manual-golf-internet:https://www.reddit.com/r/golf/comments/1t76o8u/this_is_the_hot_dog_my_course_has_started_selling/",
-      "time": "37 min ago",
+      "time": "6 hours ago",
       "timestamp": "2026-12-23T21:53:04.031Z",
       "status": "Trending",
       "signal": "Reddit find",
