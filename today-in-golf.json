@@ -1,31 +1,31 @@
 {
   "active": true,
-  "lastUpdated": "2026-12-23T21:18:10.317Z",
+  "lastUpdated": "2026-12-24T21:16:10.626Z",
   "edition": "midday",
   "label": "Updated at 12 p.m. ET",
   "title": "Today In Golf",
   "summary": "A 30-second briefing on today's biggest golf stories.",
   "items": [
     {
-      "headline": "Lahiri Praises DeChambeau",
-      "text": "Anirban Lahiri says Bryson DeChambeau could shape golf's future beyond Tiger Woods."
+      "headline": "Tiger Woods PGA Tour Status",
+      "text": "Tiger Woods used his top-25 career money list exemption to secure full PGA Tour eligibility for the 2027 season; Ernie Els joked Woods might face playful teasing if he plays on PGA Tour Champions."
     },
     {
-      "headline": "Thomas Seeks Consequences",
-      "text": "Justin Thomas calls for consequences against former LIV Golf players."
+      "headline": "LIV Golf Signings Stall",
+      "text": "LIV Golf struggled to sign new superstars from the PGA Tour ahead of the 2026 season, making some intriguing moves but no major signings."
     }
   ],
-  "itemsLastUpdated": "2026-12-23T21:18:10.317Z",
+  "itemsLastUpdated": "2026-12-24T21:16:10.626Z",
   "itemsEdition": "midday",
   "usedFallback": false,
   "fallbackReason": "",
   "fallbackStage": "",
-  "lastSuccessfulStoryUpdate": "2026-12-23T21:18:10.317Z",
+  "lastSuccessfulStoryUpdate": "2026-12-24T21:16:10.626Z",
   "itemsChanged": true,
   "sourceItemsLoaded": 12,
-  "candidateItemsSelected": 2,
+  "candidateItemsSelected": 3,
   "openaiAttempted": true,
-  "openaiOutputLength": 382,
+  "openaiOutputLength": 750,
   "openaiStatusCode": 200,
   "openaiErrorType": "",
   "openaiErrorCode": "",
@@ -33,14 +33,19 @@
   "openaiResponseBodyPreview": "",
   "openaiModel": "gpt-4.1-mini",
   "openaiEndpoint": "https://api.openai.com/v1/responses",
-  "openaiRequestId": "req_a405acba4d3c4818aaf92432bab0fe60",
+  "openaiRequestId": "req_05fed21ee49d4943b4b4b8a916680038",
   "openaiRetryable": null,
   "openaiFailureAt": "",
-  "generatedItemsCount": 2,
+  "generatedItemsCount": 3,
   "cleanedItemsCount": 2,
-  "rejectedItemsCount": 0,
-  "rejectedReasons": [],
-  "diagnosticUpdatedAt": "2026-12-23T21:18:10.317Z",
+  "rejectedItemsCount": 1,
+  "rejectedReasons": [
+    {
+      "reason": "duplicate topic: pga-tour",
+      "count": 1
+    }
+  ],
+  "diagnosticUpdatedAt": "2026-12-24T21:16:10.626Z",
   "url": "https://www.morningtee.com/search",
   "cta": "See all stories ->"
 }
