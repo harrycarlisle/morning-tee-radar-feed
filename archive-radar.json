@@ -1,7 +1,28 @@
 {
   "active": true,
-  "updatedAt": "2026-12-24T13:07:40.516Z",
+  "updatedAt": "2026-12-24T13:07:44.065Z",
   "stories": [
+    {
+      "id": "manual-golf-internet:https://www.reddit.com/r/golf/comments/1t76o8u/this_is_the_hot_dog_my_course_has_started_selling/",
+      "time": "37 min ago",
+      "timestamp": "2026-12-24T12:30:29.582Z",
+      "status": "Trending",
+      "signal": "Reddit find",
+      "category": "GOLF INTERNET",
+      "title": "A golf course hot dog built for the internet",
+      "summary": "A very r/golf food discovery: one course has apparently decided the turn-dog needed a serious upgrade.",
+      "url": "https://www.reddit.com/r/golf/comments/1t76o8u/this_is_the_hot_dog_my_course_has_started_selling/",
+      "source": "r/golf",
+      "image": "https://morningteeradarfeed.netlify.app/images/golf-placeholder-3.png",
+      "contentTier": "light",
+      "homepageEligible": false,
+      "topSlotEligible": false,
+      "searchTopSlotEligible": false,
+      "searchPriority": -25,
+      "displayPriority": 20,
+      "quickRead": "A very r/golf food discovery: one course has apparently decided the turn-dog needed a serious upgrade.",
+      "archivedAt": "2026-12-24T13:07:44.065Z"
+    },
     {
       "id": "manual-golf-internet:https://www.reddit.com/r/golf/comments/1t5c7ty/is_this_the_world_biggest_bunker/",
       "time": "Just now",
@@ -1857,22 +1878,6 @@
       "sourceUrl": "https://sports.yahoo.com/golf/articles/brandel-chamblee-suggests-real-reason-130000164.html",
       "source": "Yahoo Golf",
       "image": "https://morningteeradarfeed.netlify.app/images/tiger-woods-1.png",
-      "archivedAt": "2026-12-11T17:31:57.509Z"
-    },
-    {
-      "label": "STAR WATCH",
-      "title": "Luke Potter returns to TPC Sawgrass with PGA Tour dream in sight afte...",
-      "summary": "Potter, who gained notoriety for heckling Rory McIlroy during the 2024 Players Championship week, opened Q-School with a 65 in bid for Tour card.",
-      "quickRead": "Potter, who gained notoriety for heckling Rory McIlroy during the 2024 Players Championship week, opened Q-School with a 65 in bid for Tour card.",
-      "quickContext": "",
-      "modalSummary": "",
-      "keyQuote": "",
-      "quoteAttribution": "",
-      "url": "https://sports.yahoo.com/golf/articles/luke-potter-returns-tpc-sawgrass-134004275.html",
-      "sourceUrl": "https://sports.yahoo.com/golf/articles/luke-potter-returns-tpc-sawgrass-134004275.html",
-      "source": "Yahoo Golf",
-      "image": "https://morningteeradarfeed.netlify.app/images/rory-mcilory-1.png",
-      "timestamp": "2026-12-11T13:40:04.000Z",
       "archivedAt": "2026-12-11T17:31:57.509Z"
     }
   ]
