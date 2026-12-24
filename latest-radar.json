@@ -1,6 +1,6 @@
 {
   "active": true,
-  "updatedAt": "2026-12-24T19:45:42.304Z",
+  "updatedAt": "2026-12-24T23:52:39.088Z",
   "homepageFeatures": [
     {
       "title": "Can AI Really Fix Your Golf Swing?",
@@ -20,7 +20,28 @@
   ],
   "today": [
     {
-      "time": "2 hours ago",
+      "time": "5 hours ago",
+      "timestamp": "2026-12-24T18:00:50.000Z",
+      "approvedAt": "2026-12-24T23:52:39.085Z",
+      "status": "Confirmed",
+      "signal": "RSS",
+      "category": "PGA TOUR",
+      "title": "Best PGA Tour stats of 2026: Scheffler's historic season, record-breaking scori...",
+      "summary": "The 2026 PGA Tour season produced its share of unforgettable shots, historic performances and statistical oddities.",
+      "quickRead": "The 2026 PGA Tour season produced its share of unforgettable shots, historic performances and statistical oddities.",
+      "quickContext": "",
+      "modalSummary": "",
+      "keyQuote": "",
+      "quoteAttribution": "",
+      "url": "https://sports.yahoo.com/golf/articles/best-pga-tour-stats-2026-180050355.html",
+      "sourceUrl": "https://sports.yahoo.com/golf/articles/best-pga-tour-stats-2026-180050355.html",
+      "source": "Yahoo Golf",
+      "image": "https://morningteeradarfeed.netlify.app/images/scottie-scheffler-5.png"
+    }
+  ],
+  "alsoMoving": [
+    {
+      "time": "6 hours ago",
       "timestamp": "2026-12-24T17:30:00.000Z",
       "approvedAt": "2026-12-24T19:45:33.317Z",
       "status": "Confirmed",
@@ -37,11 +58,9 @@
       "sourceUrl": "https://sports.yahoo.com/golf/articles/max-greyserman-performed-pga-tour-173000187.html",
       "source": "Yahoo Golf",
       "image": "https://morningteeradarfeed.netlify.app/images/golf-placeholder-1.png"
-    }
-  ],
-  "alsoMoving": [
+    },
     {
-      "time": "17 hours ago",
+      "time": "21 hours ago",
       "timestamp": "2026-12-24T02:13:57.000Z",
       "approvedAt": "2026-12-24T19:45:36.914Z",
       "status": "Confirmed",
@@ -79,7 +98,7 @@
       "image": "https://morningteeradarfeed.netlify.app/images/bryson-dechambeau.png"
     },
     {
-      "time": "8 hours ago",
+      "time": "12 hours ago",
       "timestamp": "2026-12-24T11:30:00.000Z",
       "approvedAt": "2026-12-24T13:07:35.159Z",
       "status": "Confirmed",
@@ -98,7 +117,7 @@
       "image": "https://morningteeradarfeed.netlify.app/images/scottie-scheffler-5.png"
     },
     {
-      "time": "20 hours ago",
+      "time": "Yesterday",
       "timestamp": "2026-12-23T23:14:12.000Z",
       "approvedAt": "2026-12-24T04:39:22.080Z",
       "status": "Confirmed",
@@ -172,25 +191,6 @@
       "sourceUrl": "https://sports.yahoo.com/golf/articles/rory-mcilroy-wife-erica-stoll-170302433.html",
       "source": "Yahoo Golf",
       "image": "https://morningteeradarfeed.netlify.app/images/rory-mcilory-1.png"
-    },
-    {
-      "time": "Yesterday",
-      "timestamp": "2026-12-23T15:44:46.000Z",
-      "approvedAt": "2026-12-23T16:59:00.099Z",
-      "status": "Confirmed",
-      "signal": "RSS",
-      "category": "PGA TOUR",
-      "title": "Justin Thomas Wants ‘Consequences’ for Ex-LIV Golf Stars",
-      "summary": "Justin Thomas has spent much of his career among professional golf’s leading players.",
-      "quickRead": "Justin Thomas has spent much of his career among professional golf’s leading players.",
-      "quickContext": "",
-      "modalSummary": "",
-      "keyQuote": "",
-      "quoteAttribution": "",
-      "url": "https://sports.yahoo.com/golf/articles/justin-thomas-wants-consequences-ex-154446349.html",
-      "sourceUrl": "https://sports.yahoo.com/golf/articles/justin-thomas-wants-consequences-ex-154446349.html",
-      "source": "Yahoo Golf",
-      "image": "https://morningteeradarfeed.netlify.app/images/justin-thomas-1.png"
     }
   ],
   "weekRadar": [
@@ -211,21 +211,6 @@
     },
     {
       "label": "MAJOR WATCH",
-      "title": "Tiger Woods Could Face 15-Event Challenge After Major PGA Tour Decision",
-      "summary": "Tiger Woods formally activated his one-time PGA Tour career money-list exemption to secure full playing eligibility for the 2027 season, a move tha...",
-      "quickRead": "Tiger Woods formally activated his one-time PGA Tour career money-list exemption to secure full playing eligibility for the 2027 season, a move that likely puts him on a clock to tee it up in at least 15 events to have a path into the Tour’s 2028 Championship Series model.  After finishing last at the Hero World Challenge, the decision matters because it signals he’s aiming for a much heavier schedule—health permitting—rather than just a few starts.",
-      "quickContext": "",
-      "modalSummary": "",
-      "keyQuote": "",
-      "quoteAttribution": "",
-      "url": "https://sports.yahoo.com/golf/articles/tiger-woods-could-face-15-231412269.html",
-      "sourceUrl": "https://sports.yahoo.com/golf/articles/tiger-woods-could-face-15-231412269.html",
-      "source": "Yahoo Golf",
-      "image": "https://morningteeradarfeed.netlify.app/images/tiger-woods-1.png",
-      "timestamp": "2026-12-23T23:14:12.000Z"
-    },
-    {
-      "label": "MAJOR WATCH",
       "title": "Scottie Scheffler, Charley Hull & More Leave Fans in Stitches With La...",
       "summary": "We are used to watching Scottie Scheffler, Charley Hull, Rory McIlroy, and Collin Morikawa getting extremely animated about their putts at major ch...",
       "quickRead": "We are used to watching Scottie Scheffler, Charley Hull, Rory McIlroy, and Collin Morikawa getting extremely animated about their putts at major championships, but nothing beats seeing th...",
@@ -238,6 +223,21 @@
       "source": "Yahoo Golf",
       "image": "https://morningteeradarfeed.netlify.app/images/charley-hull.png",
       "timestamp": "2026-12-23T19:21:30.000Z"
+    },
+    {
+      "label": "MAJOR WATCH",
+      "title": "Tiger Woods Could Face 15-Event Challenge After Major PGA Tour Decision",
+      "summary": "Tiger Woods formally activated his one-time PGA Tour career money-list exemption to secure full playing eligibility for the 2027 season, a move tha...",
+      "quickRead": "Tiger Woods formally activated his one-time PGA Tour career money-list exemption to secure full playing eligibility for the 2027 season, a move that likely puts him on a clock to tee it up in at least 15 events to have a path into the Tour’s 2028 Championship Series model.  After finishing last at the Hero World Challenge, the decision matters because it signals he’s aiming for a much heavier schedule—health permitting—rather than just a few starts.",
+      "quickContext": "",
+      "modalSummary": "",
+      "keyQuote": "",
+      "quoteAttribution": "",
+      "url": "https://sports.yahoo.com/golf/articles/tiger-woods-could-face-15-231412269.html",
+      "sourceUrl": "https://sports.yahoo.com/golf/articles/tiger-woods-could-face-15-231412269.html",
+      "source": "Yahoo Golf",
+      "image": "https://morningteeradarfeed.netlify.app/images/tiger-woods-1.png",
+      "timestamp": "2026-12-23T23:14:12.000Z"
     }
   ],
   "checking": {
@@ -258,7 +258,7 @@
   "golfInternet": [
     {
       "id": "manual-golf-internet:https://www.reddit.com/r/golf/comments/1t5c7ty/is_this_the_world_biggest_bunker/",
-      "time": "Just now",
+      "time": "4 hours ago",
       "timestamp": "2026-12-24T19:45:23.653Z",
       "status": "Trending",
       "signal": "Reddit find",
@@ -278,7 +278,7 @@
     },
     {
       "id": "manual-golf-internet:https://www.reddit.com/r/golf/comments/1t76o8u/this_is_the_hot_dog_my_course_has_started_selling/",
-      "time": "37 min ago",
+      "time": "4 hours ago",
       "timestamp": "2026-12-24T19:08:23.654Z",
       "status": "Trending",
       "signal": "Reddit find",
