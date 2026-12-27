@@ -1,6 +1,6 @@
 {
   "active": true,
-  "updatedAt": "2026-12-27T21:33:26.971Z",
+  "updatedAt": "2026-12-27T21:58:08.797Z",
   "homepageFeatures": [
     {
       "title": "Can AI Really Fix Your Golf Swing?",
@@ -40,6 +40,25 @@
     }
   ],
   "alsoMoving": [
+    {
+      "time": "30 min ago",
+      "timestamp": "2026-12-27T21:27:41.000Z",
+      "approvedAt": "2026-12-27T21:58:08.793Z",
+      "status": "Confirmed",
+      "signal": "RSS",
+      "category": "PGA TOUR",
+      "title": "Rory McIlroy, Brooks Koepka for PGA Tour upper-tier event in PB Gardens",
+      "summary": "Rory McIlroy, Brooks Koepka want to see Tiger Woods' Genesis Invitational at PGA National, giving Palm Beach County a PGA Tour Championship Series event.",
+      "quickRead": "Rory McIlroy, Brooks Koepka want to see Tiger Woods' Genesis Invitational at PGA National, giving Palm Beach County a PGA Tour Championship Series event.",
+      "quickContext": "",
+      "modalSummary": "",
+      "keyQuote": "",
+      "quoteAttribution": "",
+      "url": "https://sports.yahoo.com/golf/articles/rory-mcilroy-brooks-koepka-pga-212741805.html",
+      "sourceUrl": "https://sports.yahoo.com/golf/articles/rory-mcilroy-brooks-koepka-pga-212741805.html",
+      "source": "Yahoo Golf",
+      "image": "https://morningteeradarfeed.netlify.app/images/brooks-koepka.png"
+    },
     {
       "time": "1 hour ago",
       "timestamp": "2026-12-27T20:45:17.000Z",
@@ -172,43 +191,9 @@
       "sourceUrl": "https://sports.yahoo.com/golf/articles/tax-filing-reveals-tiger-woods-164636783.html",
       "source": "Yahoo Golf",
       "image": "https://morningteeradarfeed.netlify.app/images/tiger-woods-1.png"
-    },
-    {
-      "time": "Yesterday",
-      "timestamp": "2026-12-26T21:53:54.000Z",
-      "approvedAt": "2026-12-26T23:19:57.624Z",
-      "status": "Confirmed",
-      "signal": "RSS",
-      "category": "LPGA",
-      "title": "The real reason Lexi Thompson stepped away from full-time LPGA schedule",
-      "summary": "Lexi Thompson has been one of the better golfers in the LPGA for years, but she stepped away from a full-time schedule in 2025.",
-      "quickRead": "Lexi Thompson has been one of the better golfers in the LPGA for years, but she stepped away from a full-time schedule in 2025.",
-      "quickContext": "",
-      "modalSummary": "",
-      "keyQuote": "",
-      "quoteAttribution": "",
-      "url": "https://sports.yahoo.com/golf/articles/real-reason-lexi-thompson-stepped-215354513.html",
-      "sourceUrl": "https://sports.yahoo.com/golf/articles/real-reason-lexi-thompson-stepped-215354513.html",
-      "source": "Yahoo Golf",
-      "image": "https://beehiiv-images-production.s3.amazonaws.com/uploads/asset/file/5ce999ea-cf87-4ea0-921a-20a094dcf48b/lpga-placeholder.png?t=1780196630"
     }
   ],
   "weekRadar": [
-    {
-      "label": "MAJOR WATCH",
-      "title": "‘I Think I Still Have a Chance’: Golf Pro Makes Major Career Decision...",
-      "summary": "There are many Japanese golfers, like Ai Suzuki, who are content to play on the JLPGA Tour.",
-      "quickRead": "There are many Japanese golfers, like Ai Suzuki, who are content to play on the JLPGA Tour.",
-      "quickContext": "",
-      "modalSummary": "",
-      "keyQuote": "",
-      "quoteAttribution": "",
-      "url": "https://sports.yahoo.com/golf/articles/think-still-chance-golf-pro-215552266.html",
-      "sourceUrl": "https://sports.yahoo.com/golf/articles/think-still-chance-golf-pro-215552266.html",
-      "source": "Yahoo Golf",
-      "image": "https://morningteeradarfeed.netlify.app/images/golf-placeholder-1.png",
-      "timestamp": "2026-12-26T21:55:52.000Z"
-    },
     {
       "label": "LIV WATCH",
       "title": "TGL leaderboard, scores, live updates for season 3 with Tiger Woods p...",
@@ -238,6 +223,21 @@
       "source": "Yahoo Golf",
       "image": "https://morningteeradarfeed.netlify.app/images/scottie-scheffler-5.png",
       "timestamp": "2026-12-27T16:38:55.000Z"
+    },
+    {
+      "label": "MAJOR WATCH",
+      "title": "‘I Think I Still Have a Chance’: Golf Pro Makes Major Career Decision...",
+      "summary": "There are many Japanese golfers, like Ai Suzuki, who are content to play on the JLPGA Tour.",
+      "quickRead": "There are many Japanese golfers, like Ai Suzuki, who are content to play on the JLPGA Tour.",
+      "quickContext": "",
+      "modalSummary": "",
+      "keyQuote": "",
+      "quoteAttribution": "",
+      "url": "https://sports.yahoo.com/golf/articles/think-still-chance-golf-pro-215552266.html",
+      "sourceUrl": "https://sports.yahoo.com/golf/articles/think-still-chance-golf-pro-215552266.html",
+      "source": "Yahoo Golf",
+      "image": "https://morningteeradarfeed.netlify.app/images/golf-placeholder-1.png",
+      "timestamp": "2026-12-26T21:55:52.000Z"
     }
   ],
   "checking": {
