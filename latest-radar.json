@@ -1,6 +1,6 @@
 {
   "active": true,
-  "updatedAt": "2026-12-29T04:06:27.686Z",
+  "updatedAt": "2026-12-29T14:26:45.751Z",
   "homepageFeatures": [
     {
       "title": "Can AI Really Fix Your Golf Swing?",
@@ -21,6 +21,27 @@
   "today": [
     {
       "time": "7 hours ago",
+      "timestamp": "2026-12-29T06:30:26.000Z",
+      "approvedAt": "2026-12-29T14:26:45.748Z",
+      "status": "Confirmed",
+      "signal": "RSS",
+      "category": "PGA TOUR",
+      "title": "Rory McIlroy And Brooks Koepka Back Florida Move For Genesis",
+      "summary": "Rory McIlroy and Brooks Koepka want the Genesis Invitational to move to Florida in 2028, citing the high number of pros living near Palm Beach Gardens.",
+      "quickRead": "Rory McIlroy and Brooks Koepka want the Genesis Invitational to move to Florida in 2028, citing the high number of pros living near Palm Beach Gardens.",
+      "quickContext": "",
+      "modalSummary": "",
+      "keyQuote": "",
+      "quoteAttribution": "",
+      "url": "https://sports.yahoo.com/golf/articles/rory-mcilroy-brooks-koepka-back-063026003.html",
+      "sourceUrl": "https://sports.yahoo.com/golf/articles/rory-mcilroy-brooks-koepka-back-063026003.html",
+      "source": "Yahoo Golf",
+      "image": "https://morningteeradarfeed.netlify.app/images/brooks-koepka.png"
+    }
+  ],
+  "alsoMoving": [
+    {
+      "time": "18 hours ago",
       "timestamp": "2026-12-28T20:19:38.000Z",
       "approvedAt": "2026-12-29T04:06:19.547Z",
       "status": "Confirmed",
@@ -37,11 +58,9 @@
       "sourceUrl": "https://sports.yahoo.com/golf/articles/rory-mcilroy-backs-potential-move-201938535.html",
       "source": "Yahoo Golf",
       "image": "https://morningteeradarfeed.netlify.app/images/rory-mcilory-1.png"
-    }
-  ],
-  "alsoMoving": [
+    },
     {
-      "time": "7 hours ago",
+      "time": "17 hours ago",
       "timestamp": "2026-12-28T21:00:44.000Z",
       "approvedAt": "2026-12-29T04:06:23.498Z",
       "status": "Confirmed",
@@ -60,7 +79,7 @@
       "image": "https://morningteeradarfeed.netlify.app/images/bryson-dechambeau.png"
     },
     {
-      "time": "16 hours ago",
+      "time": "Yesterday",
       "timestamp": "2026-12-28T11:35:42.000Z",
       "approvedAt": "2026-12-28T20:33:55.110Z",
       "status": "Confirmed",
@@ -79,7 +98,7 @@
       "image": "https://morningteeradarfeed.netlify.app/images/bryson-dechambeau.png"
     },
     {
-      "time": "12 hours ago",
+      "time": "22 hours ago",
       "timestamp": "2026-12-28T15:57:38.000Z",
       "approvedAt": "2026-12-28T20:33:58.151Z",
       "status": "Confirmed",
@@ -98,7 +117,7 @@
       "image": "https://morningteeradarfeed.netlify.app/images/nelly-korda-versus.png"
     },
     {
-      "time": "14 hours ago",
+      "time": "Yesterday",
       "timestamp": "2026-12-28T13:56:41.000Z",
       "approvedAt": "2026-12-28T20:33:58.152Z",
       "status": "Confirmed",
@@ -117,7 +136,7 @@
       "image": "https://morningteeradarfeed.netlify.app/images/tiger-woods-1.png"
     },
     {
-      "time": "10 hours ago",
+      "time": "20 hours ago",
       "timestamp": "2026-12-28T17:41:37.000Z",
       "approvedAt": "2026-12-28T20:33:58.152Z",
       "status": "Confirmed",
@@ -155,7 +174,7 @@
       "image": "https://morningteeradarfeed.netlify.app/images/brooks-koepka.png"
     },
     {
-      "time": "23 hours ago",
+      "time": "Yesterday",
       "timestamp": "2026-12-28T04:49:14.000Z",
       "approvedAt": "2026-12-28T09:15:09.827Z",
       "status": "Confirmed",
@@ -170,25 +189,6 @@
       "quoteAttribution": "",
       "url": "https://sports.yahoo.com/golf/articles/tiger-woods-reveals-major-comeback-044914766.html",
       "sourceUrl": "https://sports.yahoo.com/golf/articles/tiger-woods-reveals-major-comeback-044914766.html",
-      "source": "Yahoo Golf",
-      "image": "https://morningteeradarfeed.netlify.app/images/tiger-woods-1.png"
-    },
-    {
-      "time": "21 hours ago",
-      "timestamp": "2026-12-28T06:16:39.000Z",
-      "approvedAt": "2026-12-28T09:15:09.827Z",
-      "status": "Confirmed",
-      "signal": "RSS",
-      "category": "GOLF",
-      "title": "Tour Confidential: Tiger's intriguing 2027 announcement, golf resolutions",
-      "summary": "GOLF's editors discuss Tiger Woods' 2027 schedule announcement, the most intriguing parts of a Tiger return on a loaded major calendar, and their own resolutions.",
-      "quickRead": "GOLF's editors discuss Tiger Woods' 2027 schedule announcement, the most intriguing parts of a Tiger return on a loaded major calendar, and their own resolutions.",
-      "quickContext": "",
-      "modalSummary": "",
-      "keyQuote": "",
-      "quoteAttribution": "",
-      "url": "https://sports.yahoo.com/golf/articles/tour-confidential-tigers-intriguing-2027-061639877.html",
-      "sourceUrl": "https://sports.yahoo.com/golf/articles/tour-confidential-tigers-intriguing-2027-061639877.html",
       "source": "Yahoo Golf",
       "image": "https://morningteeradarfeed.netlify.app/images/tiger-woods-1.png"
     }
@@ -258,7 +258,7 @@
   "golfInternet": [
     {
       "id": "manual-golf-internet:https://www.reddit.com/r/golf/comments/1t5c7ty/is_this_the_world_biggest_bunker/",
-      "time": "Just now",
+      "time": "10 hours ago",
       "timestamp": "2026-12-29T04:06:12.866Z",
       "status": "Trending",
       "signal": "Reddit find",
@@ -278,7 +278,7 @@
     },
     {
       "id": "manual-golf-internet:https://www.reddit.com/r/golf/comments/1t76o8u/this_is_the_hot_dog_my_course_has_started_selling/",
-      "time": "37 min ago",
+      "time": "10 hours ago",
       "timestamp": "2026-12-29T03:29:12.867Z",
       "status": "Trending",
       "signal": "Reddit find",
