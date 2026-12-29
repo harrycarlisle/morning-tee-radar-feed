@@ -1,6 +1,6 @@
 {
   "active": true,
-  "updatedAt": "2026-12-28T20:34:02.329Z",
+  "updatedAt": "2026-12-29T04:06:19.550Z",
   "homepageFeatures": [
     {
       "title": "Can AI Really Fix Your Golf Swing?",
@@ -20,7 +20,28 @@
   ],
   "today": [
     {
-      "time": "8 hours ago",
+      "time": "7 hours ago",
+      "timestamp": "2026-12-28T20:19:38.000Z",
+      "approvedAt": "2026-12-29T04:06:19.547Z",
+      "status": "Confirmed",
+      "signal": "RSS",
+      "category": "PGA TOUR",
+      "title": "Rory McIlroy Backs Potential Move for Tiger Woods’ Tournament",
+      "summary": "The PGA Tour is preparing for a major schedule overhaul in 2028, introducing a new Championship Series.",
+      "quickRead": "The PGA Tour is preparing for a major schedule overhaul in 2028, introducing a new Championship Series.",
+      "quickContext": "",
+      "modalSummary": "",
+      "keyQuote": "",
+      "quoteAttribution": "",
+      "url": "https://sports.yahoo.com/golf/articles/rory-mcilroy-backs-potential-move-201938535.html",
+      "sourceUrl": "https://sports.yahoo.com/golf/articles/rory-mcilroy-backs-potential-move-201938535.html",
+      "source": "Yahoo Golf",
+      "image": "https://morningteeradarfeed.netlify.app/images/rory-mcilory-1.png"
+    }
+  ],
+  "alsoMoving": [
+    {
+      "time": "16 hours ago",
       "timestamp": "2026-12-28T11:35:42.000Z",
       "approvedAt": "2026-12-28T20:33:55.110Z",
       "status": "Confirmed",
@@ -37,11 +58,9 @@
       "sourceUrl": "https://sports.yahoo.com/golf/articles/bryson-dechambeau-confirms-first-tournament-113542770.html",
       "source": "Yahoo Golf",
       "image": "https://morningteeradarfeed.netlify.app/images/bryson-dechambeau.png"
-    }
-  ],
-  "alsoMoving": [
+    },
     {
-      "time": "4 hours ago",
+      "time": "12 hours ago",
       "timestamp": "2026-12-28T15:57:38.000Z",
       "approvedAt": "2026-12-28T20:33:58.151Z",
       "status": "Confirmed",
@@ -60,7 +79,7 @@
       "image": "https://morningteeradarfeed.netlify.app/images/nelly-korda-versus.png"
     },
     {
-      "time": "6 hours ago",
+      "time": "14 hours ago",
       "timestamp": "2026-12-28T13:56:41.000Z",
       "approvedAt": "2026-12-28T20:33:58.152Z",
       "status": "Confirmed",
@@ -79,7 +98,7 @@
       "image": "https://morningteeradarfeed.netlify.app/images/tiger-woods-1.png"
     },
     {
-      "time": "2 hours ago",
+      "time": "10 hours ago",
       "timestamp": "2026-12-28T17:41:37.000Z",
       "approvedAt": "2026-12-28T20:33:58.152Z",
       "status": "Confirmed",
@@ -98,7 +117,7 @@
       "image": "https://morningteeradarfeed.netlify.app/images/tiger-woods-1.png"
     },
     {
-      "time": "20 hours ago",
+      "time": "Yesterday",
       "timestamp": "2026-12-28T00:27:23.000Z",
       "approvedAt": "2026-12-28T09:15:06.427Z",
       "status": "Confirmed",
@@ -117,7 +136,7 @@
       "image": "https://morningteeradarfeed.netlify.app/images/brooks-koepka.png"
     },
     {
-      "time": "15 hours ago",
+      "time": "23 hours ago",
       "timestamp": "2026-12-28T04:49:14.000Z",
       "approvedAt": "2026-12-28T09:15:09.827Z",
       "status": "Confirmed",
@@ -136,7 +155,7 @@
       "image": "https://morningteeradarfeed.netlify.app/images/tiger-woods-1.png"
     },
     {
-      "time": "14 hours ago",
+      "time": "21 hours ago",
       "timestamp": "2026-12-28T06:16:39.000Z",
       "approvedAt": "2026-12-28T09:15:09.827Z",
       "status": "Confirmed",
@@ -172,42 +191,23 @@
       "sourceUrl": "https://sports.yahoo.com/golf/articles/tgl-leaderboard-scores-live-updates-173022473.html",
       "source": "Yahoo Golf",
       "image": "https://morningteeradarfeed.netlify.app/images/rory-mcilory-1.png"
-    },
-    {
-      "time": "22 hours ago",
-      "timestamp": "2026-12-27T22:18:19.000Z",
-      "approvedAt": "2026-12-28T01:54:52.504Z",
-      "status": "Confirmed",
-      "signal": "RSS",
-      "category": "PGA TOUR",
-      "title": "Justin Thomas & Wife Jill Near Major Personal Milestone Ahead of 2027",
-      "summary": "Justin Thomas and wife Jill are preparing for a major family milestone as the PGA Tour star recovers from a back injury.",
-      "quickRead": "Justin Thomas and wife Jill are preparing for a major family milestone as the PGA Tour star recovers from a back injury.",
-      "quickContext": "",
-      "modalSummary": "",
-      "keyQuote": "",
-      "quoteAttribution": "",
-      "url": "https://sports.yahoo.com/golf/articles/justin-thomas-wife-jill-near-221819944.html",
-      "sourceUrl": "https://sports.yahoo.com/golf/articles/justin-thomas-wife-jill-near-221819944.html",
-      "source": "Yahoo Golf",
-      "image": "https://morningteeradarfeed.netlify.app/images/justin-thomas-1.png"
     }
   ],
   "weekRadar": [
     {
       "label": "MAJOR WATCH",
-      "title": "Golf's 2026 year in review: From Rory's back-to-back Masters wins to...",
-      "summary": "The sport of golf saw everything in 2026, including Rory McIlroy winning a rare second consecutive Masters title, Nelly Korda winning back-to-back...",
-      "quickRead": "The sport of golf saw everything in 2026, including Rory McIlroy winning a rare second consecutive Masters title, Nelly Korda winning back-to-back majors, LIV disbanding, the PGA Tour get...",
+      "title": "Rory McIlroy Backs Potential Move for Tiger Woods’ Tournament",
+      "summary": "The PGA Tour is preparing for a major schedule overhaul in 2028, introducing a new Championship Series.",
+      "quickRead": "The PGA Tour is preparing for a major schedule overhaul in 2028, introducing a new Championship Series.",
       "quickContext": "",
       "modalSummary": "",
       "keyQuote": "",
       "quoteAttribution": "",
-      "url": "https://sports.yahoo.com/golf/articles/golfs-2026-review-rorys-back-155738499.html",
-      "sourceUrl": "https://sports.yahoo.com/golf/articles/golfs-2026-review-rorys-back-155738499.html",
+      "url": "https://sports.yahoo.com/golf/articles/rory-mcilroy-backs-potential-move-201938535.html",
+      "sourceUrl": "https://sports.yahoo.com/golf/articles/rory-mcilroy-backs-potential-move-201938535.html",
       "source": "Yahoo Golf",
-      "image": "https://morningteeradarfeed.netlify.app/images/nelly-korda-versus.png",
-      "timestamp": "2026-12-28T15:57:38.000Z"
+      "image": "https://morningteeradarfeed.netlify.app/images/rory-mcilory-1.png",
+      "timestamp": "2026-12-28T20:19:38.000Z"
     },
     {
       "label": "MAJOR WATCH",
@@ -258,7 +258,7 @@
   "golfInternet": [
     {
       "id": "manual-golf-internet:https://www.reddit.com/r/golf/comments/1t5c7ty/is_this_the_world_biggest_bunker/",
-      "time": "Just now",
+      "time": "7 hours ago",
       "timestamp": "2026-12-28T20:33:42.462Z",
       "status": "Trending",
       "signal": "Reddit find",
@@ -278,7 +278,7 @@
     },
     {
       "id": "manual-golf-internet:https://www.reddit.com/r/golf/comments/1t76o8u/this_is_the_hot_dog_my_course_has_started_selling/",
-      "time": "37 min ago",
+      "time": "8 hours ago",
       "timestamp": "2026-12-28T19:56:42.462Z",
       "status": "Trending",
       "signal": "Reddit find",
