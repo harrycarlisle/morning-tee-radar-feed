@@ -1,35 +1,31 @@
 {
   "active": true,
-  "lastUpdated": "2026-12-29T22:12:06.482Z",
+  "lastUpdated": "2026-12-30T22:02:33.414Z",
   "edition": "midday",
   "label": "Updated at 12 p.m. ET",
   "title": "Today In Golf",
   "summary": "A 30-second briefing on today's biggest golf stories.",
   "items": [
     {
-      "headline": "Scheffler Tops PGA Earnings",
-      "text": "Scottie Scheffler leads all-time PGA Tour earnings with over $130 million prize money in his career."
+      "headline": "DeChambeau Names Dream Guests",
+      "text": "Bryson DeChambeau named Tiger Woods and Rory McIlroy as dream guests for his Break 50 YouTube series despite past tensions and LIV Golf fallout."
     },
     {
-      "headline": "DeChambeau Backs Off LIV Claim",
-      "text": "Bryson DeChambeau plans to drop his $15 million LIV Golf bankruptcy claim to help unpaid vendors ahead of January payouts."
-    },
-    {
-      "headline": "Tiger Aims 2027 Majors Return",
-      "text": "Tiger Woods targets playing all four majors in 2027, using the Hero World Challenge and TGL season opener as key comeback steps."
+      "headline": "Koepka Shares Family News",
+      "text": "Brooks Koepka and wife Jena Sims revealed personal family news amid his career with five major championships and 47 weeks as world No. 1."
     }
   ],
-  "itemsLastUpdated": "2026-12-29T22:12:06.482Z",
+  "itemsLastUpdated": "2026-12-30T22:02:33.414Z",
   "itemsEdition": "midday",
   "usedFallback": false,
   "fallbackReason": "",
   "fallbackStage": "",
-  "lastSuccessfulStoryUpdate": "2026-12-29T22:12:06.482Z",
+  "lastSuccessfulStoryUpdate": "2026-12-30T22:02:33.414Z",
   "itemsChanged": true,
   "sourceItemsLoaded": 12,
-  "candidateItemsSelected": 8,
+  "candidateItemsSelected": 4,
   "openaiAttempted": true,
-  "openaiOutputLength": 642,
+  "openaiOutputLength": 706,
   "openaiStatusCode": 200,
   "openaiErrorType": "",
   "openaiErrorCode": "",
@@ -37,14 +33,19 @@
   "openaiResponseBodyPreview": "",
   "openaiModel": "gpt-4.1-mini",
   "openaiEndpoint": "https://api.openai.com/v1/responses",
-  "openaiRequestId": "req_08b972c7bf9a44faaaef597f43bfb40a",
+  "openaiRequestId": "req_418f5e008ec245219ab8f34e6c746e41",
   "openaiRetryable": null,
   "openaiFailureAt": "",
   "generatedItemsCount": 3,
-  "cleanedItemsCount": 3,
-  "rejectedItemsCount": 0,
-  "rejectedReasons": [],
-  "diagnosticUpdatedAt": "2026-12-29T22:12:06.481Z",
+  "cleanedItemsCount": 2,
+  "rejectedItemsCount": 1,
+  "rejectedReasons": [
+    {
+      "reason": "duplicate topic: liv",
+      "count": 1
+    }
+  ],
+  "diagnosticUpdatedAt": "2026-12-30T22:02:33.413Z",
   "url": "https://www.morningtee.com/search",
   "cta": "See all stories ->"
 }
