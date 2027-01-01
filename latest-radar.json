@@ -1,6 +1,6 @@
 {
   "active": true,
-  "updatedAt": "2026-12-31T23:04:21.988Z",
+  "updatedAt": "2027-01-01T05:02:43.150Z",
   "homepageFeatures": [
     {
       "title": "Can AI Really Fix Your Golf Swing?",
@@ -20,7 +20,28 @@
   ],
   "today": [
     {
-      "time": "8 hours ago",
+      "time": "5 hours ago",
+      "timestamp": "2026-12-31T23:23:55.000Z",
+      "approvedAt": "2027-01-01T05:02:43.147Z",
+      "status": "Confirmed",
+      "signal": "RSS",
+      "category": "GOLF",
+      "title": "Tiger Woods Leaves Reporter Pleading for His Job in Hilarious Exchange",
+      "summary": "As it turns out, some of Tiger Woods' former Ryder Cup teammates might understand why he was so reluctant to answer.",
+      "quickRead": "As it turns out, some of Tiger Woods' former Ryder Cup teammates might understand why he was so reluctant to answer.",
+      "quickContext": "",
+      "modalSummary": "",
+      "keyQuote": "",
+      "quoteAttribution": "",
+      "url": "https://sports.yahoo.com/golf/articles/tiger-woods-leaves-reporter-pleading-232355993.html",
+      "sourceUrl": "https://sports.yahoo.com/golf/articles/tiger-woods-leaves-reporter-pleading-232355993.html",
+      "source": "Yahoo Golf",
+      "image": "https://morningteeradarfeed.netlify.app/images/tiger-woods-1.png"
+    }
+  ],
+  "alsoMoving": [
+    {
+      "time": "14 hours ago",
       "timestamp": "2026-12-31T14:55:50.000Z",
       "approvedAt": "2026-12-31T17:40:33.602Z",
       "status": "Confirmed",
@@ -37,11 +58,9 @@
       "sourceUrl": "https://sports.yahoo.com/golf/articles/bryson-dechambeau-sends-rory-mcilroy-145550639.html",
       "source": "Yahoo Golf",
       "image": "https://morningteeradarfeed.netlify.app/images/bryson-dechambeau.png"
-    }
-  ],
-  "alsoMoving": [
+    },
     {
-      "time": "4 hours ago",
+      "time": "10 hours ago",
       "timestamp": "2026-12-31T18:20:32.000Z",
       "approvedAt": "2026-12-31T23:04:17.730Z",
       "status": "Confirmed",
@@ -60,7 +79,7 @@
       "image": "https://morningteeradarfeed.netlify.app/images/bryson-dechambeau.png"
     },
     {
-      "time": "5 hours ago",
+      "time": "11 hours ago",
       "timestamp": "2026-12-31T17:28:34.000Z",
       "approvedAt": "2026-12-31T23:04:17.730Z",
       "status": "Confirmed",
@@ -79,7 +98,7 @@
       "image": "https://morningteeradarfeed.netlify.app/images/bryson-dechambeau.png"
     },
     {
-      "time": "6 hours ago",
+      "time": "12 hours ago",
       "timestamp": "2026-12-31T17:00:05.000Z",
       "approvedAt": "2026-12-31T17:40:36.860Z",
       "status": "Confirmed",
@@ -98,7 +117,7 @@
       "image": "https://morningteeradarfeed.netlify.app/images/rory-mcilory-1.png"
     },
     {
-      "time": "7 hours ago",
+      "time": "13 hours ago",
       "timestamp": "2026-12-31T15:25:33.000Z",
       "approvedAt": "2026-12-31T17:40:36.860Z",
       "status": "Confirmed",
@@ -117,7 +136,7 @@
       "image": "https://morningteeradarfeed.netlify.app/images/justin-rose.png"
     },
     {
-      "time": "18 hours ago",
+      "time": "Yesterday",
       "timestamp": "2026-12-31T04:09:43.000Z",
       "approvedAt": "2026-12-31T08:54:20.861Z",
       "status": "Confirmed",
@@ -172,42 +191,23 @@
       "sourceUrl": "https://sports.yahoo.com/golf/articles/t-see-overcome-scottie-rory-181332421.html",
       "source": "Yahoo Golf",
       "image": "https://morningteeradarfeed.netlify.app/images/rory-mcilory-1.png"
-    },
-    {
-      "time": "Yesterday",
-      "timestamp": "2026-12-30T18:21:30.000Z",
-      "approvedAt": "2026-12-31T00:50:41.718Z",
-      "status": "Confirmed",
-      "signal": "RSS",
-      "category": "DP TOUR",
-      "title": "Bryson DeChambeau Freed By New Jersey Court, Keeps Crushers Ownership",
-      "summary": "Bryson DeChambeau settles with LIV Golf, keeping his Crushers brand.",
-      "quickRead": "Bryson DeChambeau settles with LIV Golf, keeping his Crushers brand.",
-      "quickContext": "",
-      "modalSummary": "",
-      "keyQuote": "",
-      "quoteAttribution": "",
-      "url": "https://sports.yahoo.com/golf/articles/bryson-dechambeau-freed-jersey-court-182130887.html",
-      "sourceUrl": "https://sports.yahoo.com/golf/articles/bryson-dechambeau-freed-jersey-court-182130887.html",
-      "source": "Yahoo Golf",
-      "image": "https://morningteeradarfeed.netlify.app/images/bryson-dechambeau.png"
     }
   ],
   "weekRadar": [
     {
-      "label": "STAR WATCH",
-      "title": "Bryson DeChambeau Sends Rory McIlroy Unexpected Invite Amid Feud",
-      "summary": "Bryson DeChambeau publicly invited Rory McIlroy to appear on his YouTube “Break 50” series, calling McIlroy a “dream guest” despite their long-runn...",
-      "quickRead": "Bryson DeChambeau publicly invited Rory McIlroy to appear on his YouTube “Break 50” series, calling McIlroy a “dream guest” despite their long-running on-course tension.  If Rory accepts, it would put two of golf’s biggest stars from opposite sides of the PGA Tour–LIV divide together on camera, and it could be a rare public thaw in their feud.",
+      "label": "MAJOR WATCH",
+      "title": "DeChambeau And McIlroy Lock In Dubai Desert Classic Lineup",
+      "summary": "Bryson DeChambeau and Rory McIlroy confirm their spots for the Hero Dubai Desert Classic, marking a major field for the January 2027 event.",
+      "quickRead": "Bryson DeChambeau and Rory McIlroy confirm their spots for the Hero Dubai Desert Classic, marking a major field for the January 2027 event.",
       "quickContext": "",
       "modalSummary": "",
       "keyQuote": "",
       "quoteAttribution": "",
-      "url": "https://sports.yahoo.com/golf/articles/bryson-dechambeau-sends-rory-mcilroy-145550639.html",
-      "sourceUrl": "https://sports.yahoo.com/golf/articles/bryson-dechambeau-sends-rory-mcilroy-145550639.html",
+      "url": "https://sports.yahoo.com/golf/articles/dechambeau-mcilroy-lock-dubai-desert-182032396.html",
+      "sourceUrl": "https://sports.yahoo.com/golf/articles/dechambeau-mcilroy-lock-dubai-desert-182032396.html",
       "source": "Yahoo Golf",
       "image": "https://morningteeradarfeed.netlify.app/images/bryson-dechambeau.png",
-      "timestamp": "2026-12-31T14:55:50.000Z"
+      "timestamp": "2026-12-31T18:20:32.000Z"
     },
     {
       "label": "LIV WATCH",
@@ -225,19 +225,19 @@
       "timestamp": "2026-12-30T18:14:21.000Z"
     },
     {
-      "label": "LIV WATCH",
-      "title": "Bryson DeChambeau Freed By New Jersey Court, Keeps Crushers Ownership",
-      "summary": "Bryson DeChambeau settles with LIV Golf, keeping his Crushers brand.",
-      "quickRead": "Bryson DeChambeau settles with LIV Golf, keeping his Crushers brand.",
+      "label": "RYDER CUP",
+      "title": "Tiger Woods Leaves Reporter Pleading for His Job in Hilarious Exchange",
+      "summary": "As it turns out, some of Tiger Woods' former Ryder Cup teammates might understand why he was so reluctant to answer.",
+      "quickRead": "As it turns out, some of Tiger Woods' former Ryder Cup teammates might understand why he was so reluctant to answer.",
       "quickContext": "",
       "modalSummary": "",
       "keyQuote": "",
       "quoteAttribution": "",
-      "url": "https://sports.yahoo.com/golf/articles/bryson-dechambeau-freed-jersey-court-182130887.html",
-      "sourceUrl": "https://sports.yahoo.com/golf/articles/bryson-dechambeau-freed-jersey-court-182130887.html",
+      "url": "https://sports.yahoo.com/golf/articles/tiger-woods-leaves-reporter-pleading-232355993.html",
+      "sourceUrl": "https://sports.yahoo.com/golf/articles/tiger-woods-leaves-reporter-pleading-232355993.html",
       "source": "Yahoo Golf",
-      "image": "https://morningteeradarfeed.netlify.app/images/bryson-dechambeau.png",
-      "timestamp": "2026-12-30T18:21:30.000Z"
+      "image": "https://morningteeradarfeed.netlify.app/images/tiger-woods-1.png",
+      "timestamp": "2026-12-31T23:23:55.000Z"
     }
   ],
   "checking": {
@@ -258,7 +258,7 @@
   "golfInternet": [
     {
       "id": "manual-golf-internet:https://www.reddit.com/r/golf/comments/1t5c7ty/is_this_the_world_biggest_bunker/",
-      "time": "Just now",
+      "time": "5 hours ago",
       "timestamp": "2026-12-31T23:04:03.677Z",
       "status": "Trending",
       "signal": "Reddit find",
@@ -278,7 +278,7 @@
     },
     {
       "id": "manual-golf-internet:https://www.reddit.com/r/golf/comments/1t76o8u/this_is_the_hot_dog_my_course_has_started_selling/",
-      "time": "37 min ago",
+      "time": "6 hours ago",
       "timestamp": "2026-12-31T22:27:03.677Z",
       "status": "Trending",
       "signal": "Reddit find",
